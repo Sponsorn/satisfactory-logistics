@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'vitest';
 import { AllFactoryRecipes, type FactoryRecipe } from '@/recipes/FactoryRecipe';
 import {
-  findRequiredAlternates,
+  findAlternatesMaking,
   findUnobtainableIngredients,
   getAlternatePoolRecipeIds,
   getBasePoolRecipeIds,
@@ -42,18 +42,13 @@ describe('getAlternatePoolRecipeIds', () => {
   });
 });
 
-describe('findRequiredAlternates', () => {
-  test('finds the alternate that makes an ingredient missing from the pool', () => {
-    // Arrange
-    const distilledSilica = recipeNamed('Alternate: Distilled Silica');
-
+describe('findAlternatesMaking', () => {
+  test('finds the alternates that make an item', () => {
     // Act
-    const required = findRequiredAlternates(distilledSilica);
+    const makers = findAlternatesMaking('Desc_DissolvedSilica_C');
 
     // Assert
-    expect(required).toEqual([
-      recipeNamed('Alternate: Quartz Purification').id,
-    ]);
+    expect(makers).toEqual([recipeNamed('Alternate: Quartz Purification').id]);
   });
 });
 
@@ -66,5 +61,17 @@ describe('findUnobtainableIngredients', () => {
 
     // Assert
     expect(missing).toContain('Desc_Wood_C');
+  });
+});
+
+describe('findUnobtainableIngredients through the chain', () => {
+  test('reports ingredients only made from hand-gathered items', () => {
+    // Act: Biomass has recipes, but they all start from Leaves, Wood or Mycelia.
+    const missing = findUnobtainableIngredients(
+      recipeNamed('Alternate: Biocoal'),
+    );
+
+    // Assert
+    expect(missing).toContain('Desc_GenericBiomass_C');
   });
 });

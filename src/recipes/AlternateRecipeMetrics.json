@@ -1,0 +1,5480 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-13T20:24:05.939Z",
+  "targetPerMin": 1,
+  "entries": [
+    {
+      "recipeId": "Recipe_Alternate_AdheredIronPlate_C",
+      "productId": "Desc_IronPlateReinforced_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 12
+        },
+        "scarcityCost": 0.0001302931596091205,
+        "beltItemsPerMin": 45,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 1.4,
+        "recipeIds": [
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 4.5,
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.00016790755390103926,
+        "beltItemsPerMin": 13,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 53,
+        "machines": 0.6166666666666667,
+        "recipeIds": [
+          "Recipe_Alternate_AdheredIronPlate_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1,
+          "Desc_HeavyOilResidue_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_AILimiter_Plastic_C",
+      "productId": "Desc_CircuitBoardHighSpeed_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 10,
+          "Desc_OreGold_C": 12
+        },
+        "scarcityCost": 0.0010710027100271002,
+        "beltItemsPerMin": 61,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 1.633333333333333,
+        "recipeIds": [
+          "Recipe_AILimiter_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoardHighSpeed_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 9,
+          "Desc_LiquidOil_C": 5.25
+        },
+        "scarcityCost": 0.0010166666666666666,
+        "beltItemsPerMin": 30.5,
+        "pipeFluidPerMin": 5.25,
+        "powerMW": 53,
+        "machines": 0.75,
+        "recipeIds": [
+          "Recipe_Alternate_AILimiter_Plastic_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoardHighSpeed_C": 1,
+          "Desc_HeavyOilResidue_C": 1.75
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_AlcladCasing_C",
+      "productId": "Desc_AluminumCasing_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 1.5,
+          "Desc_RawQuartz_C": 0.75,
+          "Desc_Coal_C": 0.75,
+          "Desc_Water_C": 1.5
+        },
+        "scarcityCost": 0.00019523877152165137,
+        "beltItemsPerMin": 8.625,
+        "pipeFluidPerMin": 3.75,
+        "powerMW": 84,
+        "machines": 0.09375,
+        "recipeIds": [
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumCasing_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 1.33333,
+          "Desc_OreCopper_C": 0.666667,
+          "Desc_RawQuartz_C": 0.666667,
+          "Desc_Coal_C": 0.666667,
+          "Desc_Water_C": 1.33333
+        },
+        "scarcityCost": 0.00019161219262001135,
+        "beltItemsPerMin": 8.999987166666665,
+        "pipeFluidPerMin": 3.3333283333333332,
+        "powerMW": 99,
+        "machines": 0.09962952777777778,
+        "recipeIds": [
+          "Recipe_Alternate_AlcladCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumCasing_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_AluminumRod_C",
+      "productId": "Desc_IronRod_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.1,
+        "recipeIds": [
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronRod_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.142857,
+          "Desc_RawQuartz_C": 0.0714286,
+          "Desc_Coal_C": 0.0714286,
+          "Desc_Water_C": 0.142857
+        },
+        "scarcityCost": 0.000018594159893652638,
+        "beltItemsPerMin": 0.8214283595238097,
+        "pipeFluidPerMin": 0.35714283333333335,
+        "powerMW": 84,
+        "machines": 0.02638889626984127,
+        "recipeIds": [
+          "Recipe_Alternate_AluminumRod_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_IronRod_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_AutomatedMiner_C",
+      "productId": "BP_ItemDescriptorPortableMiner_C",
+      "mam": false,
+      "requires": [],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 12,
+          "Desc_Coal_C": 6
+        },
+        "scarcityCost": 0.0002721371312403262,
+        "beltItemsPerMin": 38,
+        "pipeFluidPerMin": 0,
+        "powerMW": 43,
+        "machines": 1.7333333333333332,
+        "recipeIds": [
+          "Recipe_Alternate_AutomatedMiner_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "BP_ItemDescriptorPortableMiner_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_BoltedFrame_C",
+      "productId": "Desc_ModularFrame_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 24
+        },
+        "scarcityCost": 0.000260586319218241,
+        "beltItemsPerMin": 87,
+        "pipeFluidPerMin": 0,
+        "powerMW": 46,
+        "machines": 3.2,
+        "recipeIds": [
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrame_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 25
+        },
+        "scarcityCost": 0.0002714440825190011,
+        "beltItemsPerMin": 118,
+        "pipeFluidPerMin": 0,
+        "powerMW": 50,
+        "machines": 3.6999999999999997,
+        "recipeIds": [
+          "Recipe_Alternate_BoltedFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrame_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Cable_1_C",
+      "productId": "Desc_Cable_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 4,
+        "pipeFluidPerMin": 0,
+        "powerMW": 12,
+        "machines": 0.13333333333333333,
+        "recipeIds": [
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.225,
+          "Desc_LiquidOil_C": 0.45
+        },
+        "scarcityCost": 0.00004181184668989547,
+        "beltItemsPerMin": 1.2,
+        "pipeFluidPerMin": 0.44999999999999996,
+        "powerMW": 53,
+        "machines": 0.0475,
+        "recipeIds": [
+          "Recipe_Alternate_Cable_1_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1,
+          "Desc_HeavyOilResidue_C": 0.3
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Cable_2_C",
+      "productId": "Desc_Cable_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 4,
+        "pipeFluidPerMin": 0,
+        "powerMW": 12,
+        "machines": 0.13333333333333333,
+        "recipeIds": [
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 0.163636,
+          "Desc_LiquidOil_C": 0.272727
+        },
+        "scarcityCost": 0.00003255406666666667,
+        "beltItemsPerMin": 0.6727273545454545,
+        "pipeFluidPerMin": 0.272727,
+        "powerMW": 53,
+        "machines": 0.05363635303030303,
+        "recipeIds": [
+          "Recipe_Alternate_Cable_2_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1,
+          "Desc_HeavyOilResidue_C": 0.181818
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CateriumIngot_Leached_C",
+      "productId": "Desc_GoldIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreGold_C": 3
+        },
+        "scarcityCost": 0.0002,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 1.5,
+          "Desc_Sulfur_C": 0.833333,
+          "Desc_Water_C": 0.833333
+        },
+        "scarcityCost": 0.00017716129629596295,
+        "beltItemsPerMin": 2.333333,
+        "pipeFluidPerMin": 1.6666663333333331,
+        "powerMW": 60,
+        "machines": 0.044444437777777776,
+        "recipeIds": [
+          "Recipe_Alternate_CateriumIngot_Leached_C",
+          "Recipe_SulfuricAcid_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CateriumIngot_Tempered_C",
+      "productId": "Desc_GoldIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreGold_C": 3
+        },
+        "scarcityCost": 0.0002,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 2,
+          "Desc_LiquidOil_C": 0.333333
+        },
+        "scarcityCost": 0.00015978833333333333,
+        "beltItemsPerMin": 2.666666666666667,
+        "pipeFluidPerMin": 0.5555553333333334,
+        "powerMW": 76,
+        "machines": 0.06111110277777778,
+        "recipeIds": [
+          "Recipe_Alternate_CateriumIngot_Tempered_C",
+          "Recipe_PetroleumCoke_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1,
+          "Desc_Rubber_C": 0.222222
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CircuitBoard_1_C",
+      "productId": "Desc_CircuitBoard_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 4,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.0005845915602013163,
+        "beltItemsPerMin": 14,
+        "pipeFluidPerMin": 6,
+        "powerMW": 53,
+        "machines": 0.6666666666666667,
+        "recipeIds": [
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 4.4,
+          "Desc_RawQuartz_C": 1.32
+        },
+        "scarcityCost": 0.0002170189701897019,
+        "beltItemsPerMin": 14.520000000000001,
+        "pipeFluidPerMin": 0,
+        "powerMW": 27,
+        "machines": 0.5053333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_CircuitBoard_1_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CircuitBoard_2_C",
+      "productId": "Desc_CircuitBoard_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 4,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.0005845915602013163,
+        "beltItemsPerMin": 14,
+        "pipeFluidPerMin": 6,
+        "powerMW": 53,
+        "machines": 0.6666666666666667,
+        "recipeIds": [
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 2.14286,
+          "Desc_OreGold_C": 2.57143
+        },
+        "scarcityCost": 0.00034149692063492067,
+        "beltItemsPerMin": 9.142856714285713,
+        "pipeFluidPerMin": 2.142855,
+        "powerMW": 53,
+        "machines": 0.31428558095238096,
+        "recipeIds": [
+          "Recipe_Alternate_CircuitBoard_2_C",
+          "Recipe_Plastic_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1,
+          "Desc_HeavyOilResidue_C": 0.714286
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ClassicBattery_C",
+      "productId": "Desc_Battery_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 3.5,
+          "Desc_RawQuartz_C": 0.25,
+          "Desc_Sulfur_C": 2.5,
+          "Desc_Coal_C": 0.75,
+          "Desc_Water_C": 5.5
+        },
+        "scarcityCost": 0.0005522888419823561,
+        "beltItemsPerMin": 13.6250002,
+        "pipeFluidPerMin": 13.75,
+        "powerMW": 189,
+        "machines": 0.18819445333333334,
+        "recipeIds": [
+          "Recipe_Battery_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumCasing_C"
+        ],
+        "byproducts": {
+          "Desc_Battery_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Sulfur_C": 1.5,
+          "Desc_Coal_C": 0.875,
+          "Desc_OreBauxite_C": 1.75,
+          "Desc_OreCopper_C": 2.08333,
+          "Desc_RawQuartz_C": 0.875,
+          "Desc_Water_C": 1.75,
+          "Desc_LiquidOil_C": 3
+        },
+        "scarcityCost": 0.0006612215013474628,
+        "beltItemsPerMin": 22.479161333333337,
+        "pipeFluidPerMin": 7.375,
+        "powerMW": 188,
+        "machines": 0.4510414666666667,
+        "recipeIds": [
+          "Recipe_Alternate_ClassicBattery_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_Battery_C": 1,
+          "Desc_HeavyOilResidue_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Coal_1_C",
+      "productId": "Desc_Coal_C",
+      "mam": true,
+      "requires": [],
+      "baseline": null,
+      "alternate": null,
+      "reason": "needs hand-gathered Wood"
+    },
+    {
+      "recipeId": "Recipe_Alternate_Coal_2_C",
+      "productId": "Desc_Coal_C",
+      "mam": true,
+      "requires": [],
+      "baseline": null,
+      "alternate": null,
+      "reason": "needs hand-gathered Biomass"
+    },
+    {
+      "recipeId": "Recipe_Alternate_CoatedCable_C",
+      "productId": "Desc_Cable_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 4,
+        "pipeFluidPerMin": 0,
+        "powerMW": 12,
+        "machines": 0.13333333333333333,
+        "recipeIds": [
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.277778,
+          "Desc_LiquidOil_C": 0.333333
+        },
+        "scarcityCost": 0.000033982859078590784,
+        "beltItemsPerMin": 1.1111115555555557,
+        "pipeFluidPerMin": 0.5555552222222222,
+        "powerMW": 68,
+        "machines": 0.05370371481481481,
+        "recipeIds": [
+          "Recipe_Alternate_CoatedCable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Cable_C": 1,
+          "Desc_Rubber_C": 0.222222
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CoatedIronCanister_C",
+      "productId": "Desc_FluidCanister_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.75
+        },
+        "scarcityCost": 0.000059523809523809524,
+        "beltItemsPerMin": 0.5,
+        "pipeFluidPerMin": 0.75,
+        "powerMW": 34,
+        "machines": 0.04166666666666667,
+        "recipeIds": [
+          "Recipe_FluidCanister_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_FluidCanister_C": 1,
+          "Desc_HeavyOilResidue_C": 0.25
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.75,
+          "Desc_OreCopper_C": 0.5
+        },
+        "scarcityCost": 0.000021693457976925044,
+        "beltItemsPerMin": 3.25,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 0.10833333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_CoatedIronCanister_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_FluidCanister_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CoatedIronPlate_C",
+      "productId": "Desc_IronPlate_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1.5
+        },
+        "scarcityCost": 0.000016286644951140064,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.1,
+        "recipeIds": [
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlate_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.5,
+          "Desc_LiquidOil_C": 0.15
+        },
+        "scarcityCost": 0.000017333643555141928,
+        "beltItemsPerMin": 1.1,
+        "pipeFluidPerMin": 0.19999994999999998,
+        "powerMW": 79,
+        "machines": 0.035833332499999995,
+        "recipeIds": [
+          "Recipe_Alternate_CoatedIronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Plastic_C",
+          "Recipe_ResidualFuel_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlate_C": 1,
+          "Desc_LiquidFuel_C": 0.0333333
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CokeSteelIngot_C",
+      "productId": "Desc_SteelIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.000034498425239294326,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.022222222222222223,
+        "recipeIds": [
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.75,
+          "Desc_LiquidOil_C": 0.375
+        },
+        "scarcityCost": 0.00003790522723747479,
+        "beltItemsPerMin": 1.5,
+        "pipeFluidPerMin": 0.625,
+        "powerMW": 76,
+        "machines": 0.02875,
+        "recipeIds": [
+          "Recipe_Alternate_CokeSteelIngot_C",
+          "Recipe_PetroleumCoke_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1,
+          "Desc_Rubber_C": 0.25
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Computer_1_C",
+      "productId": "Desc_Computer_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 24,
+          "Desc_LiquidOil_C": 48
+        },
+        "scarcityCost": 0.00445993031358885,
+        "beltItemsPerMin": 116,
+        "pipeFluidPerMin": 48,
+        "powerMW": 146,
+        "machines": 4.933333333333333,
+        "recipeIds": [
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_Cable_C"
+        ],
+        "byproducts": {
+          "Desc_Computer_C": 1,
+          "Desc_HeavyOilResidue_C": 16
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 16,
+          "Desc_OreGold_C": 8.4,
+          "Desc_LiquidOil_C": 33
+        },
+        "scarcityCost": 0.0036126519550909795,
+        "beltItemsPerMin": 91.19999999999999,
+        "pipeFluidPerMin": 33,
+        "powerMW": 146,
+        "machines": 3.6533333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_Computer_1_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_Computer_C": 1,
+          "Desc_HeavyOilResidue_C": 14
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Computer_2_C",
+      "productId": "Desc_Computer_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 24,
+          "Desc_LiquidOil_C": 48
+        },
+        "scarcityCost": 0.00445993031358885,
+        "beltItemsPerMin": 116,
+        "pipeFluidPerMin": 48,
+        "powerMW": 146,
+        "machines": 4.933333333333333,
+        "recipeIds": [
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_Cable_C"
+        ],
+        "byproducts": {
+          "Desc_Computer_C": 1,
+          "Desc_HeavyOilResidue_C": 16
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 13,
+          "Desc_RawQuartz_C": 15,
+          "Desc_OreIron_C": 15,
+          "Desc_LiquidOil_C": 9
+        },
+        "scarcityCost": 0.002340566797943456,
+        "beltItemsPerMin": 139.5,
+        "pipeFluidPerMin": 9,
+        "powerMW": 166,
+        "machines": 4.883333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_Computer_2_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_Computer_C": 1,
+          "Desc_HeavyOilResidue_C": 3
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Concrete_C",
+      "productId": "Desc_Cement_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Stone_C": 3
+        },
+        "scarcityCost": 0.00004291845493562232,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 0.18,
+          "Desc_Stone_C": 1.2
+        },
+        "scarcityCost": 0.00003050071530758226,
+        "beltItemsPerMin": 1.68,
+        "pipeFluidPerMin": 0,
+        "powerMW": 19,
+        "machines": 0.028,
+        "recipeIds": [
+          "Recipe_Alternate_Concrete_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CoolingDevice_C",
+      "productId": "Desc_CoolingSystem_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 10,
+          "Desc_OreCopper_C": 15.3333,
+          "Desc_RawQuartz_C": 5,
+          "Desc_Coal_C": 5,
+          "Desc_Water_C": 15,
+          "Desc_LiquidOil_C": 3,
+          "Desc_NitrogenGas_C": 25
+        },
+        "scarcityCost": 0.004038561966938767,
+        "beltItemsPerMin": 108.16663133333334,
+        "pipeFluidPerMin": 58,
+        "powerMW": 223,
+        "machines": 2.4916654666666664,
+        "recipeIds": [
+          "Recipe_CoolingSystem_C",
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Rubber_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_CoolingSystem_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 10,
+          "Desc_OreCopper_C": 19.3333,
+          "Desc_RawQuartz_C": 5,
+          "Desc_Coal_C": 9.5,
+          "Desc_OreIron_C": 15.75,
+          "Desc_Water_C": 10,
+          "Desc_NitrogenGas_C": 12
+        },
+        "scarcityCost": 0.0031029222302314113,
+        "beltItemsPerMin": 199.91663133333333,
+        "pipeFluidPerMin": 37,
+        "powerMW": 274,
+        "machines": 5.374998799999999,
+        "recipeIds": [
+          "Recipe_Alternate_CoolingDevice_C",
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_Silica_C",
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C"
+        ],
+        "byproducts": {
+          "Desc_CoolingSystem_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CopperAlloyIngot_C",
+      "productId": "Desc_CopperIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.5,
+          "Desc_OreIron_C": 0.5
+        },
+        "scarcityCost": 0.000018979017151735035,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.01,
+        "recipeIds": [
+          "Recipe_Alternate_CopperAlloyIngot_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CopperIngot_Leached_C",
+      "productId": "Desc_CopperIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.409091,
+          "Desc_Sulfur_C": 0.227273,
+          "Desc_Water_C": 0.227273
+        },
+        "scarcityCost": 0.00003213050053406595,
+        "beltItemsPerMin": 0.636363909090909,
+        "pipeFluidPerMin": 0.45454572727272724,
+        "powerMW": 60,
+        "machines": 0.013636369090909092,
+        "recipeIds": [
+          "Recipe_Alternate_CopperIngot_Leached_C",
+          "Recipe_SulfuricAcid_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CopperIngot_Tempered_C",
+      "productId": "Desc_CopperIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.416667,
+          "Desc_LiquidOil_C": 0.333333
+        },
+        "scarcityCost": 0.00003774678861788618,
+        "beltItemsPerMin": 1.0833333333333333,
+        "pipeFluidPerMin": 0.5555553333333334,
+        "powerMW": 76,
+        "machines": 0.033333325,
+        "recipeIds": [
+          "Recipe_Alternate_CopperIngot_Tempered_C",
+          "Recipe_PetroleumCoke_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1,
+          "Desc_Rubber_C": 0.222222
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CopperRotor_C",
+      "productId": "Desc_Rotor_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 11.25
+        },
+        "scarcityCost": 0.0001221498371335505,
+        "beltItemsPerMin": 58.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 27,
+        "machines": 2,
+        "recipeIds": [
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C"
+        ],
+        "byproducts": {
+          "Desc_Rotor_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 4,
+          "Desc_OreIron_C": 4.33333
+        },
+        "scarcityCost": 0.00015545135545492263,
+        "beltItemsPerMin": 40.33331833333334,
+        "pipeFluidPerMin": 0,
+        "powerMW": 35,
+        "machines": 1.2888877222222224,
+        "recipeIds": [
+          "Recipe_Alternate_CopperRotor_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_Rotor_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_CrystalOscillator_C",
+      "productId": "Desc_CrystalOscillator_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 30,
+          "Desc_OreCopper_C": 14,
+          "Desc_OreIron_C": 30
+        },
+        "scarcityCost": 0.0029273589152829637,
+        "beltItemsPerMin": 233,
+        "pipeFluidPerMin": 0,
+        "powerMW": 102,
+        "machines": 7.166666666666667,
+        "recipeIds": [
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_CrystalOscillator_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 16.6667,
+          "Desc_OreGold_C": 12,
+          "Desc_OreCopper_C": 10,
+          "Desc_LiquidOil_C": 10.5
+        },
+        "scarcityCost": 0.0031389064137308043,
+        "beltItemsPerMin": 95.66666666666666,
+        "pipeFluidPerMin": 10.5,
+        "powerMW": 120,
+        "machines": 2.961111111111111,
+        "recipeIds": [
+          "Recipe_Alternate_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Rubber_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_AILimiter_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_CrystalOscillator_C": 1,
+          "Desc_HeavyOilResidue_C": 7
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_DarkMatter_Crystallization_C",
+      "productId": "Desc_DarkMatter_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20,
+          "Desc_SAM_C": 10
+        },
+        "scarcityCost": 0.010276734807398137,
+        "beltItemsPerMin": 33.5,
+        "pipeFluidPerMin": 5,
+        "powerMW": 4.3,
+        "machines": 0.2,
+        "recipeIds": [
+          "Recipe_DarkMatter_C",
+          "Recipe_Diamond_C",
+          "Recipe_IngotSAM_C",
+          "Recipe_DarkEnergy_C"
+        ],
+        "byproducts": {
+          "Desc_DarkMatter_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_SAM_C": 20
+        },
+        "scarcityCost": 0.0196078431372549,
+        "beltItemsPerMin": 25,
+        "pipeFluidPerMin": 10,
+        "powerMW": 4.2,
+        "machines": 0.31666666666666665,
+        "recipeIds": [
+          "Recipe_Alternate_DarkMatter_Crystallization_C",
+          "Recipe_DarkEnergy_C",
+          "Recipe_IngotSAM_C"
+        ],
+        "byproducts": {
+          "Desc_DarkMatter_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_DarkMatter_Trap_C",
+      "productId": "Desc_DarkMatter_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20,
+          "Desc_SAM_C": 10
+        },
+        "scarcityCost": 0.010276734807398137,
+        "beltItemsPerMin": 33.5,
+        "pipeFluidPerMin": 5,
+        "powerMW": 4.3,
+        "machines": 0.2,
+        "recipeIds": [
+          "Recipe_DarkMatter_C",
+          "Recipe_Diamond_C",
+          "Recipe_IngotSAM_C",
+          "Recipe_DarkEnergy_C"
+        ],
+        "byproducts": {
+          "Desc_DarkMatter_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Coal_C": 62.8571,
+          "Desc_RawQuartz_C": 7.14286
+        },
+        "scarcityCost": 0.0020150841922773836,
+        "beltItemsPerMin": 79.714343,
+        "pipeFluidPerMin": 8.571441,
+        "powerMW": 4.499999999999999,
+        "machines": 0.67857165,
+        "recipeIds": [
+          "Recipe_Alternate_DarkMatter_Trap_C",
+          "Recipe_TimeCrystal_C",
+          "Recipe_Diamond_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_SyntheticPowerShard_C",
+          "Recipe_QuantumEnergy_C"
+        ],
+        "byproducts": {
+          "Desc_DarkMatter_C": 1,
+          "Desc_CrystalShard_C": 0.357143
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Diamond_Cloudy_C",
+      "productId": "Desc_Diamond_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20
+        },
+        "scarcityCost": 0.00047281323877068556,
+        "beltItemsPerMin": 20,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Diamond_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Coal_C": 12,
+          "Desc_Stone_C": 24
+        },
+        "scarcityCost": 0.0006270355827473899,
+        "beltItemsPerMin": 36,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Alternate_Diamond_Cloudy_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Diamond_OilBased_C",
+      "productId": "Desc_Diamond_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20
+        },
+        "scarcityCost": 0.00047281323877068556,
+        "beltItemsPerMin": 20,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Diamond_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 5
+        },
+        "scarcityCost": 0.0003968253968253968,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 5,
+        "powerMW": 0.1,
+        "machines": 0.025,
+        "recipeIds": [
+          "Recipe_Alternate_Diamond_OilBased_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Diamond_Petroleum_C",
+      "productId": "Desc_Diamond_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20
+        },
+        "scarcityCost": 0.00047281323877068556,
+        "beltItemsPerMin": 20,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Diamond_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 12
+        },
+        "scarcityCost": 0.0009523809523809524,
+        "beltItemsPerMin": 24,
+        "pipeFluidPerMin": 20,
+        "powerMW": 60.1,
+        "machines": 0.6333333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_Diamond_Petroleum_C",
+          "Recipe_PetroleumCoke_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1,
+          "Desc_Rubber_C": 8
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Diamond_Pink_C",
+      "productId": "Desc_Diamond_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20
+        },
+        "scarcityCost": 0.00047281323877068556,
+        "beltItemsPerMin": 20,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Diamond_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Coal_C": 8,
+          "Desc_RawQuartz_C": 5
+        },
+        "scarcityCost": 0.0005594956658786446,
+        "beltItemsPerMin": 16,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4.1,
+        "machines": 0.2,
+        "recipeIds": [
+          "Recipe_Alternate_Diamond_Pink_C",
+          "Recipe_QuartzCrystal_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Diamond_Turbo_C",
+      "productId": "Desc_Diamond_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 20
+        },
+        "scarcityCost": 0.00047281323877068556,
+        "beltItemsPerMin": 20,
+        "pipeFluidPerMin": 0,
+        "powerMW": 0.1,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Diamond_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      },
+      "alternate": null,
+      "reason": "no feasible plan"
+    },
+    {
+      "recipeId": "Recipe_Alternate_DilutedFuel_C",
+      "productId": "Desc_LiquidFuel_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.00011904761904761905,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 30,
+        "machines": 0.025,
+        "recipeIds": [
+          "Recipe_LiquidFuel_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidFuel_C": 1,
+          "Desc_PolymerResin_C": 0.75
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.75,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.000059524809523809526,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 2.25,
+        "powerMW": 105,
+        "machines": 0.035,
+        "recipeIds": [
+          "Recipe_Alternate_DilutedFuel_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidFuel_C": 1,
+          "Desc_Rubber_C": 0.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_DilutedPackagedFuel_C",
+      "productId": "Desc_Fuel_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.77273,
+          "Desc_Water_C": 0.227273
+        },
+        "scarcityCost": 0.00014069308441585715,
+        "beltItemsPerMin": 2.181819,
+        "pipeFluidPerMin": 3.13636365,
+        "powerMW": 134,
+        "machines": 0.09166666916666667,
+        "recipeIds": [
+          "Recipe_Fuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_ResidualFuel_C",
+          "Recipe_Plastic_C",
+          "Recipe_FluidCanister_C",
+          "Recipe_ResidualPlastic_C"
+        ],
+        "byproducts": {
+          "Desc_Fuel_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.125,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.00008928671428571429,
+        "beltItemsPerMin": 2.5,
+        "pipeFluidPerMin": 2.625,
+        "powerMW": 104,
+        "machines": 0.0875,
+        "recipeIds": [
+          "Recipe_Alternate_DilutedPackagedFuel_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_FluidCanister_C",
+          "Recipe_PackagedWater_C"
+        ],
+        "byproducts": {
+          "Desc_Fuel_C": 1,
+          "Desc_Rubber_C": 0.25
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ElectricMotor_C",
+      "productId": "Desc_Motor_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 31.5,
+          "Desc_Coal_C": 9,
+          "Desc_OreCopper_C": 8
+        },
+        "scarcityCost": 0.0007715876694424301,
+        "beltItemsPerMin": 186.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 93,
+        "machines": 5.9,
+        "recipeIds": [
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Motor_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 14.625,
+          "Desc_Coal_C": 3.375,
+          "Desc_OreCopper_C": 8,
+          "Desc_OreGold_C": 6
+        },
+        "scarcityCost": 0.000855384190337849,
+        "beltItemsPerMin": 116.375,
+        "pipeFluidPerMin": 0,
+        "powerMW": 127,
+        "machines": 3.7125000000000004,
+        "recipeIds": [
+          "Recipe_Alternate_ElectricMotor_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_AILimiter_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C"
+        ],
+        "byproducts": {
+          "Desc_Motor_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ElectroAluminumScrap_C",
+      "productId": "Desc_AluminumScrap_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.666667,
+          "Desc_Coal_C": 0.333333,
+          "Desc_Water_C": 0.666667
+        },
+        "scarcityCost": 0.00006208144853864852,
+        "beltItemsPerMin": 1.0000003333333334,
+        "pipeFluidPerMin": 1.6666671666666668,
+        "powerMW": 60,
+        "machines": 0.008333336111111112,
+        "recipeIds": [
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumScrap_C": 1,
+          "Desc_Silica_C": 0.277778
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.6,
+          "Desc_Water_C": 0.55,
+          "Desc_LiquidOil_C": 0.1
+        },
+        "scarcityCost": 0.00005671754574138598,
+        "beltItemsPerMin": 0.8,
+        "pipeFluidPerMin": 1.6666667166666667,
+        "powerMW": 120,
+        "machines": 0.013333335,
+        "recipeIds": [
+          "Recipe_Alternate_ElectroAluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Rubber_C",
+          "Recipe_PetroleumCoke_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumScrap_C": 1,
+          "Desc_Silica_C": 0.25,
+          "Desc_Rubber_C": 0.0666667
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ElectrodeCircuitBoard_C",
+      "productId": "Desc_CircuitBoard_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 4,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.0005845915602013163,
+        "beltItemsPerMin": 14,
+        "pipeFluidPerMin": 6,
+        "powerMW": 53,
+        "machines": 0.6666666666666667,
+        "recipeIds": [
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.0004761904761904762,
+        "beltItemsPerMin": 12,
+        "pipeFluidPerMin": 10,
+        "powerMW": 75,
+        "machines": 0.5,
+        "recipeIds": [
+          "Recipe_Alternate_ElectrodeCircuitBoard_C",
+          "Recipe_Rubber_C",
+          "Recipe_PetroleumCoke_C"
+        ],
+        "byproducts": {
+          "Desc_CircuitBoard_C": 1,
+          "Desc_PetroleumCoke_C": 4
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ElectromagneticControlRod_1_C",
+      "productId": "Desc_ElectromagneticControlRod_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 6.75,
+          "Desc_Coal_C": 6.75,
+          "Desc_OreCopper_C": 16,
+          "Desc_OreGold_C": 12
+        },
+        "scarcityCost": 0.0014664687064085973,
+        "beltItemsPerMin": 112.25,
+        "pipeFluidPerMin": 0,
+        "powerMW": 85,
+        "machines": 3.1583333333333337,
+        "recipeIds": [
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_AILimiter_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_ElectromagneticControlRod_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 4.5,
+          "Desc_Coal_C": 4.5,
+          "Desc_OreCopper_C": 11,
+          "Desc_OreGold_C": 16.8,
+          "Desc_LiquidOil_C": 3
+        },
+        "scarcityCost": 0.001811441132701873,
+        "beltItemsPerMin": 116.89999999999999,
+        "pipeFluidPerMin": 3,
+        "powerMW": 174,
+        "machines": 2.9483333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_ElectromagneticControlRod_1_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_HighSpeedConnector_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_ElectromagneticControlRod_C": 1,
+          "Desc_HeavyOilResidue_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_EncasedIndustrialBeam_C",
+      "productId": "Desc_SteelPlateReinforced_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 12,
+          "Desc_Stone_C": 18,
+          "Desc_Coal_C": 12
+        },
+        "scarcityCost": 0.0006714918324852658,
+        "beltItemsPerMin": 63,
+        "pipeFluidPerMin": 0,
+        "powerMW": 39,
+        "machines": 1.0333333333333332,
+        "recipeIds": [
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlateReinforced_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 9,
+          "Desc_Stone_C": 15,
+          "Desc_Coal_C": 9
+        },
+        "scarcityCost": 0.0005250781018317605,
+        "beltItemsPerMin": 53,
+        "pipeFluidPerMin": 0,
+        "powerMW": 39,
+        "machines": 1.0833333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_EncasedIndustrialBeam_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlateReinforced_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_EnrichedCoal_C",
+      "productId": "Desc_CompactedCoal_C",
+      "mam": true,
+      "requires": [],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_Coal_C": 1,
+          "Desc_Sulfur_C": 1
+        },
+        "scarcityCost": 0.00011623325453112687,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 15,
+        "machines": 0.04,
+        "recipeIds": [
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_CompactedCoal_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_FertileUranium_C",
+      "productId": "Desc_NonFissibleUranium_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreUranium_C": 1.5,
+          "Desc_OreGold_C": 0.9,
+          "Desc_OreCopper_C": 1.2,
+          "Desc_RawQuartz_C": 0.3,
+          "Desc_Sulfur_C": 1.2,
+          "Desc_Coal_C": 1.04625,
+          "Desc_OreIron_C": 1.19625,
+          "Desc_Stone_C": 2.16,
+          "Desc_Water_C": 19.2,
+          "Desc_NitrogenGas_C": 1.2
+        },
+        "scarcityCost": 0.0011087825022776734,
+        "beltItemsPerMin": 18.588750000000005,
+        "pipeFluidPerMin": 22.5,
+        "powerMW": 430,
+        "machines": 0.5332083333333333,
+        "recipeIds": [
+          "Recipe_NonFissileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Silica_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C"
+        ],
+        "byproducts": {
+          "Desc_NonFissibleUranium_C": 1,
+          "Desc_Power_CX": 187.5
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreUranium_C": 0.75,
+          "Desc_OreGold_C": 0.3,
+          "Desc_OreCopper_C": 0.4,
+          "Desc_Sulfur_C": 0.55,
+          "Desc_Coal_C": 0.34875,
+          "Desc_OreIron_C": 0.42375,
+          "Desc_Stone_C": 0.72,
+          "Desc_Water_C": 6.3,
+          "Desc_NitrogenGas_C": 0.6
+        },
+        "scarcityCost": 0.0005120612787041773,
+        "beltItemsPerMin": 6.396249999999998,
+        "pipeFluidPerMin": 8.1,
+        "powerMW": 426,
+        "machines": 0.18295833333333336,
+        "recipeIds": [
+          "Recipe_Alternate_FertileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C"
+        ],
+        "byproducts": {
+          "Desc_NonFissibleUranium_C": 1,
+          "Desc_Power_CX": 62.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_FlexibleFramework_C",
+      "productId": "Desc_SpaceElevatorPart_2_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 36,
+          "Desc_Coal_C": 24
+        },
+        "scarcityCost": 0.0009582553653521842,
+        "beltItemsPerMin": 122,
+        "pipeFluidPerMin": 0,
+        "powerMW": 81,
+        "machines": 2.7333333333333334,
+        "recipeIds": [
+          "Recipe_SpaceElevatorPart_2_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_2_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 24,
+          "Desc_Coal_C": 12,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.0010204647386711286,
+        "beltItemsPerMin": 87,
+        "pipeFluidPerMin": 6,
+        "powerMW": 151,
+        "machines": 2.4000000000000004,
+        "recipeIds": [
+          "Recipe_Alternate_FlexibleFramework_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_2_C": 1,
+          "Desc_HeavyOilResidue_C": 4
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_FusedWire_C",
+      "productId": "Desc_Wire_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 0.5
+        },
+        "scarcityCost": 0.000013550135501355014,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.133333,
+          "Desc_OreGold_C": 0.1
+        },
+        "scarcityCost": 0.000010280027100271003,
+        "beltItemsPerMin": 0.3999995666666667,
+        "pipeFluidPerMin": 0,
+        "powerMW": 23,
+        "machines": 0.017777764444444445,
+        "recipeIds": [
+          "Recipe_Alternate_FusedWire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Gunpowder_1_C",
+      "productId": "Desc_Gunpowder_C",
+      "mam": false,
+      "requires": [
+        "Recipe_Alternate_EnrichedCoal_C"
+      ],
+      "baseline": {
+        "resources": {
+          "Desc_Coal_C": 0.5,
+          "Desc_Sulfur_C": 0.5
+        },
+        "scarcityCost": 0.000058116627265563436,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 15,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_Gunpowder_C"
+        ],
+        "byproducts": {
+          "Desc_Gunpowder_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Sulfur_C": 0.5,
+          "Desc_Coal_C": 0.333333
+        },
+        "scarcityCost": 0.00005417650906225374,
+        "beltItemsPerMin": 1.166666,
+        "pipeFluidPerMin": 0,
+        "powerMW": 30,
+        "machines": 0.03555554222222222,
+        "recipeIds": [
+          "Recipe_Alternate_Gunpowder_1_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_Gunpowder_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HeatFusedFrame_C",
+      "productId": "Desc_ModularFrameFused_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 240,
+          "Desc_Stone_C": 90,
+          "Desc_Coal_C": 127.5,
+          "Desc_OreBauxite_C": 75,
+          "Desc_RawQuartz_C": 37.5,
+          "Desc_Water_C": 75,
+          "Desc_NitrogenGas_C": 25
+        },
+        "scarcityCost": 0.017866348324135067,
+        "beltItemsPerMin": 1562.25,
+        "pipeFluidPerMin": 212.5,
+        "powerMW": 452,
+        "machines": 34.68749999999999,
+        "recipeIds": [
+          "Recipe_FusedModularFrame_C",
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_Concrete_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameFused_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 244,
+          "Desc_Stone_C": 90,
+          "Desc_Coal_C": 115,
+          "Desc_OreBauxite_C": 50,
+          "Desc_RawQuartz_C": 25,
+          "Desc_Water_C": 58,
+          "Desc_LiquidOil_C": 15,
+          "Desc_NitrogenGas_C": 32
+        },
+        "scarcityCost": 0.016429617375786777,
+        "beltItemsPerMin": 1379.1667366666668,
+        "pipeFluidPerMin": 198,
+        "powerMW": 541,
+        "machines": 33.019447,
+        "recipeIds": [
+          "Recipe_Alternate_HeatFusedFrame_C",
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_Concrete_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameFused_C": 1,
+          "Desc_PolymerResin_C": 7.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HeatSink_1_C",
+      "productId": "Desc_AluminumPlateReinforced_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 5,
+          "Desc_OreCopper_C": 7.66667,
+          "Desc_RawQuartz_C": 2.5,
+          "Desc_Coal_C": 2.5,
+          "Desc_Water_C": 5
+        },
+        "scarcityCost": 0.0008585647397605181,
+        "beltItemsPerMin": 52.08333866666667,
+        "pipeFluidPerMin": 12.5,
+        "powerMW": 118,
+        "machines": 1.1125002000000002,
+        "recipeIds": [
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumPlateReinforced_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 4.5,
+          "Desc_RawQuartz_C": 2.25,
+          "Desc_Coal_C": 2.25,
+          "Desc_Water_C": 4.5,
+          "Desc_LiquidOil_C": 4.5
+        },
+        "scarcityCost": 0.0009428591717078113,
+        "beltItemsPerMin": 31.875,
+        "pipeFluidPerMin": 15.75,
+        "powerMW": 129,
+        "machines": 0.53125,
+        "recipeIds": [
+          "Recipe_Alternate_HeatSink_1_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Rubber_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumPlateReinforced_C": 1,
+          "Desc_HeavyOilResidue_C": 3
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HeavyFlexibleFrame_C",
+      "productId": "Desc_ModularFrameHeavy_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 240,
+          "Desc_Stone_C": 90,
+          "Desc_Coal_C": 90
+        },
+        "scarcityCost": 0.0060210764147191655,
+        "beltItemsPerMin": 1080,
+        "pipeFluidPerMin": 0,
+        "powerMW": 273,
+        "machines": 29.333333333333332,
+        "recipeIds": [
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameHeavy_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 182,
+          "Desc_Stone_C": 54,
+          "Desc_Coal_C": 36,
+          "Desc_LiquidOil_C": 30
+        },
+        "scarcityCost": 0.0059806613203191444,
+        "beltItemsPerMin": 834,
+        "pipeFluidPerMin": 30,
+        "powerMW": 279,
+        "machines": 25.56666666666667,
+        "recipeIds": [
+          "Recipe_Alternate_HeavyFlexibleFrame_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameHeavy_C": 1,
+          "Desc_HeavyOilResidue_C": 20
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HeavyOilResidue_C",
+      "productId": "Desc_HeavyOilResidue_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.00011904761904761905,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 30,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_HeavyOilResidue_C": 1,
+          "Desc_Rubber_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.75
+        },
+        "scarcityCost": 0.000059523809523809524,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 0.75,
+        "powerMW": 30,
+        "machines": 0.025,
+        "recipeIds": [
+          "Recipe_Alternate_HeavyOilResidue_C"
+        ],
+        "byproducts": {
+          "Desc_HeavyOilResidue_C": 1,
+          "Desc_PolymerResin_C": 0.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HighSpeedConnector_C",
+      "productId": "Desc_HighSpeedConnector_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreGold_C": 33.6,
+          "Desc_OreCopper_C": 14,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.003095594270228417,
+        "beltItemsPerMin": 165.8,
+        "pipeFluidPerMin": 6,
+        "powerMW": 124,
+        "machines": 3.9466666666666668,
+        "recipeIds": [
+          "Recipe_HighSpeedConnector_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_HighSpeedConnector_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 18,
+          "Desc_OreCopper_C": 4,
+          "Desc_RawQuartz_C": 7.5,
+          "Desc_LiquidOil_C": 6
+        },
+        "scarcityCost": 0.002340147115756872,
+        "beltItemsPerMin": 89,
+        "pipeFluidPerMin": 6,
+        "powerMW": 120,
+        "machines": 2.2333333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_HighSpeedConnector_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Plastic_C",
+          "Recipe_Silica_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_CircuitBoard_C"
+        ],
+        "byproducts": {
+          "Desc_HighSpeedConnector_C": 1,
+          "Desc_HeavyOilResidue_C": 2
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_HighSpeedWiring_C",
+      "productId": "Desc_SpaceElevatorPart_3_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 4.5,
+          "Desc_Coal_C": 4.5,
+          "Desc_OreCopper_C": 24
+        },
+        "scarcityCost": 0.0008056494176418651,
+        "beltItemsPerMin": 133.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 66,
+        "machines": 3.9166666666666665,
+        "recipeIds": [
+          "Recipe_SpaceElevatorPart_3_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Cable_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_3_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 2.25,
+          "Desc_Coal_C": 2.25,
+          "Desc_OreCopper_C": 10.5,
+          "Desc_OreGold_C": 8.4,
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.0010412219213644866,
+        "beltItemsPerMin": 78.44999999999999,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 214,
+        "machines": 2.0450000000000004,
+        "recipeIds": [
+          "Recipe_Alternate_HighSpeedWiring_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_HighSpeedConnector_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_3_C": 1,
+          "Desc_HeavyOilResidue_C": 0.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_IngotIron_C",
+      "productId": "Desc_IronIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.533333,
+          "Desc_OreCopper_C": 0.133333
+        },
+        "scarcityCost": 0.000009404163908088592,
+        "beltItemsPerMin": 0.6666666666666666,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.013333333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_IngotSteel_1_C",
+      "productId": "Desc_SteelIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.000034498425239294326,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.022222222222222223,
+        "recipeIds": [
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.666667,
+          "Desc_Coal_C": 0.666667
+        },
+        "scarcityCost": 0.00002299896165900463,
+        "beltItemsPerMin": 2.0000003333333334,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.038888900000000004,
+        "recipeIds": [
+          "Recipe_Alternate_IngotSteel_1_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_IngotSteel_2_C",
+      "productId": "Desc_SteelIngot_C",
+      "mam": false,
+      "requires": [
+        "Recipe_Alternate_EnrichedCoal_C"
+      ],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.000034498425239294326,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.022222222222222223,
+        "recipeIds": [
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.5,
+          "Desc_Sulfur_C": 0.25,
+          "Desc_Coal_C": 0.25
+        },
+        "scarcityCost": 0.000034487195283161736,
+        "beltItemsPerMin": 1.25,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 0.11,
+        "recipeIds": [
+          "Recipe_Alternate_IngotSteel_2_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_SteelIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_InstantPlutoniumCell_C",
+      "productId": "Desc_PlutoniumCell_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreUranium_C": 13.3333,
+          "Desc_OreGold_C": 8,
+          "Desc_OreCopper_C": 10.6667,
+          "Desc_RawQuartz_C": 2,
+          "Desc_Sulfur_C": 10,
+          "Desc_Coal_C": 9.3,
+          "Desc_OreIron_C": 10.3,
+          "Desc_Stone_C": 31.2,
+          "Desc_Water_C": 170,
+          "Desc_NitrogenGas_C": 8
+        },
+        "scarcityCost": 0.009690550060325827,
+        "beltItemsPerMin": 186.56669810000005,
+        "pipeFluidPerMin": 194.66699400000002,
+        "powerMW": 445.1,
+        "machines": 5.141112333333335,
+        "recipeIds": [
+          "Recipe_PlutoniumCell_C",
+          "Recipe_Plutonium_C",
+          "Recipe_NonFissileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Silica_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C"
+        ],
+        "byproducts": {
+          "Desc_PlutoniumCell_C": 1,
+          "Desc_Power_CX": 1666.67
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreUranium_C": 11.25,
+          "Desc_OreBauxite_C": 1.5,
+          "Desc_OreGold_C": 6.75,
+          "Desc_OreCopper_C": 9,
+          "Desc_RawQuartz_C": 3,
+          "Desc_Sulfur_C": 9,
+          "Desc_Coal_C": 8.59688,
+          "Desc_OreIron_C": 8.97188,
+          "Desc_Stone_C": 16.2,
+          "Desc_Water_C": 145.5,
+          "Desc_NitrogenGas_C": 9
+        },
+        "scarcityCost": 0.00851110771109633,
+        "beltItemsPerMin": 156.540615,
+        "pipeFluidPerMin": 172.5,
+        "powerMW": 510.1,
+        "machines": 4.192812388888889,
+        "recipeIds": [
+          "Recipe_Alternate_InstantPlutoniumCell_C",
+          "Recipe_NonFissileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_AluminumCasing_C"
+        ],
+        "byproducts": {
+          "Desc_PlutoniumCell_C": 1,
+          "Desc_Power_CX": 1406.25
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_InstantScrap_C",
+      "productId": "Desc_AluminumScrap_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.666667,
+          "Desc_Coal_C": 0.333333,
+          "Desc_Water_C": 0.666667
+        },
+        "scarcityCost": 0.00006208144853864852,
+        "beltItemsPerMin": 1.0000003333333334,
+        "pipeFluidPerMin": 1.6666671666666668,
+        "powerMW": 60,
+        "machines": 0.008333336111111112,
+        "recipeIds": [
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumScrap_C": 1,
+          "Desc_Silica_C": 0.277778
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.5,
+          "Desc_Sulfur_C": 0.166667,
+          "Desc_Coal_C": 0.333333,
+          "Desc_Water_C": 0.2
+        },
+        "scarcityCost": 0.00006396294889965213,
+        "beltItemsPerMin": 1.0000003333333334,
+        "pipeFluidPerMin": 0.5333336666666667,
+        "powerMW": 105,
+        "machines": 0.006666673333333334,
+        "recipeIds": [
+          "Recipe_Alternate_InstantScrap_C",
+          "Recipe_SulfuricAcid_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumScrap_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_IonizedFuel_Dark_C",
+      "productId": "Desc_IonizedFuel_C",
+      "mam": false,
+      "requires": [],
+      "baseline": null,
+      "alternate": null,
+      "reason": "no feasible plan"
+    },
+    {
+      "recipeId": "Recipe_Alternate_IronIngot_Basic_C",
+      "productId": "Desc_IronIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.5,
+          "Desc_Stone_C": 0.8
+        },
+        "scarcityCost": 0.000016873802966545976,
+        "beltItemsPerMin": 1.3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.02,
+        "recipeIds": [
+          "Recipe_Alternate_IronIngot_Basic_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_IronIngot_Leached_C",
+      "productId": "Desc_IronIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.5,
+          "Desc_Sulfur_C": 0.1,
+          "Desc_Water_C": 0.1
+        },
+        "scarcityCost": 0.000014688240909639282,
+        "beltItemsPerMin": 0.6,
+        "pipeFluidPerMin": 0.2,
+        "powerMW": 60,
+        "machines": 0.012,
+        "recipeIds": [
+          "Recipe_Alternate_IronIngot_Leached_C",
+          "Recipe_SulfuricAcid_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ModularFrame_C",
+      "productId": "Desc_ModularFrame_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 24
+        },
+        "scarcityCost": 0.000260586319218241,
+        "beltItemsPerMin": 87,
+        "pipeFluidPerMin": 0,
+        "powerMW": 46,
+        "machines": 3.2,
+        "recipeIds": [
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrame_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 13,
+          "Desc_Coal_C": 5
+        },
+        "scarcityCost": 0.00025935423260255196,
+        "beltItemsPerMin": 49.000001,
+        "pipeFluidPerMin": 0,
+        "powerMW": 66,
+        "machines": 1.5444443444444445,
+        "recipeIds": [
+          "Recipe_Alternate_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrame_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ModularFrameHeavy_C",
+      "productId": "Desc_ModularFrameHeavy_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 240,
+          "Desc_Stone_C": 90,
+          "Desc_Coal_C": 90
+        },
+        "scarcityCost": 0.0060210764147191655,
+        "beltItemsPerMin": 1080,
+        "pipeFluidPerMin": 0,
+        "powerMW": 273,
+        "machines": 29.333333333333332,
+        "recipeIds": [
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameHeavy_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 122,
+          "Desc_Stone_C": 82,
+          "Desc_Coal_C": 58
+        },
+        "scarcityCost": 0.0038689099500347234,
+        "beltItemsPerMin": 543.3332283333333,
+        "pipeFluidPerMin": 0,
+        "powerMW": 199,
+        "machines": 13.82222111111111,
+        "recipeIds": [
+          "Recipe_Alternate_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C",
+          "Recipe_SteelPipe_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameHeavy_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Motor_1_C",
+      "productId": "Desc_Motor_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 31.5,
+          "Desc_Coal_C": 9,
+          "Desc_OreCopper_C": 8
+        },
+        "scarcityCost": 0.0007715876694424301,
+        "beltItemsPerMin": 186.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 93,
+        "machines": 5.9,
+        "recipeIds": [
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Motor_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 12.875,
+          "Desc_Coal_C": 2.25,
+          "Desc_OreCopper_C": 4.33333,
+          "Desc_RawQuartz_C": 5
+        },
+        "scarcityCost": 0.0006807899795735315,
+        "beltItemsPerMin": 85.62500916666666,
+        "pipeFluidPerMin": 0,
+        "powerMW": 207,
+        "machines": 2.7527780666666666,
+        "recipeIds": [
+          "Recipe_Alternate_Motor_1_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C"
+        ],
+        "byproducts": {
+          "Desc_Motor_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_NuclearFuelRod_1_C",
+      "productId": "Desc_NuclearFuelRod_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreUranium_C": 100,
+          "Desc_OreGold_C": 60,
+          "Desc_OreCopper_C": 80,
+          "Desc_Sulfur_C": 60,
+          "Desc_Coal_C": 69.75,
+          "Desc_OreIron_C": 69.75,
+          "Desc_Stone_C": 144,
+          "Desc_Water_C": 60
+        },
+        "scarcityCost": 0.06380903585217063,
+        "beltItemsPerMin": 1088.25,
+        "pipeFluidPerMin": 140,
+        "powerMW": 573,
+        "machines": 26.59166666666667,
+        "recipeIds": [
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C"
+        ],
+        "byproducts": {
+          "Desc_NuclearFuelRod_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreUranium_C": 66.6667,
+          "Desc_OreGold_C": 40,
+          "Desc_OreCopper_C": 67.3333,
+          "Desc_RawQuartz_C": 30,
+          "Desc_Sulfur_C": 40,
+          "Desc_Coal_C": 22.5,
+          "Desc_OreIron_C": 90,
+          "Desc_Stone_C": 60,
+          "Desc_Water_C": 40
+        },
+        "scarcityCost": 0.044530913578544856,
+        "beltItemsPerMin": 1030.6662450000001,
+        "pipeFluidPerMin": 93.33328,
+        "powerMW": 540,
+        "machines": 29.494433,
+        "recipeIds": [
+          "Recipe_Alternate_NuclearFuelRod_1_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_Rotor_C"
+        ],
+        "byproducts": {
+          "Desc_NuclearFuelRod_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_OCSupercomputer_C",
+      "productId": "Desc_ComputerSuper_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 158,
+          "Desc_OreGold_C": 124.8,
+          "Desc_LiquidOil_C": 252
+        },
+        "scarcityCost": 0.032601842818428185,
+        "beltItemsPerMin": 1120.4,
+        "pipeFluidPerMin": 252,
+        "powerMW": 654,
+        "machines": 36.77333333333333,
+        "recipeIds": [
+          "Recipe_ComputerSuper_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C",
+          "Recipe_HighSpeedConnector_C"
+        ],
+        "byproducts": {
+          "Desc_ComputerSuper_C": 1,
+          "Desc_HeavyOilResidue_C": 84
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 68,
+          "Desc_OreCopper_C": 92.6667,
+          "Desc_RawQuartz_C": 64,
+          "Desc_Coal_C": 34,
+          "Desc_OreIron_C": 30,
+          "Desc_Water_C": 78,
+          "Desc_LiquidOil_C": 102,
+          "Desc_NitrogenGas_C": 50
+        },
+        "scarcityCost": 0.026171986875058145,
+        "beltItemsPerMin": 996.3333866666666,
+        "pipeFluidPerMin": 332,
+        "powerMW": 644,
+        "machines": 26.150002000000004,
+        "recipeIds": [
+          "Recipe_Alternate_OCSupercomputer_C",
+          "Recipe_RadioControlUnit_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_HeatSink_C",
+          "Recipe_Silica_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CoolingSystem_C"
+        ],
+        "byproducts": {
+          "Desc_ComputerSuper_C": 1,
+          "Desc_HeavyOilResidue_C": 36
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Plastic_1_C",
+      "productId": "Desc_Plastic_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.00011904761904761905,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 30,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_Plastic_C": 1,
+          "Desc_HeavyOilResidue_C": 0.5
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.958333,
+          "Desc_Water_C": 0.166667
+        },
+        "scarcityCost": 0.0000760583412701746,
+        "beltItemsPerMin": 0.6666666,
+        "pipeFluidPerMin": 2.0416671,
+        "powerMW": 150,
+        "machines": 0.05416668166666666,
+        "recipeIds": [
+          "Recipe_Alternate_Plastic_1_C",
+          "Recipe_Rubber_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_ResidualFuel_C",
+          "Recipe_ResidualRubber_C"
+        ],
+        "byproducts": {
+          "Desc_Plastic_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PlasticSmartPlating_C",
+      "productId": "Desc_SpaceElevatorPart_1_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 23.25
+        },
+        "scarcityCost": 0.000252442996742671,
+        "beltItemsPerMin": 105.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 61,
+        "machines": 3.9000000000000004,
+        "recipeIds": [
+          "Recipe_SpaceElevatorPart_1_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Rotor_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_1_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 11.625,
+          "Desc_LiquidOil_C": 2.25
+        },
+        "scarcityCost": 0.0003047929269427641,
+        "beltItemsPerMin": 54.375,
+        "pipeFluidPerMin": 2.25,
+        "powerMW": 131,
+        "machines": 1.9750000000000003,
+        "recipeIds": [
+          "Recipe_Alternate_PlasticSmartPlating_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Rotor_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_SpaceElevatorPart_1_C": 1,
+          "Desc_HeavyOilResidue_C": 0.75
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PlutoniumFuelUnit_C",
+      "productId": "Desc_PlutoniumFuelRod_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreUranium_C": 400,
+          "Desc_OreBauxite_C": 50,
+          "Desc_OreGold_C": 312,
+          "Desc_OreCopper_C": 492.667,
+          "Desc_RawQuartz_C": 85,
+          "Desc_Sulfur_C": 300,
+          "Desc_Coal_C": 416.5,
+          "Desc_OreIron_C": 421.5,
+          "Desc_Stone_C": 936,
+          "Desc_Water_C": 5150,
+          "Desc_NitrogenGas_C": 240
+        },
+        "scarcityCost": 0.31058530528334727,
+        "beltItemsPerMin": 7071.333866666666,
+        "pipeFluidPerMin": 5965,
+        "powerMW": 3103.2,
+        "machines": 191.1083533333333,
+        "recipeIds": [
+          "Recipe_PlutoniumFuelRod_C",
+          "Recipe_PlutoniumCell_C",
+          "Recipe_Plutonium_C",
+          "Recipe_NonFissileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_HeatSink_C"
+        ],
+        "byproducts": {
+          "Desc_PlutoniumFuelRod_C": 1,
+          "Desc_Power_CX": 50000
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreUranium_C": 266.667,
+          "Desc_OreBauxite_C": 123,
+          "Desc_OreGold_C": 160,
+          "Desc_OreCopper_C": 275.333,
+          "Desc_RawQuartz_C": 131.5,
+          "Desc_Sulfur_C": 200,
+          "Desc_Coal_C": 337.5,
+          "Desc_OreIron_C": 476,
+          "Desc_Stone_C": 714,
+          "Desc_Water_C": 3523,
+          "Desc_LiquidOil_C": 96,
+          "Desc_NitrogenGas_C": 185
+        },
+        "scarcityCost": 0.22977265885201026,
+        "beltItemsPerMin": 6093.581174000001,
+        "pipeFluidPerMin": 4321.8294000000005,
+        "powerMW": 2779.2,
+        "machines": 161.3430183333333,
+        "recipeIds": [
+          "Recipe_Alternate_PlutoniumFuelUnit_C",
+          "Recipe_PlutoniumCell_C",
+          "Recipe_Plutonium_C",
+          "Recipe_NonFissileUranium_C",
+          "RecipeCustom_Build_GeneratorNuclear_C_Desc_NuclearFuelRod_C",
+          "Recipe_NuclearFuelRod_C",
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_PressureConversionCube_C",
+          "Recipe_FusedModularFrame_C",
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_RadioControlUnit_C"
+        ],
+        "byproducts": {
+          "Desc_PlutoniumFuelRod_C": 1,
+          "Desc_Power_CX": 33333.3,
+          "Desc_HeavyOilResidue_C": 32
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PolyesterFabric_C",
+      "productId": "Desc_Fabric_C",
+      "mam": true,
+      "requires": [],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 2,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.00015873115873015872,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 2.9999949999999997,
+        "powerMW": 60,
+        "machines": 0.06666658333333333,
+        "recipeIds": [
+          "Recipe_Alternate_PolyesterFabric_C",
+          "Recipe_LiquidFuel_C"
+        ],
+        "byproducts": {
+          "Desc_Fabric_C": 1,
+          "Desc_LiquidFuel_C": 1.33333
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PolymerResin_C",
+      "productId": "Desc_PolymerResin_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 2
+        },
+        "scarcityCost": 0.00015873015873015873,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 1.9999949999999997,
+        "powerMW": 30,
+        "machines": 0.033333249999999995,
+        "recipeIds": [
+          "Recipe_LiquidFuel_C"
+        ],
+        "byproducts": {
+          "Desc_PolymerResin_C": 1,
+          "Desc_LiquidFuel_C": 1.33333
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.461538
+        },
+        "scarcityCost": 0.00003663,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 0.46153846153846156,
+        "powerMW": 30,
+        "machines": 0.007692307692307693,
+        "recipeIds": [
+          "Recipe_Alternate_PolymerResin_C"
+        ],
+        "byproducts": {
+          "Desc_PolymerResin_C": 1,
+          "Desc_HeavyOilResidue_C": 0.153846
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PureCateriumIngot_C",
+      "productId": "Desc_GoldIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreGold_C": 3
+        },
+        "scarcityCost": 0.0002,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 2,
+          "Desc_Water_C": 2
+        },
+        "scarcityCost": 0.00013333533333333334,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 2,
+        "powerMW": 30,
+        "machines": 0.08333333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_PureCateriumIngot_C"
+        ],
+        "byproducts": {
+          "Desc_GoldIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PureCopperIngot_C",
+      "productId": "Desc_CopperIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 1
+        },
+        "scarcityCost": 0.000027100271002710027,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 0.4,
+          "Desc_Water_C": 0.266667
+        },
+        "scarcityCost": 0.000010840375068084012,
+        "beltItemsPerMin": 0.4,
+        "pipeFluidPerMin": 0.26666666666666666,
+        "powerMW": 30,
+        "machines": 0.02666666666666667,
+        "recipeIds": [
+          "Recipe_Alternate_PureCopperIngot_C"
+        ],
+        "byproducts": {
+          "Desc_CopperIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PureIronIngot_C",
+      "productId": "Desc_IronIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.03333333333333333,
+        "recipeIds": [
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.538462,
+          "Desc_Water_C": 0.307692
+        },
+        "scarcityCost": 0.000005846800634453855,
+        "beltItemsPerMin": 0.5384615384615385,
+        "pipeFluidPerMin": 0.3076923076923077,
+        "powerMW": 30,
+        "machines": 0.015384615384615385,
+        "recipeIds": [
+          "Recipe_Alternate_PureIronIngot_C"
+        ],
+        "byproducts": {
+          "Desc_IronIngot_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_PureQuartzCrystal_C",
+      "productId": "Desc_QuartzCrystal_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.66667
+        },
+        "scarcityCost": 0.00012345703703703703,
+        "beltItemsPerMin": 1.6666666666666667,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.044444444444444446,
+        "recipeIds": [
+          "Recipe_QuartzCrystal_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.28571,
+          "Desc_Water_C": 0.714286
+        },
+        "scarcityCost": 0.00009523849206377777,
+        "beltItemsPerMin": 1.2857142857142858,
+        "pipeFluidPerMin": 0.7142857142857143,
+        "powerMW": 30,
+        "machines": 0.01904761904761905,
+        "recipeIds": [
+          "Recipe_Alternate_PureQuartzCrystal_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Quartz_Fused_C",
+      "productId": "Desc_QuartzCrystal_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.66667
+        },
+        "scarcityCost": 0.00012345703703703703,
+        "beltItemsPerMin": 1.6666666666666667,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.044444444444444446,
+        "recipeIds": [
+          "Recipe_QuartzCrystal_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.38889,
+          "Desc_Coal_C": 0.666667
+        },
+        "scarcityCost": 0.00011864118991331757,
+        "beltItemsPerMin": 2.0555555555555554,
+        "pipeFluidPerMin": 0,
+        "powerMW": 16,
+        "machines": 0.018518518518518517,
+        "recipeIds": [
+          "Recipe_Alternate_Quartz_Fused_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Quartz_Purified_C",
+      "productId": "Desc_QuartzCrystal_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.66667
+        },
+        "scarcityCost": 0.00012345703703703703,
+        "beltItemsPerMin": 1.6666666666666667,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.044444444444444446,
+        "recipeIds": [
+          "Recipe_QuartzCrystal_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 1.6,
+          "Desc_OreIron_C": 0.0666667,
+          "Desc_NitrogenGas_C": 0.533333,
+          "Desc_Water_C": 0.133333
+        },
+        "scarcityCost": 0.00016368691976682796,
+        "beltItemsPerMin": 1.7777776333333335,
+        "pipeFluidPerMin": 0.7999983333333334,
+        "powerMW": 113,
+        "machines": 0.02222221,
+        "recipeIds": [
+          "Recipe_Alternate_Quartz_Purified_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_QuartzCrystal_C": 1,
+          "Desc_DissolvedSilica_C": 0.8
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Quickwire_C",
+      "productId": "Desc_HighSpeedWire_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreGold_C": 0.6
+        },
+        "scarcityCost": 0.000039999999999999996,
+        "beltItemsPerMin": 0.8,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.03,
+        "recipeIds": [
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_HighSpeedWire_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 0.25,
+          "Desc_OreCopper_C": 0.416667
+        },
+        "scarcityCost": 0.000027958455284552848,
+        "beltItemsPerMin": 1.1666669,
+        "pipeFluidPerMin": 0,
+        "powerMW": 23,
+        "machines": 0.030555564444444447,
+        "recipeIds": [
+          "Recipe_Alternate_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_HighSpeedWire_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_RadioControlSystem_C",
+      "productId": "Desc_ModularFrameLightweight_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 24,
+          "Desc_OreCopper_C": 31,
+          "Desc_RawQuartz_C": 27,
+          "Desc_Coal_C": 12,
+          "Desc_OreIron_C": 15,
+          "Desc_Water_C": 24,
+          "Desc_LiquidOil_C": 48
+        },
+        "scarcityCost": 0.009047430115576755,
+        "beltItemsPerMin": 388,
+        "pipeFluidPerMin": 108,
+        "powerMW": 379,
+        "machines": 10.416666666666668,
+        "recipeIds": [
+          "Recipe_RadioControlUnit_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 16
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 25,
+          "Desc_OreBauxite_C": 30,
+          "Desc_OreCopper_C": 18,
+          "Desc_Coal_C": 15,
+          "Desc_OreIron_C": 10,
+          "Desc_LiquidOil_C": 35,
+          "Desc_Water_C": 30
+        },
+        "scarcityCost": 0.008019676460007927,
+        "beltItemsPerMin": 330.4999741666667,
+        "pipeFluidPerMin": 109.99995,
+        "powerMW": 320,
+        "machines": 7.208331155555555,
+        "recipeIds": [
+          "Recipe_Alternate_RadioControlSystem_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 16.6667
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_RadioControlUnit_1_C",
+      "productId": "Desc_ModularFrameLightweight_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 24,
+          "Desc_OreCopper_C": 31,
+          "Desc_RawQuartz_C": 27,
+          "Desc_Coal_C": 12,
+          "Desc_OreIron_C": 15,
+          "Desc_Water_C": 24,
+          "Desc_LiquidOil_C": 48
+        },
+        "scarcityCost": 0.009047430115576755,
+        "beltItemsPerMin": 388,
+        "pipeFluidPerMin": 108,
+        "powerMW": 379,
+        "machines": 10.416666666666668,
+        "recipeIds": [
+          "Recipe_RadioControlUnit_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 16
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 20,
+          "Desc_OreGold_C": 67.2,
+          "Desc_OreCopper_C": 58.6667,
+          "Desc_RawQuartz_C": 30,
+          "Desc_Coal_C": 10,
+          "Desc_Water_C": 20,
+          "Desc_LiquidOil_C": 12
+        },
+        "scarcityCost": 0.011106929522985809,
+        "beltItemsPerMin": 577.9333866666666,
+        "pipeFluidPerMin": 62,
+        "powerMW": 313,
+        "machines": 13.143335333333333,
+        "recipeIds": [
+          "Recipe_Alternate_RadioControlUnit_1_C",
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_HighSpeedConnector_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_ModularFrameLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 4
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_RecycledRubber_C",
+      "productId": "Desc_Rubber_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.5
+        },
+        "scarcityCost": 0.00011904761904761905,
+        "beltItemsPerMin": 0,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 30,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Rubber_C": 1,
+          "Desc_HeavyOilResidue_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.15909,
+          "Desc_Water_C": 0.0909091
+        },
+        "scarcityCost": 0.00009199136075036984,
+        "beltItemsPerMin": 0.7727273,
+        "pipeFluidPerMin": 1.9545456,
+        "powerMW": 150,
+        "machines": 0.054166671666666666,
+        "recipeIds": [
+          "Recipe_Alternate_RecycledRubber_C",
+          "Recipe_Plastic_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_ResidualFuel_C",
+          "Recipe_ResidualPlastic_C"
+        ],
+        "byproducts": {
+          "Desc_Rubber_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ReinforcedIronPlate_1_C",
+      "productId": "Desc_IronPlateReinforced_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 12
+        },
+        "scarcityCost": 0.0001302931596091205,
+        "beltItemsPerMin": 45,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 1.4,
+        "recipeIds": [
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 13.1667
+        },
+        "scarcityCost": 0.00014296091205211726,
+        "beltItemsPerMin": 53.16671166666667,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 1.5000021666666665,
+        "recipeIds": [
+          "Recipe_Alternate_ReinforcedIronPlate_1_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_ReinforcedIronPlate_2_C",
+      "productId": "Desc_IronPlateReinforced_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 12
+        },
+        "scarcityCost": 0.0001302931596091205,
+        "beltItemsPerMin": 45,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 1.4,
+        "recipeIds": [
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 5,
+          "Desc_OreCopper_C": 3.33333
+        },
+        "scarcityCost": 0.00014462296284526365,
+        "beltItemsPerMin": 26.666659999999997,
+        "pipeFluidPerMin": 0,
+        "powerMW": 31,
+        "machines": 0.8444442777777776,
+        "recipeIds": [
+          "Recipe_Alternate_ReinforcedIronPlate_2_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlateReinforced_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_RocketFuel_Nitro_C",
+      "productId": "Desc_RocketFuel_C",
+      "mam": false,
+      "requires": [],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 1,
+          "Desc_Sulfur_C": 0.666667,
+          "Desc_Coal_C": 0.333333,
+          "Desc_NitrogenGas_C": 0.5
+        },
+        "scarcityCost": 0.0001906403847236294,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 2.1666671666666666,
+        "powerMW": 105,
+        "machines": 0.023333341666666667,
+        "recipeIds": [
+          "Recipe_Alternate_RocketFuel_Nitro_C",
+          "Recipe_LiquidFuel_C"
+        ],
+        "byproducts": {
+          "Desc_RocketFuel_C": 1,
+          "Desc_CompactedCoal_C": 0.166667,
+          "Desc_PolymerResin_C": 0.5
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Rotor_C",
+      "productId": "Desc_Rotor_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 11.25
+        },
+        "scarcityCost": 0.0001221498371335505,
+        "beltItemsPerMin": 58.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 27,
+        "machines": 2,
+        "recipeIds": [
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C"
+        ],
+        "byproducts": {
+          "Desc_Rotor_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 3,
+          "Desc_Coal_C": 3,
+          "Desc_OreCopper_C": 3
+        },
+        "scarcityCost": 0.00018479608872601304,
+        "beltItemsPerMin": 23,
+        "pipeFluidPerMin": 0,
+        "powerMW": 43,
+        "machines": 0.6666666666666666,
+        "recipeIds": [
+          "Recipe_Alternate_Rotor_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Rotor_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_RubberConcrete_C",
+      "productId": "Desc_Cement_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Stone_C": 3
+        },
+        "scarcityCost": 0.00004291845493562232,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Stone_C": 1.11111,
+          "Desc_LiquidOil_C": 0.333333
+        },
+        "scarcityCost": 0.00004235070815450644,
+        "beltItemsPerMin": 1.3333333333333335,
+        "pipeFluidPerMin": 0.333333,
+        "powerMW": 45,
+        "machines": 0.022222211111111112,
+        "recipeIds": [
+          "Recipe_Alternate_RubberConcrete_C",
+          "Recipe_Rubber_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1,
+          "Desc_HeavyOilResidue_C": 0.222222
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Screw_2_C",
+      "productId": "Desc_IronScrew_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 0.25
+        },
+        "scarcityCost": 0.000002714440825190011,
+        "beltItemsPerMin": 0.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 12,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronScrew_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.0769231,
+          "Desc_Coal_C": 0.0769231
+        },
+        "scarcityCost": 0.000002653725814524761,
+        "beltItemsPerMin": 0.2500001692307692,
+        "pipeFluidPerMin": 0,
+        "powerMW": 24,
+        "machines": 0.0068376094017094016,
+        "recipeIds": [
+          "Recipe_Alternate_Screw_2_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_IronScrew_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Screw_C",
+      "productId": "Desc_IronScrew_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 0.25
+        },
+        "scarcityCost": 0.000002714440825190011,
+        "beltItemsPerMin": 0.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 12,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronScrew_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.25
+        },
+        "scarcityCost": 0.000002714440825190011,
+        "beltItemsPerMin": 0.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.028333333333333335,
+        "recipeIds": [
+          "Recipe_Alternate_Screw_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronScrew_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Silica_C",
+      "productId": "Desc_Silica_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 0.6
+        },
+        "scarcityCost": 0.00004444444444444444,
+        "beltItemsPerMin": 0.6000000000000001,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.02666666666666667,
+        "recipeIds": [
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_Silica_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 0.428571,
+          "Desc_Stone_C": 0.714286
+        },
+        "scarcityCost": 0.00004196468383404864,
+        "beltItemsPerMin": 1.1428571428571428,
+        "pipeFluidPerMin": 0,
+        "powerMW": 15,
+        "machines": 0.01904761904761905,
+        "recipeIds": [
+          "Recipe_Alternate_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_Silica_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Silica_Distilled_C",
+      "productId": "Desc_Silica_C",
+      "mam": false,
+      "requires": [
+        "Recipe_Alternate_Quartz_Purified_C"
+      ],
+      "baseline": {
+        "resources": {
+          "Desc_RawQuartz_C": 0.6
+        },
+        "scarcityCost": 0.00004444444444444444,
+        "beltItemsPerMin": 0.6000000000000001,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.02666666666666667,
+        "recipeIds": [
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_Silica_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_RawQuartz_C": 0.888889,
+          "Desc_OreIron_C": 0.037037,
+          "Desc_Stone_C": 0.185185,
+          "Desc_NitrogenGas_C": 0.296296,
+          "Desc_Water_C": 0.148148
+        },
+        "scarcityCost": 0.00009358653478275094,
+        "beltItemsPerMin": 1.172840251851852,
+        "pipeFluidPerMin": 1.2592594481481483,
+        "powerMW": 188,
+        "machines": 0.01604939037037037,
+        "recipeIds": [
+          "Recipe_Alternate_Silica_Distilled_C",
+          "Recipe_Alternate_Quartz_Purified_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_Silica_C": 1,
+          "Desc_QuartzCrystal_C": 0.555556
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SloppyAlumina_C",
+      "productId": "Desc_AluminaSolution_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 1,
+          "Desc_Water_C": 1.5
+        },
+        "scarcityCost": 0.00008130231300813008,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 1.5,
+        "powerMW": 30,
+        "machines": 0.008333333333333333,
+        "recipeIds": [
+          "Recipe_AluminaSolution_C"
+        ],
+        "byproducts": {
+          "Desc_AluminaSolution_C": 1,
+          "Desc_Silica_C": 0.416667
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 0.833333,
+          "Desc_Water_C": 0.833333
+        },
+        "scarcityCost": 0.00006775148373950407,
+        "beltItemsPerMin": 0.8333333333333334,
+        "pipeFluidPerMin": 0.8333333333333334,
+        "powerMW": 30,
+        "machines": 0.004166666666666667,
+        "recipeIds": [
+          "Recipe_Alternate_SloppyAlumina_C"
+        ],
+        "byproducts": {
+          "Desc_AluminaSolution_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Stator_C",
+      "productId": "Desc_Stator_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 4.5,
+          "Desc_Coal_C": 4.5,
+          "Desc_OreCopper_C": 4
+        },
+        "scarcityCost": 0.00026364399758766453,
+        "beltItemsPerMin": 32.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 43,
+        "machines": 0.8499999999999999,
+        "recipeIds": [
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Stator_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 3,
+          "Desc_Coal_C": 3,
+          "Desc_OreGold_C": 4.5
+        },
+        "scarcityCost": 0.0004034952757178829,
+        "beltItemsPerMin": 24.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 43,
+        "machines": 0.5166666666666667,
+        "recipeIds": [
+          "Recipe_Alternate_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_Stator_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteamedCopperSheet_C",
+      "productId": "Desc_CopperSheet_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 2
+        },
+        "scarcityCost": 0.000054200542005420054,
+        "beltItemsPerMin": 4,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.16666666666666669,
+        "recipeIds": [
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperSheet_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 1,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.000027101271002710026,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 1,
+        "powerMW": 34,
+        "machines": 0.07777777777777778,
+        "recipeIds": [
+          "Recipe_Alternate_SteamedCopperSheet_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_CopperSheet_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelBeam_Aluminum_C",
+      "productId": "Desc_SteelPlate_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 4,
+          "Desc_Coal_C": 4
+        },
+        "scarcityCost": 0.0001379937009571773,
+        "beltItemsPerMin": 12,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.15555555555555556,
+        "recipeIds": [
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlate_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 1,
+          "Desc_RawQuartz_C": 0.5,
+          "Desc_Coal_C": 0.5,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.00013015918101443423,
+        "beltItemsPerMin": 5.7499998,
+        "pipeFluidPerMin": 2.5,
+        "powerMW": 84,
+        "machines": 0.09583332444444445,
+        "recipeIds": [
+          "Recipe_Alternate_SteelBeam_Aluminum_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlate_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelBeam_Molded_C",
+      "productId": "Desc_SteelPlate_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 4,
+          "Desc_Coal_C": 4
+        },
+        "scarcityCost": 0.0001379937009571773,
+        "beltItemsPerMin": 12,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.15555555555555556,
+        "recipeIds": [
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlate_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 2.66667,
+          "Desc_Stone_C": 5.33333,
+          "Desc_Coal_C": 2.66667
+        },
+        "scarcityCost": 0.00016829534338680318,
+        "beltItemsPerMin": 15.111124444444444,
+        "pipeFluidPerMin": 0,
+        "powerMW": 36,
+        "machines": 0.20000022222222222,
+        "recipeIds": [
+          "Recipe_Alternate_SteelBeam_Molded_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPlate_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelCanister_C",
+      "productId": "Desc_FluidCanister_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 0.75
+        },
+        "scarcityCost": 0.000059523809523809524,
+        "beltItemsPerMin": 0.5,
+        "pipeFluidPerMin": 0.75,
+        "powerMW": 34,
+        "machines": 0.04166666666666667,
+        "recipeIds": [
+          "Recipe_FluidCanister_C",
+          "Recipe_Plastic_C"
+        ],
+        "byproducts": {
+          "Desc_FluidCanister_C": 1,
+          "Desc_HeavyOilResidue_C": 0.25
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 1,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.000034498425239294326,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.04722222222222222,
+        "recipeIds": [
+          "Recipe_Alternate_SteelCanister_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_FluidCanister_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelCastedPlate_C",
+      "productId": "Desc_IronPlate_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1.5
+        },
+        "scarcityCost": 0.000016286644951140064,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.1,
+        "recipeIds": [
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlate_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.666667,
+          "Desc_Coal_C": 0.333333
+        },
+        "scarcityCost": 0.000015118725252385242,
+        "beltItemsPerMin": 1.6666656666666668,
+        "pipeFluidPerMin": 0,
+        "powerMW": 36,
+        "machines": 0.04074072222222223,
+        "recipeIds": [
+          "Recipe_Alternate_SteelCastedPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_IronPlate_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelPipe_Iron_C",
+      "productId": "Desc_SteelPipe_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1.5,
+          "Desc_Coal_C": 1.5
+        },
+        "scarcityCost": 0.00005174763785894148,
+        "beltItemsPerMin": 4.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.08333333333333334,
+        "recipeIds": [
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPipe_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 4
+        },
+        "scarcityCost": 0.00004343105320304018,
+        "beltItemsPerMin": 8,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.17333333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_SteelPipe_Iron_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPipe_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelPipe_Molded_C",
+      "productId": "Desc_SteelPipe_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1.5,
+          "Desc_Coal_C": 1.5
+        },
+        "scarcityCost": 0.00005174763785894148,
+        "beltItemsPerMin": 4.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.08333333333333334,
+        "recipeIds": [
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPipe_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 1,
+          "Desc_Stone_C": 1.8,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.00006024949820066772,
+        "beltItemsPerMin": 5.4,
+        "pipeFluidPerMin": 0,
+        "powerMW": 36,
+        "machines": 0.08222222222222222,
+        "recipeIds": [
+          "Recipe_Alternate_SteelPipe_Molded_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_SteelPipe_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SteelRod_C",
+      "productId": "Desc_IronRod_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreIron_C": 1
+        },
+        "scarcityCost": 0.000010857763300760044,
+        "beltItemsPerMin": 2,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.1,
+        "recipeIds": [
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_IronRod_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.25,
+          "Desc_Coal_C": 0.25
+        },
+        "scarcityCost": 0.000008624606309823581,
+        "beltItemsPerMin": 0.75,
+        "pipeFluidPerMin": 0,
+        "powerMW": 20,
+        "machines": 0.02638888888888889,
+        "recipeIds": [
+          "Recipe_Alternate_SteelRod_C",
+          "Recipe_IngotSteel_C"
+        ],
+        "byproducts": {
+          "Desc_IronRod_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_SuperStateComputer_C",
+      "productId": "Desc_ComputerSuper_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 158,
+          "Desc_OreGold_C": 124.8,
+          "Desc_LiquidOil_C": 252
+        },
+        "scarcityCost": 0.032601842818428185,
+        "beltItemsPerMin": 1120.4,
+        "pipeFluidPerMin": 252,
+        "powerMW": 654,
+        "machines": 36.77333333333333,
+        "recipeIds": [
+          "Recipe_ComputerSuper_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_Wire_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C",
+          "Recipe_HighSpeedConnector_C"
+        ],
+        "byproducts": {
+          "Desc_ComputerSuper_C": 1,
+          "Desc_HeavyOilResidue_C": 84
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreCopper_C": 100.5,
+          "Desc_RawQuartz_C": 2.5,
+          "Desc_OreBauxite_C": 35,
+          "Desc_OreGold_C": 12,
+          "Desc_Sulfur_C": 25,
+          "Desc_Coal_C": 14.25,
+          "Desc_OreIron_C": 6.75,
+          "Desc_LiquidOil_C": 144,
+          "Desc_Water_C": 55
+        },
+        "scarcityCost": 0.020707901454532582,
+        "beltItemsPerMin": 660.500002,
+        "pipeFluidPerMin": 281.5,
+        "powerMW": 651,
+        "machines": 21.50694453333333,
+        "recipeIds": [
+          "Recipe_Alternate_SuperStateComputer_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_Plastic_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_SulfuricAcid_C",
+          "Recipe_Battery_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_Wire_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Cable_C"
+        ],
+        "byproducts": {
+          "Desc_ComputerSuper_C": 1,
+          "Desc_HeavyOilResidue_C": 48
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_TurboBlendFuel_C",
+      "productId": "Desc_LiquidTurboFuel_C",
+      "mam": false,
+      "requires": [],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.75,
+          "Desc_Water_C": 0.0833333,
+          "Desc_Sulfur_C": 0.5
+        },
+        "scarcityCost": 0.00018518526851848518,
+        "beltItemsPerMin": 1.2499999,
+        "pipeFluidPerMin": 2.9999989666666664,
+        "powerMW": 195,
+        "machines": 0.08055552888888888,
+        "recipeIds": [
+          "Recipe_Alternate_TurboBlendFuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_ResidualPlastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_PetroleumCoke_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidTurboFuel_C": 1,
+          "Desc_Plastic_C": 0.0833333,
+          "Desc_Rubber_C": 0.833333
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_TurboHeavyFuel_C",
+      "productId": "Desc_LiquidTurboFuel_C",
+      "mam": false,
+      "requires": [
+        "Recipe_Alternate_EnrichedCoal_C"
+      ],
+      "baseline": null,
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.875,
+          "Desc_Sulfur_C": 1,
+          "Desc_Coal_C": 1
+        },
+        "scarcityCost": 0.00026504277834065067,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 3.125,
+        "powerMW": 75,
+        "machines": 0.13583333333333333,
+        "recipeIds": [
+          "Recipe_Alternate_TurboHeavyFuel_C",
+          "Recipe_Rubber_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidTurboFuel_C": 1,
+          "Desc_Rubber_C": 1.25
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_TurboMotor_1_C",
+      "productId": "Desc_MotorLightweight_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 88,
+          "Desc_OreCopper_C": 155.333,
+          "Desc_RawQuartz_C": 74,
+          "Desc_Coal_C": 80,
+          "Desc_OreIron_C": 156,
+          "Desc_Water_C": 108,
+          "Desc_LiquidOil_C": 144,
+          "Desc_NitrogenGas_C": 100
+        },
+        "scarcityCost": 0.04019259621376695,
+        "beltItemsPerMin": 1988.6663133333334,
+        "pipeFluidPerMin": 484,
+        "powerMW": 923,
+        "machines": 56.13332133333333,
+        "recipeIds": [
+          "Recipe_MotorTurbo_C",
+          "Recipe_CoolingSystem_C",
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_RadioControlUnit_C",
+          "Recipe_Silica_C",
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C"
+        ],
+        "byproducts": {
+          "Desc_MotorLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 64
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 156,
+          "Desc_Coal_C": 68.25,
+          "Desc_OreCopper_C": 138.333,
+          "Desc_RawQuartz_C": 81,
+          "Desc_OreBauxite_C": 72,
+          "Desc_OreGold_C": 20,
+          "Desc_Water_C": 72,
+          "Desc_LiquidOil_C": 144
+        },
+        "scarcityCost": 0.031671783339331544,
+        "beltItemsPerMin": 1932.6662183333337,
+        "pipeFluidPerMin": 324,
+        "powerMW": 969,
+        "machines": 55.3027533888889,
+        "recipeIds": [
+          "Recipe_Alternate_TurboMotor_1_C",
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_RadioControlUnit_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_AILimiter_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_MotorLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 48
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_TurboPressureMotor_C",
+      "productId": "Desc_MotorLightweight_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 88,
+          "Desc_OreCopper_C": 155.333,
+          "Desc_RawQuartz_C": 74,
+          "Desc_Coal_C": 80,
+          "Desc_OreIron_C": 156,
+          "Desc_Water_C": 108,
+          "Desc_LiquidOil_C": 144,
+          "Desc_NitrogenGas_C": 100
+        },
+        "scarcityCost": 0.04019259621376695,
+        "beltItemsPerMin": 1988.6663133333334,
+        "pipeFluidPerMin": 484,
+        "powerMW": 923,
+        "machines": 56.13332133333333,
+        "recipeIds": [
+          "Recipe_MotorTurbo_C",
+          "Recipe_CoolingSystem_C",
+          "Recipe_HeatSink_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_Rubber_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_RadioControlUnit_C",
+          "Recipe_Silica_C",
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C"
+        ],
+        "byproducts": {
+          "Desc_MotorLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 64
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 216,
+          "Desc_Stone_C": 45,
+          "Desc_Coal_C": 117.75,
+          "Desc_OreCopper_C": 63,
+          "Desc_RawQuartz_C": 51.75,
+          "Desc_OreBauxite_C": 73.5,
+          "Desc_Water_C": 73.5,
+          "Desc_LiquidOil_C": 48,
+          "Desc_NitrogenGas_C": 60.5
+        },
+        "scarcityCost": 0.026140265779053012,
+        "beltItemsPerMin": 1773.125,
+        "pipeFluidPerMin": 292.25,
+        "powerMW": 842,
+        "machines": 44.74374999999999,
+        "recipeIds": [
+          "Recipe_Alternate_TurboPressureMotor_C",
+          "Recipe_Motor_C",
+          "Recipe_Rotor_C",
+          "Recipe_IronRod_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Screw_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_PressureConversionCube_C",
+          "Recipe_FusedModularFrame_C",
+          "Recipe_ModularFrameHeavy_C",
+          "Recipe_ModularFrame_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_IronPlate_C",
+          "Recipe_EncasedIndustrialBeam_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_Concrete_C",
+          "Recipe_AluminumCasing_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Plastic_C",
+          "Recipe_PackagedNitrogen_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_GasTank_C",
+          "Recipe_Silica_C",
+          "Recipe_RadioControlUnit_C"
+        ],
+        "byproducts": {
+          "Desc_MotorLightweight_C": 1,
+          "Desc_HeavyOilResidue_C": 16
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_UraniumCell_1_C",
+      "productId": "Desc_UraniumCell_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreUranium_C": 2,
+          "Desc_Sulfur_C": 1.2,
+          "Desc_Stone_C": 1.8,
+          "Desc_Water_C": 1.2
+        },
+        "scarcityCost": 0.0010892443364534368,
+        "beltItemsPerMin": 5.6000000000000005,
+        "pipeFluidPerMin": 2.8,
+        "powerMW": 109,
+        "machines": 0.10400000000000001,
+        "recipeIds": [
+          "Recipe_UraniumCell_C",
+          "Recipe_Concrete_C",
+          "Recipe_SulfuricAcid_C"
+        ],
+        "byproducts": {
+          "Desc_UraniumCell_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreUranium_C": 1.25,
+          "Desc_OreGold_C": 2.25,
+          "Desc_RawQuartz_C": 0.45,
+          "Desc_Sulfur_C": 1.25
+        },
+        "scarcityCost": 0.0008943121693121693,
+        "beltItemsPerMin": 10.45,
+        "pipeFluidPerMin": 0,
+        "powerMW": 67,
+        "machines": 0.1825,
+        "recipeIds": [
+          "Recipe_Alternate_UraniumCell_1_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_UraniumCell_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_WetConcrete_C",
+      "productId": "Desc_Cement_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_Stone_C": 3
+        },
+        "scarcityCost": 0.00004291845493562232,
+        "beltItemsPerMin": 3,
+        "pipeFluidPerMin": 0,
+        "powerMW": 4,
+        "machines": 0.06666666666666667,
+        "recipeIds": [
+          "Recipe_Concrete_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_Stone_C": 1.5,
+          "Desc_Water_C": 1.25
+        },
+        "scarcityCost": 0.00002146047746781116,
+        "beltItemsPerMin": 1.5,
+        "pipeFluidPerMin": 1.25,
+        "powerMW": 30,
+        "machines": 0.0125,
+        "recipeIds": [
+          "Recipe_Alternate_WetConcrete_C"
+        ],
+        "byproducts": {
+          "Desc_Cement_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Wire_1_C",
+      "productId": "Desc_Wire_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 0.5
+        },
+        "scarcityCost": 0.000013550135501355014,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreIron_C": 0.555556
+        },
+        "scarcityCost": 0.0000060320955483170476,
+        "beltItemsPerMin": 1.1111115555555555,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.06296297777777778,
+        "recipeIds": [
+          "Recipe_Alternate_Wire_1_C",
+          "Recipe_IngotIron_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_Alternate_Wire_2_C",
+      "productId": "Desc_Wire_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreCopper_C": 0.5
+        },
+        "scarcityCost": 0.000013550135501355014,
+        "beltItemsPerMin": 1,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.05,
+        "recipeIds": [
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreGold_C": 0.375
+        },
+        "scarcityCost": 0.000025,
+        "beltItemsPerMin": 0.5,
+        "pipeFluidPerMin": 0,
+        "powerMW": 8,
+        "machines": 0.016666666666666666,
+        "recipeIds": [
+          "Recipe_Alternate_Wire_2_C",
+          "Recipe_IngotCaterium_C"
+        ],
+        "byproducts": {
+          "Desc_Wire_C": 1
+        }
+      }
+    },
+    {
+      "recipeId": "Recipe_PureAluminumIngot_C",
+      "productId": "Desc_AluminumIngot_C",
+      "mam": false,
+      "requires": [],
+      "baseline": {
+        "resources": {
+          "Desc_OreBauxite_C": 1,
+          "Desc_RawQuartz_C": 0.5,
+          "Desc_Coal_C": 0.5,
+          "Desc_Water_C": 1
+        },
+        "scarcityCost": 0.00013015918101443423,
+        "beltItemsPerMin": 4.7499998,
+        "pipeFluidPerMin": 2.5,
+        "powerMW": 80,
+        "machines": 0.05138888,
+        "recipeIds": [
+          "Recipe_IngotAluminum_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_Silica_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumIngot_C": 1
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_OreBauxite_C": 1.33333,
+          "Desc_Coal_C": 0.666667,
+          "Desc_Water_C": 1.33333
+        },
+        "scarcityCost": 0.00012416259551070692,
+        "beltItemsPerMin": 3.999996666666667,
+        "pipeFluidPerMin": 3.3333283333333332,
+        "powerMW": 64,
+        "machines": 0.04999997222222222,
+        "recipeIds": [
+          "Recipe_PureAluminumIngot_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C"
+        ],
+        "byproducts": {
+          "Desc_AluminumIngot_C": 1,
+          "Desc_Silica_C": 0.555556
+        }
+      }
+    }
+  ]
+}

@@ -16,7 +16,8 @@
     "extract-world-nodes": "tsx scripts/extractWorldNodes.ts",
     "generate-pwa-icons": "tsx scripts/generatePwaIcons.ts",
     "generate-map-tiles": "tsx scripts/generateMapTiles.ts",
-    "dump-save": "tsx scripts/dumpSavegame.ts"
+    "dump-save": "tsx scripts/dumpSavegame.ts",
+    "rank-alternates": "node scripts/runWithAppCode.mjs scripts/rankAlternates.ts"
   },
   "dependencies": {
     "@caldwell619/react-kanban": "^0.0.11",

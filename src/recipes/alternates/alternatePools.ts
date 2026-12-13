@@ -45,31 +45,44 @@ export function getAlternatePoolRecipeIds(
   return [...new Set([...pool, alternate.id, ...extra])];
 }
 
-/** Alternates that make ingredients the base pool cannot provide. One level deep. */
-export function findRequiredAlternates(alternate: FactoryRecipe): string[] {
-  const pool = getBasePoolRecipeIds().map(id => recipesById.get(id)!);
-  const required = new Set<string>();
-  for (const { resource } of alternate.ingredients) {
-    if (isWorldResource(resource)) continue;
-    if (pool.some(r => makes(r, resource))) continue;
-    for (const r of AllFactoryRecipes) {
-      if (r.id !== alternate.id && isAlternateRecipe(r) && makes(r, resource)) {
-        required.add(r.id);
+export function findAlternatesMaking(itemId: string): string[] {
+  return AllFactoryRecipes.filter(
+    r => isAlternateRecipe(r) && makes(r, itemId),
+  ).map(r => r.id);
+}
+
+let obtainable: Set<string> | null = null;
+
+/** Items reachable from world resources through any chain of recipes. */
+function getObtainableItems(): Set<string> {
+  if (obtainable) return obtainable;
+  const items = new Set<string>();
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const recipe of AllFactoryRecipes) {
+      const ready = recipe.ingredients.every(
+        i => isWorldResource(i.resource) || items.has(i.resource),
+      );
+      if (!ready) continue;
+      for (const p of recipe.products) {
+        if (!items.has(p.resource)) {
+          items.add(p.resource);
+          changed = true;
+        }
       }
     }
   }
-  return [...required];
+  obtainable = items;
+  return items;
 }
 
-/** Ingredients no recipe makes and no extractor provides, such as Wood. */
+/** Ingredients no chain of recipes can make from world resources, such as Wood or Biomass. */
 export function findUnobtainableIngredients(
   alternate: FactoryRecipe,
 ): string[] {
+  const items = getObtainableItems();
   return alternate.ingredients
     .map(i => i.resource)
-    .filter(
-      resource =>
-        !isWorldResource(resource) &&
-        !AllFactoryRecipes.some(r => makes(r, resource)),
-    );
+    .filter(resource => !isWorldResource(resource) && !items.has(resource));
 }

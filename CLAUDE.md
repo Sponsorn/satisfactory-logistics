@@ -43,6 +43,7 @@ npm run dev        # starts Vite dev server at http://localhost:5173
 | `npm run format` | Biome auto-format `src/` (write in place) |
 | `npm run parse-docs` | Parse Satisfactory game data files into JSON (see below) |
 | `npm run supabase:types` | Regenerate `src/core/database.types.ts` from Supabase schema |
+| `npm run rank-alternates` | Recompute alternate recipe metrics (`src/recipes/AlternateRecipeMetrics.json`) for the Codex ranking page |
 
 ---
 
@@ -238,7 +239,8 @@ Tests import production code directly via `@/` alias. No mocking of Zustand stor
 1. Export the updated `Docs.json` from the game (via FModel or game files).
 2. Copy it to `data/docs-en.json`.
 3. Run `npm run parse-docs` to regenerate `src/recipes/*.json`.
-4. Commit the updated JSON data files.
+4. Run `npm run rank-alternates` to recompute the alternate recipe ranking data.
+5. Commit the updated JSON data files.
 
 ### Regenerating Item Icons
 

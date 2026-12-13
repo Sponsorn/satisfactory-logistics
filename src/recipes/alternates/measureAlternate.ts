@@ -2,12 +2,12 @@ import type { Highs } from 'highs';
 import { AllFactoryItemsMap, FactoryItemForm } from '@/recipes/FactoryItem';
 import type { FactoryRecipe } from '@/recipes/FactoryRecipe';
 import { isMAMRecipe } from '@/recipes/graph/SchematicGraph';
-import { getWorldResourceMax } from '@/recipes/WorldResources';
+import { getWorldResourceMax, isWorldResource } from '@/recipes/WorldResources';
 import { solveProduction } from '@/solver/algorithm/solveProduction';
 import { calculateMachineNodeBuildings } from '@/solver/layout/nodes/machine-node/postprocess/calculateMachineNodeBuildings';
 import type { AlternateMetricsEntry, PlanMetrics } from './AlternateMetrics';
 import {
-  findRequiredAlternates,
+  findAlternatesMaking,
   findUnobtainableIngredients,
   getAlternatePoolRecipeIds,
   getBasePoolRecipeIds,
@@ -76,6 +76,20 @@ export function measurePlan(
   return metrics;
 }
 
+/** Ingredients the base pool cannot actually produce, even if a recipe lists them. */
+function findBlockingIngredients(
+  highs: Highs,
+  alternate: FactoryRecipe,
+): string[] {
+  return alternate.ingredients
+    .map(i => i.resource)
+    .filter(
+      resource =>
+        !isWorldResource(resource) &&
+        !measurePlan(highs, getBasePoolRecipeIds(), resource, 1),
+    );
+}
+
 export function measureAlternate(
   highs: Highs,
   alternate: FactoryRecipe,
@@ -112,14 +126,19 @@ export function measureAlternate(
     targetPerMin,
   );
   if (!plan) {
-    entry.requires = findRequiredAlternates(alternate);
-    if (entry.requires.length > 0) {
+    const candidates = findBlockingIngredients(highs, alternate).flatMap(
+      findAlternatesMaking,
+    );
+    if (candidates.length > 0) {
       plan = measurePlan(
         highs,
-        getAlternatePoolRecipeIds(alternate, entry.requires),
+        getAlternatePoolRecipeIds(alternate, candidates),
         productId,
         targetPerMin,
       );
+      entry.requires = plan
+        ? candidates.filter(id => plan!.recipeIds.includes(id))
+        : candidates;
     }
   }
 

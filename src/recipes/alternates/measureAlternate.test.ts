@@ -60,6 +60,21 @@ describe('measureAlternate', () => {
     expect(entry.alternate).not.toBeNull();
   });
 
+  test('adds a needed alternate even when a fuel recipe lists the ingredient as a byproduct', () => {
+    // Arrange: Compacted Coal only comes from its alternate in practice;
+    // Rocket Fuel makes it as a byproduct but needs it upstream.
+    const fineBlackPowder = recipeNamed('Alternate: Fine Black Powder');
+
+    // Act
+    const entry = measureAlternate(highs, fineBlackPowder, 1);
+
+    // Assert
+    expect(entry.requires).toEqual([
+      recipeNamed('Alternate: Compacted Coal').id,
+    ]);
+    expect(entry.alternate).not.toBeNull();
+  });
+
   test('marks hand-gathered alternates as unplannable', () => {
     // Act
     const entry = measureAlternate(
