@@ -1,0 +1,115 @@
+import type { Highs } from 'highs';
+import { beforeAll, describe, expect, test } from 'vitest';
+import { AllFactoryRecipes, type FactoryRecipe } from '@/recipes/FactoryRecipe';
+import { loadHighs } from '@/solver/algorithm/solveProduction';
+import { measureAlternate } from './measureAlternate';
+
+function recipeNamed(name: string): FactoryRecipe {
+  const recipe = AllFactoryRecipes.find(r => r.name === name);
+  if (!recipe) throw new Error(`No recipe named ${name}`);
+  return recipe;
+}
+
+let highs: Highs;
+
+beforeAll(async () => {
+  highs = await loadHighs();
+});
+
+describe('measureAlternate', () => {
+  test('a screw-heavy alternate moves more belt items than the default chain', () => {
+    // Arrange
+    const boltedPlate = recipeNamed('Alternate: Bolted Iron Plate');
+
+    // Act
+    const entry = measureAlternate(highs, boltedPlate, 60);
+
+    // Assert
+    expect(entry.alternate!.recipeIds).toContain(boltedPlate.id);
+    expect(entry.alternate!.beltItemsPerMin).toBeGreaterThan(
+      entry.baseline!.beltItemsPerMin,
+    );
+  });
+
+  test('a screw-free alternate moves fewer belt items than the default chain', () => {
+    // Act
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Stitched Iron Plate'),
+      60,
+    );
+
+    // Assert
+    expect(entry.alternate!.beltItemsPerMin).toBeLessThan(
+      entry.baseline!.beltItemsPerMin,
+    );
+  });
+
+  test('adds the alternate an ingredient depends on', () => {
+    // Act
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Distilled Silica'),
+      60,
+    );
+
+    // Assert
+    expect(entry.requires).toEqual([
+      recipeNamed('Alternate: Quartz Purification').id,
+    ]);
+    expect(entry.alternate).not.toBeNull();
+  });
+
+  test('marks hand-gathered alternates as unplannable', () => {
+    // Act
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Charcoal'),
+      60,
+    );
+
+    // Assert
+    expect(entry.alternate).toBeNull();
+    expect(entry.reason).toMatch(/^needs hand-gathered /);
+  });
+
+  test('rejects a plan that makes the product without the alternate', () => {
+    // Arrange: Heavy Oil Residue is also a byproduct of default refinery
+    // recipes, so the solver may never run this alternate.
+    const alternate = recipeNamed('Alternate: Heavy Oil Residue');
+
+    // Act
+    const entry = measureAlternate(highs, alternate, 60);
+
+    // Assert
+    if (entry.alternate) {
+      expect(entry.alternate.recipeIds).toContain(alternate.id);
+    } else {
+      expect(entry.reason).toBe('made without this recipe');
+    }
+  });
+
+  test('baseline is null when the pool cannot make the product', () => {
+    // Act
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Automated Miner'),
+      60,
+    );
+
+    // Assert
+    expect(entry.baseline).toBeNull();
+  });
+
+  test('flags MAM research alternates', () => {
+    // Act
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Compacted Coal'),
+      60,
+    );
+
+    // Assert
+    expect(entry.mam).toBe(true);
+  });
+});
