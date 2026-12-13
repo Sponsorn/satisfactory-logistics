@@ -77,6 +77,7 @@ Rebuild with `npm --prefix tools/mcp-server run build` after pulling changes to 
 | `get_status` | Whether the app tab is reachable, the selected game, and the newest save |
 | `list_saves` | Save files, newest first |
 | `read_save` | Session, play time, unlocked alternates, building counts, and production lines grouped by recipe |
+| `locate_buildings` | Where machines stand, in world meters: grouped into areas with their recipes, or one entry per machine |
 | `search_game_data` / `get_recipe` | Look up items and recipes with per-minute rates |
 | `solve_production` | Solve without touching the app |
 | `create_factory` | Solve, then add the factory to the open app. If the app can't be reached, it writes `tools/mcp-server/exports/<name>.factory.json` for Factories → Import. |

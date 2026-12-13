@@ -12,6 +12,7 @@ import {
   inspectSavegame,
 } from '@/recipes/savegame/inspectSavegame';
 import { buildingName, itemName } from './gameData';
+import { type MachineLocation, readMachineLocation } from './locations';
 
 /** Default Windows location; override with SL_SAVE_DIR. */
 export function saveRoot(): string {
@@ -104,6 +105,7 @@ export interface ParsedSave {
   inspect: InspectSummary;
   buildingCounts: Record<string, number>;
   production: ProductionLine[];
+  machines: MachineLocation[];
 }
 
 interface PropertyLike {
@@ -125,6 +127,7 @@ function numberValue(prop: PropertyLike | undefined): number | undefined {
 function summarizeBuildings(save: SatisfactorySave) {
   const buildingCounts: Record<string, number> = {};
   const lines = new Map<string, { machines: number; clockSum: number }>();
+  const machines: MachineLocation[] = [];
   for (const level of Object.values(save.levels)) {
     for (const raw of level.objects) {
       const obj = raw as {
@@ -136,6 +139,8 @@ function summarizeBuildings(save: SatisfactorySave) {
       if (!AllFactoryBuildingsMap[classId]) continue;
       const label = buildingName(classId);
       buildingCounts[label] = (buildingCounts[label] ?? 0) + 1;
+      const location = readMachineLocation(raw);
+      if (location) machines.push(location);
 
       const recipeId = objectRefTail(obj.properties?.mCurrentRecipe);
       if (!recipeId || !AllFactoryRecipesMap[recipeId]) continue;
@@ -167,7 +172,7 @@ function summarizeBuildings(save: SatisfactorySave) {
     },
   );
   production.sort((a, b) => a.product.localeCompare(b.product));
-  return { buildingCounts, production };
+  return { buildingCounts, production, machines };
 }
 
 const cache = new Map<string, ParsedSave>();
@@ -181,7 +186,7 @@ function parseFile(file: SaveFileInfo): ParsedSave {
     buf.byteOffset + buf.byteLength,
   ) as ArrayBuffer;
   const save = Parser.ParseSave(file.name, bytes);
-  const { buildingCounts, production } = summarizeBuildings(save);
+  const { buildingCounts, production, machines } = summarizeBuildings(save);
   return {
     file,
     sessionName: save.header.sessionName,
@@ -192,6 +197,7 @@ function parseFile(file: SaveFileInfo): ParsedSave {
     inspect: inspectSavegame(save),
     buildingCounts,
     production,
+    machines,
   };
 }
 

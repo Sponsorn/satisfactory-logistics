@@ -8,6 +8,7 @@ import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js'
 import { z } from 'zod';
 import { appUrl, BridgeUnavailableError, callApp } from './bridge';
 import { describeRecipe, resolveRecipe, searchGameData } from './gameData';
+import { clusterMachines } from './locations';
 import {
   listSaves,
   loadSave,
@@ -223,6 +224,77 @@ server.registerTool(
   async ({ save, detail }) => {
     try {
       return text(describeSave(await loadSave(save), detail !== false));
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'locate_buildings',
+  {
+    title: 'Locate machines in a save',
+    description:
+      'Returns where machines stand in the world, from a save (the newest by default). By default groups nearby machines into areas with their center, bounds and recipes; set list_machines for one entry per machine. Coordinates are game world meters, z is height. Belts, pipes, power poles and foundations are left out.',
+    inputSchema: {
+      save: z.string().optional().describe('Save name, part of a name, or path'),
+      category: z
+        .enum(['production', 'power', 'storage', 'all'])
+        .optional()
+        .describe('Which machines to include (default production: manufacturers and extractors)'),
+      building: z
+        .string()
+        .optional()
+        .describe('Only buildings whose name contains this text, e.g. "Smelter"'),
+      recipe: z
+        .string()
+        .optional()
+        .describe('Only machines whose recipe or product contains this text'),
+      area_radius_m: z
+        .number()
+        .positive()
+        .optional()
+        .describe('Machines closer than this (meters, horizontally) share an area. Default 100'),
+      list_machines: z
+        .boolean()
+        .optional()
+        .describe('Return each machine instead of grouped areas (default false)'),
+      limit: z.number().int().positive().optional().describe('Most entries to return (default 100)'),
+    },
+  },
+  async ({ save, category, building, recipe, area_radius_m, list_machines, limit }) => {
+    try {
+      const parsed = await loadSave(save);
+      const wantCategory = category ?? 'production';
+      const buildingNeedle = building?.toLowerCase();
+      const recipeNeedle = recipe?.toLowerCase();
+      const machines = parsed.machines.filter(
+        m =>
+          (wantCategory === 'all' || m.category === wantCategory) &&
+          (!buildingNeedle || m.building.toLowerCase().includes(buildingNeedle)) &&
+          (!recipeNeedle ||
+            m.recipe?.toLowerCase().includes(recipeNeedle) ||
+            m.product?.toLowerCase().includes(recipeNeedle)),
+      );
+      const max = limit ?? 100;
+      const header = {
+        file: parsed.file.name,
+        modified: parsed.file.modified,
+        units: 'meters',
+        matchingMachines: machines.length,
+      };
+      if (list_machines) {
+        return text({ ...header, truncated: machines.length > max, machines: machines.slice(0, max) });
+      }
+      const radius = area_radius_m ?? 100;
+      const areas = clusterMachines(machines, radius);
+      return text({
+        ...header,
+        areaRadiusM: radius,
+        areaCount: areas.length,
+        truncated: areas.length > max,
+        areas: areas.slice(0, max),
+      });
     } catch (error) {
       return errorText(error);
     }
