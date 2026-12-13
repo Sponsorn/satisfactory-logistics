@@ -4,9 +4,8 @@ import { AllFactoryRecipesMap } from '@/recipes/FactoryRecipe';
 import type { ScoredAlternate } from './scoreAlternates';
 
 /**
- * Alternates in the game's recipe list, or null when the list says nothing
- * about ownership: missing, or holding no alternates (migrations and imports
- * often set it to the default recipes only).
+ * Alternates in the game's recipe list, or null when the list has none:
+ * migrations and imports often set it to the default recipes only.
  */
 export function ownedAlternateIds(
   allowedRecipes: readonly string[] | undefined,

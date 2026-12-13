@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T20:24:05.939Z",
+  "generatedAt": "2026-12-13T20:32:34.514Z",
   "targetPerMin": 1,
   "entries": [
     {
@@ -166,10 +166,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.1,
-        "recipeIds": [
-          "Recipe_IronRod_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IronRod_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronRod_C": 1
         }
@@ -378,9 +375,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_IngotCaterium_C"
-        ],
+        "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
           "Desc_GoldIngot_C": 1
         }
@@ -419,9 +414,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_IngotCaterium_C"
-        ],
+        "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
           "Desc_GoldIngot_C": 1
         }
@@ -682,10 +675,7 @@
         "pipeFluidPerMin": 0.75,
         "powerMW": 34,
         "machines": 0.04166666666666667,
-        "recipeIds": [
-          "Recipe_FluidCanister_C",
-          "Recipe_Plastic_C"
-        ],
+        "recipeIds": ["Recipe_FluidCanister_C", "Recipe_Plastic_C"],
         "byproducts": {
           "Desc_FluidCanister_C": 1,
           "Desc_HeavyOilResidue_C": 0.25
@@ -727,10 +717,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.1,
-        "recipeIds": [
-          "Recipe_IronPlate_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IronPlate_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronPlate_C": 1
         }
@@ -772,9 +759,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.022222222222222223,
-        "recipeIds": [
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelIngot_C": 1
         }
@@ -933,9 +918,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_Concrete_C"
-        ],
+        "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
           "Desc_Cement_C": 1
         }
@@ -950,10 +933,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 19,
         "machines": 0.028,
-        "recipeIds": [
-          "Recipe_Alternate_Concrete_C",
-          "Recipe_Silica_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Concrete_C", "Recipe_Silica_C"],
         "byproducts": {
           "Desc_Cement_C": 1
         }
@@ -1050,9 +1030,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -1067,9 +1045,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.01,
-        "recipeIds": [
-          "Recipe_Alternate_CopperAlloyIngot_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_CopperAlloyIngot_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -1089,9 +1065,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -1130,9 +1104,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -1372,9 +1344,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Diamond_C"
-        ],
+        "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1389,9 +1359,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Alternate_Diamond_Cloudy_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Diamond_Cloudy_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1411,9 +1379,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Diamond_C"
-        ],
+        "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1427,9 +1393,7 @@
         "pipeFluidPerMin": 5,
         "powerMW": 0.1,
         "machines": 0.025,
-        "recipeIds": [
-          "Recipe_Alternate_Diamond_OilBased_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Diamond_OilBased_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1449,9 +1413,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Diamond_C"
-        ],
+        "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1490,9 +1452,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Diamond_C"
-        ],
+        "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1530,9 +1490,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 0.1,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Diamond_C"
-        ],
+        "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
@@ -1554,9 +1512,7 @@
         "pipeFluidPerMin": 1.5,
         "powerMW": 30,
         "machines": 0.025,
-        "recipeIds": [
-          "Recipe_LiquidFuel_C"
-        ],
+        "recipeIds": ["Recipe_LiquidFuel_C"],
         "byproducts": {
           "Desc_LiquidFuel_C": 1,
           "Desc_PolymerResin_C": 0.75
@@ -1572,10 +1528,7 @@
         "pipeFluidPerMin": 2.25,
         "powerMW": 105,
         "machines": 0.035,
-        "recipeIds": [
-          "Recipe_Alternate_DilutedFuel_C",
-          "Recipe_Rubber_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_DilutedFuel_C", "Recipe_Rubber_C"],
         "byproducts": {
           "Desc_LiquidFuel_C": 1,
           "Desc_Rubber_C": 0.5
@@ -1714,10 +1667,7 @@
         "pipeFluidPerMin": 1.6666671666666668,
         "powerMW": 60,
         "machines": 0.008333336111111112,
-        "recipeIds": [
-          "Recipe_AluminumScrap_C",
-          "Recipe_AluminaSolution_C"
-        ],
+        "recipeIds": ["Recipe_AluminumScrap_C", "Recipe_AluminaSolution_C"],
         "byproducts": {
           "Desc_AluminumScrap_C": 1,
           "Desc_Silica_C": 0.277778
@@ -1924,9 +1874,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 15,
         "machines": 0.04,
-        "recipeIds": [
-          "Recipe_Alternate_EnrichedCoal_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_EnrichedCoal_C"],
         "byproducts": {
           "Desc_CompactedCoal_C": 1
         }
@@ -2103,10 +2051,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Wire_C",
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_Wire_C": 1
         }
@@ -2135,9 +2080,7 @@
       "recipeId": "Recipe_Alternate_Gunpowder_1_C",
       "productId": "Desc_Gunpowder_C",
       "mam": false,
-      "requires": [
-        "Recipe_Alternate_EnrichedCoal_C"
-      ],
+      "requires": ["Recipe_Alternate_EnrichedCoal_C"],
       "baseline": {
         "resources": {
           "Desc_Coal_C": 0.5,
@@ -2148,9 +2091,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 15,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_Gunpowder_C"
-        ],
+        "recipeIds": ["Recipe_Gunpowder_C"],
         "byproducts": {
           "Desc_Gunpowder_C": 1
         }
@@ -2401,9 +2342,7 @@
         "pipeFluidPerMin": 1.5,
         "powerMW": 30,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Rubber_C"
-        ],
+        "recipeIds": ["Recipe_Rubber_C"],
         "byproducts": {
           "Desc_HeavyOilResidue_C": 1,
           "Desc_Rubber_C": 1
@@ -2418,9 +2357,7 @@
         "pipeFluidPerMin": 0.75,
         "powerMW": 30,
         "machines": 0.025,
-        "recipeIds": [
-          "Recipe_Alternate_HeavyOilResidue_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_HeavyOilResidue_C"],
         "byproducts": {
           "Desc_HeavyOilResidue_C": 1,
           "Desc_PolymerResin_C": 0.5
@@ -2564,9 +2501,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -2581,9 +2516,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.013333333333333334,
-        "recipeIds": [
-          "Recipe_Alternate_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_IngotIron_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -2604,9 +2537,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.022222222222222223,
-        "recipeIds": [
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelIngot_C": 1
         }
@@ -2621,10 +2552,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.038888900000000004,
-        "recipeIds": [
-          "Recipe_Alternate_IngotSteel_1_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_IngotSteel_1_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_SteelIngot_C": 1
         }
@@ -2634,9 +2562,7 @@
       "recipeId": "Recipe_Alternate_IngotSteel_2_C",
       "productId": "Desc_SteelIngot_C",
       "mam": false,
-      "requires": [
-        "Recipe_Alternate_EnrichedCoal_C"
-      ],
+      "requires": ["Recipe_Alternate_EnrichedCoal_C"],
       "baseline": {
         "resources": {
           "Desc_OreIron_C": 1,
@@ -2647,9 +2573,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.022222222222222223,
-        "recipeIds": [
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelIngot_C": 1
         }
@@ -2798,10 +2722,7 @@
         "pipeFluidPerMin": 1.6666671666666668,
         "powerMW": 60,
         "machines": 0.008333336111111112,
-        "recipeIds": [
-          "Recipe_AluminumScrap_C",
-          "Recipe_AluminaSolution_C"
-        ],
+        "recipeIds": ["Recipe_AluminumScrap_C", "Recipe_AluminaSolution_C"],
         "byproducts": {
           "Desc_AluminumScrap_C": 1,
           "Desc_Silica_C": 0.277778
@@ -2851,9 +2772,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -2868,9 +2787,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.02,
-        "recipeIds": [
-          "Recipe_Alternate_IronIngot_Basic_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_IronIngot_Basic_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -2890,9 +2807,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -3286,9 +3201,7 @@
         "pipeFluidPerMin": 1.5,
         "powerMW": 30,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Plastic_C"
-        ],
+        "recipeIds": ["Recipe_Plastic_C"],
         "byproducts": {
           "Desc_Plastic_C": 1,
           "Desc_HeavyOilResidue_C": 0.5
@@ -3542,9 +3455,7 @@
         "pipeFluidPerMin": 1.9999949999999997,
         "powerMW": 30,
         "machines": 0.033333249999999995,
-        "recipeIds": [
-          "Recipe_LiquidFuel_C"
-        ],
+        "recipeIds": ["Recipe_LiquidFuel_C"],
         "byproducts": {
           "Desc_PolymerResin_C": 1,
           "Desc_LiquidFuel_C": 1.33333
@@ -3559,9 +3470,7 @@
         "pipeFluidPerMin": 0.46153846153846156,
         "powerMW": 30,
         "machines": 0.007692307692307693,
-        "recipeIds": [
-          "Recipe_Alternate_PolymerResin_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_PolymerResin_C"],
         "byproducts": {
           "Desc_PolymerResin_C": 1,
           "Desc_HeavyOilResidue_C": 0.153846
@@ -3582,9 +3491,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_IngotCaterium_C"
-        ],
+        "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
           "Desc_GoldIngot_C": 1
         }
@@ -3599,9 +3506,7 @@
         "pipeFluidPerMin": 2,
         "powerMW": 30,
         "machines": 0.08333333333333333,
-        "recipeIds": [
-          "Recipe_Alternate_PureCateriumIngot_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_PureCateriumIngot_C"],
         "byproducts": {
           "Desc_GoldIngot_C": 1
         }
@@ -3621,9 +3526,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -3638,9 +3541,7 @@
         "pipeFluidPerMin": 0.26666666666666666,
         "powerMW": 30,
         "machines": 0.02666666666666667,
-        "recipeIds": [
-          "Recipe_Alternate_PureCopperIngot_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_PureCopperIngot_C"],
         "byproducts": {
           "Desc_CopperIngot_C": 1
         }
@@ -3660,9 +3561,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.03333333333333333,
-        "recipeIds": [
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -3677,9 +3576,7 @@
         "pipeFluidPerMin": 0.3076923076923077,
         "powerMW": 30,
         "machines": 0.015384615384615385,
-        "recipeIds": [
-          "Recipe_Alternate_PureIronIngot_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_PureIronIngot_C"],
         "byproducts": {
           "Desc_IronIngot_C": 1
         }
@@ -3699,9 +3596,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.044444444444444446,
-        "recipeIds": [
-          "Recipe_QuartzCrystal_C"
-        ],
+        "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
           "Desc_QuartzCrystal_C": 1
         }
@@ -3716,9 +3611,7 @@
         "pipeFluidPerMin": 0.7142857142857143,
         "powerMW": 30,
         "machines": 0.01904761904761905,
-        "recipeIds": [
-          "Recipe_Alternate_PureQuartzCrystal_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_PureQuartzCrystal_C"],
         "byproducts": {
           "Desc_QuartzCrystal_C": 1
         }
@@ -3738,9 +3631,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.044444444444444446,
-        "recipeIds": [
-          "Recipe_QuartzCrystal_C"
-        ],
+        "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
           "Desc_QuartzCrystal_C": 1
         }
@@ -3755,9 +3646,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 16,
         "machines": 0.018518518518518517,
-        "recipeIds": [
-          "Recipe_Alternate_Quartz_Fused_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Quartz_Fused_C"],
         "byproducts": {
           "Desc_QuartzCrystal_C": 1
         }
@@ -3777,9 +3666,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.044444444444444446,
-        "recipeIds": [
-          "Recipe_QuartzCrystal_C"
-        ],
+        "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
           "Desc_QuartzCrystal_C": 1
         }
@@ -3822,10 +3709,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.03,
-        "recipeIds": [
-          "Recipe_Quickwire_C",
-          "Recipe_IngotCaterium_C"
-        ],
+        "recipeIds": ["Recipe_Quickwire_C", "Recipe_IngotCaterium_C"],
         "byproducts": {
           "Desc_HighSpeedWire_C": 1
         }
@@ -4041,9 +3925,7 @@
         "pipeFluidPerMin": 1.5,
         "powerMW": 30,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Rubber_C"
-        ],
+        "recipeIds": ["Recipe_Rubber_C"],
         "byproducts": {
           "Desc_Rubber_C": 1,
           "Desc_HeavyOilResidue_C": 1
@@ -4254,9 +4136,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_Concrete_C"
-        ],
+        "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
           "Desc_Cement_C": 1
         }
@@ -4271,10 +4151,7 @@
         "pipeFluidPerMin": 0.333333,
         "powerMW": 45,
         "machines": 0.022222211111111112,
-        "recipeIds": [
-          "Recipe_Alternate_RubberConcrete_C",
-          "Recipe_Rubber_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_RubberConcrete_C", "Recipe_Rubber_C"],
         "byproducts": {
           "Desc_Cement_C": 1,
           "Desc_HeavyOilResidue_C": 0.222222
@@ -4356,10 +4233,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.028333333333333335,
-        "recipeIds": [
-          "Recipe_Alternate_Screw_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Screw_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronScrew_C": 1
         }
@@ -4379,9 +4253,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.02666666666666667,
-        "recipeIds": [
-          "Recipe_Silica_C"
-        ],
+        "recipeIds": ["Recipe_Silica_C"],
         "byproducts": {
           "Desc_Silica_C": 1
         }
@@ -4396,9 +4268,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 15,
         "machines": 0.01904761904761905,
-        "recipeIds": [
-          "Recipe_Alternate_Silica_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Silica_C"],
         "byproducts": {
           "Desc_Silica_C": 1
         }
@@ -4408,9 +4278,7 @@
       "recipeId": "Recipe_Alternate_Silica_Distilled_C",
       "productId": "Desc_Silica_C",
       "mam": false,
-      "requires": [
-        "Recipe_Alternate_Quartz_Purified_C"
-      ],
+      "requires": ["Recipe_Alternate_Quartz_Purified_C"],
       "baseline": {
         "resources": {
           "Desc_RawQuartz_C": 0.6
@@ -4420,9 +4288,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.02666666666666667,
-        "recipeIds": [
-          "Recipe_Silica_C"
-        ],
+        "recipeIds": ["Recipe_Silica_C"],
         "byproducts": {
           "Desc_Silica_C": 1
         }
@@ -4468,9 +4334,7 @@
         "pipeFluidPerMin": 1.5,
         "powerMW": 30,
         "machines": 0.008333333333333333,
-        "recipeIds": [
-          "Recipe_AluminaSolution_C"
-        ],
+        "recipeIds": ["Recipe_AluminaSolution_C"],
         "byproducts": {
           "Desc_AluminaSolution_C": 1,
           "Desc_Silica_C": 0.416667
@@ -4486,9 +4350,7 @@
         "pipeFluidPerMin": 0.8333333333333334,
         "powerMW": 30,
         "machines": 0.004166666666666667,
-        "recipeIds": [
-          "Recipe_Alternate_SloppyAlumina_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_SloppyAlumina_C"],
         "byproducts": {
           "Desc_AluminaSolution_C": 1
         }
@@ -4558,10 +4420,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.16666666666666669,
-        "recipeIds": [
-          "Recipe_CopperSheet_C",
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_CopperSheet_C", "Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_CopperSheet_C": 1
         }
@@ -4600,10 +4459,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.15555555555555556,
-        "recipeIds": [
-          "Recipe_SteelBeam_C",
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_SteelBeam_C", "Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelPlate_C": 1
         }
@@ -4647,10 +4503,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.15555555555555556,
-        "recipeIds": [
-          "Recipe_SteelBeam_C",
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_SteelBeam_C", "Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelPlate_C": 1
         }
@@ -4690,10 +4543,7 @@
         "pipeFluidPerMin": 0.75,
         "powerMW": 34,
         "machines": 0.04166666666666667,
-        "recipeIds": [
-          "Recipe_FluidCanister_C",
-          "Recipe_Plastic_C"
-        ],
+        "recipeIds": ["Recipe_FluidCanister_C", "Recipe_Plastic_C"],
         "byproducts": {
           "Desc_FluidCanister_C": 1,
           "Desc_HeavyOilResidue_C": 0.25
@@ -4732,10 +4582,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.1,
-        "recipeIds": [
-          "Recipe_IronPlate_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IronPlate_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronPlate_C": 1
         }
@@ -4775,10 +4622,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.08333333333333334,
-        "recipeIds": [
-          "Recipe_SteelPipe_C",
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_SteelPipe_C", "Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelPipe_C": 1
         }
@@ -4816,10 +4660,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.08333333333333334,
-        "recipeIds": [
-          "Recipe_SteelPipe_C",
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_SteelPipe_C", "Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_SteelPipe_C": 1
         }
@@ -4859,10 +4700,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.1,
-        "recipeIds": [
-          "Recipe_IronRod_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_IronRod_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_IronRod_C": 1
         }
@@ -4877,10 +4715,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 20,
         "machines": 0.02638888888888889,
-        "recipeIds": [
-          "Recipe_Alternate_SteelRod_C",
-          "Recipe_IngotSteel_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_SteelRod_C", "Recipe_IngotSteel_C"],
         "byproducts": {
           "Desc_IronRod_C": 1
         }
@@ -5003,9 +4838,7 @@
       "recipeId": "Recipe_Alternate_TurboHeavyFuel_C",
       "productId": "Desc_LiquidTurboFuel_C",
       "mam": false,
-      "requires": [
-        "Recipe_Alternate_EnrichedCoal_C"
-      ],
+      "requires": ["Recipe_Alternate_EnrichedCoal_C"],
       "baseline": null,
       "alternate": {
         "resources": {
@@ -5322,9 +5155,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 4,
         "machines": 0.06666666666666667,
-        "recipeIds": [
-          "Recipe_Concrete_C"
-        ],
+        "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
           "Desc_Cement_C": 1
         }
@@ -5339,9 +5170,7 @@
         "pipeFluidPerMin": 1.25,
         "powerMW": 30,
         "machines": 0.0125,
-        "recipeIds": [
-          "Recipe_Alternate_WetConcrete_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_WetConcrete_C"],
         "byproducts": {
           "Desc_Cement_C": 1
         }
@@ -5361,10 +5190,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Wire_C",
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_Wire_C": 1
         }
@@ -5378,10 +5204,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.06296297777777778,
-        "recipeIds": [
-          "Recipe_Alternate_Wire_1_C",
-          "Recipe_IngotIron_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Wire_1_C", "Recipe_IngotIron_C"],
         "byproducts": {
           "Desc_Wire_C": 1
         }
@@ -5401,10 +5224,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.05,
-        "recipeIds": [
-          "Recipe_Wire_C",
-          "Recipe_IngotCopper_C"
-        ],
+        "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
           "Desc_Wire_C": 1
         }
@@ -5418,10 +5238,7 @@
         "pipeFluidPerMin": 0,
         "powerMW": 8,
         "machines": 0.016666666666666666,
-        "recipeIds": [
-          "Recipe_Alternate_Wire_2_C",
-          "Recipe_IngotCaterium_C"
-        ],
+        "recipeIds": ["Recipe_Alternate_Wire_2_C", "Recipe_IngotCaterium_C"],
         "byproducts": {
           "Desc_Wire_C": 1
         }

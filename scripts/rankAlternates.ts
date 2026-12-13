@@ -1,3 +1,4 @@
+import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { AlternateMetricsFile } from '@/recipes/alternates/AlternateMetrics';
@@ -30,6 +31,11 @@ const file: AlternateMetricsFile = {
 };
 
 fs.writeFileSync(OUTPUT, `${JSON.stringify(file, null, 2)}\n`);
+// `npm run lint` checks src/, so leave the file in Biome's format.
+spawnSync('npx', ['biome', 'format', '--write', 'src/recipes/AlternateRecipeMetrics.json'], {
+  stdio: 'inherit',
+  shell: true,
+});
 
 const noBaseline = file.entries.filter(e => !e.baseline && !e.reason);
 const unplanned = file.entries.filter(e => !e.alternate);
