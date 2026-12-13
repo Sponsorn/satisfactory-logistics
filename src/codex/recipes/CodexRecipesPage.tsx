@@ -68,7 +68,12 @@ export function CodexRecipesPage() {
   return (
     <Container size="lg" py="xl">
       <Stack gap="lg">
-        <Title order={2}>Recipes</Title>
+        <Group justify="space-between">
+          <Title order={2}>Recipes</Title>
+          <Anchor component={Link} to="/codex/alternates" size="sm">
+            See alternates ranked
+          </Anchor>
+        </Group>
 
         <Group gap="md">
           <TextInput

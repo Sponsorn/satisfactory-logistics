@@ -1,4 +1,5 @@
 import { Route, Routes } from 'react-router-dom';
+import { CodexAlternatesPage } from './alternates/CodexAlternatesPage';
 import { CodexBuildingDetail } from './buildings/CodexBuildingDetail';
 import { CodexBuildingsPage } from './buildings/CodexBuildingsPage';
 import { CodexPage } from './CodexPage';
@@ -19,6 +20,7 @@ export function CodexRoutes() {
       <Route path="buildings/:id" element={<CodexBuildingDetail />} />
       <Route path="recipes" element={<CodexRecipesPage />} />
       <Route path="recipes/:id" element={<CodexRecipeDetail />} />
+      <Route path="alternates" element={<CodexAlternatesPage />} />
       <Route path="tiers" element={<CodexTiersPage />} />
       <Route path="tiers/:tier" element={<CodexTierDetail />} />
     </Routes>

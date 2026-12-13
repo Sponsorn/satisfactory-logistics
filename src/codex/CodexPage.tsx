@@ -12,8 +12,10 @@ import {
   IconBuildingFactory2,
   IconStairsUp,
   IconToolsKitchen2,
+  IconTrophy,
 } from '@tabler/icons-react';
 import { Link } from 'react-router-dom';
+import AlternateMetrics from '@/recipes/AlternateRecipeMetrics.json';
 import { AllFactoryBuildings } from '@/recipes/FactoryBuilding';
 import { AllFactoryItems } from '@/recipes/FactoryItem';
 import { AllFactoryRecipes } from '@/recipes/FactoryRecipe';
@@ -48,6 +50,16 @@ const categories = [
     description:
       'View all recipes including default, alternate, and MAM research recipes.',
     count: AllFactoryRecipes.length,
+  },
+  {
+    id: 'alternates',
+    to: '/codex/alternates',
+    icon: IconTrophy,
+    color: 'yellow',
+    title: 'Alternate ranking',
+    description:
+      'Alternate recipes ranked by resources, belt load, power and complexity.',
+    count: AlternateMetrics.entries.length,
   },
   {
     id: 'tiers',
