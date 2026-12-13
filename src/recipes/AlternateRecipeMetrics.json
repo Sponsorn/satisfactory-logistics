@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T20:32:34.514Z",
+  "generatedAt": "2026-12-13T20:40:10.224Z",
   "targetPerMin": 1,
   "entries": [
     {
@@ -15,7 +15,7 @@
         "scarcityCost": 0.0001302931596091205,
         "beltItemsPerMin": 45,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 7.800000000000001,
         "machines": 1.4,
         "recipeIds": [
           "Recipe_IronPlateReinforced_C",
@@ -36,7 +36,7 @@
         "scarcityCost": 0.00016790755390103926,
         "beltItemsPerMin": 13,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 53,
+        "powerMW": 6.699999999999999,
         "machines": 0.6166666666666667,
         "recipeIds": [
           "Recipe_Alternate_AdheredIronPlate_C",
@@ -63,7 +63,7 @@
         "scarcityCost": 0.0010710027100271002,
         "beltItemsPerMin": 61,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 8.733333333333333,
         "machines": 1.633333333333333,
         "recipeIds": [
           "Recipe_AILimiter_C",
@@ -84,7 +84,7 @@
         "scarcityCost": 0.0010166666666666666,
         "beltItemsPerMin": 30.5,
         "pipeFluidPerMin": 5.25,
-        "powerMW": 53,
+        "powerMW": 8.925,
         "machines": 0.75,
         "recipeIds": [
           "Recipe_Alternate_AILimiter_Plastic_C",
@@ -113,7 +113,7 @@
         "scarcityCost": 0.00019523877152165137,
         "beltItemsPerMin": 8.625,
         "pipeFluidPerMin": 3.75,
-        "powerMW": 84,
+        "powerMW": 1.1625,
         "machines": 0.09375,
         "recipeIds": [
           "Recipe_AluminumCasing_C",
@@ -137,7 +137,7 @@
         "scarcityCost": 0.00019161219262001135,
         "beltItemsPerMin": 8.999987166666665,
         "pipeFluidPerMin": 3.3333283333333332,
-        "powerMW": 99,
+        "powerMW": 1.1962945,
         "machines": 0.09962952777777778,
         "recipeIds": [
           "Recipe_Alternate_AlcladCasing_C",
@@ -164,7 +164,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.4,
         "machines": 0.1,
         "recipeIds": ["Recipe_IronRod_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -181,7 +181,7 @@
         "scarcityCost": 0.000018594159893652638,
         "beltItemsPerMin": 0.8214283595238097,
         "pipeFluidPerMin": 0.35714283333333335,
-        "powerMW": 84,
+        "powerMW": 0.1805555461904762,
         "machines": 0.02638889626984127,
         "recipeIds": [
           "Recipe_Alternate_AluminumRod_C",
@@ -209,7 +209,7 @@
         "scarcityCost": 0.0002721371312403262,
         "beltItemsPerMin": 38,
         "pipeFluidPerMin": 0,
-        "powerMW": 43,
+        "powerMW": 19.533333333333335,
         "machines": 1.7333333333333332,
         "recipeIds": [
           "Recipe_Alternate_AutomatedMiner_C",
@@ -235,7 +235,7 @@
         "scarcityCost": 0.000260586319218241,
         "beltItemsPerMin": 87,
         "pipeFluidPerMin": 0,
-        "powerMW": 46,
+        "powerMW": 21.6,
         "machines": 3.2,
         "recipeIds": [
           "Recipe_ModularFrame_C",
@@ -256,7 +256,7 @@
         "scarcityCost": 0.0002714440825190011,
         "beltItemsPerMin": 118,
         "pipeFluidPerMin": 0,
-        "powerMW": 50,
+        "powerMW": 20.3,
         "machines": 3.6999999999999997,
         "recipeIds": [
           "Recipe_Alternate_BoltedFrame_C",
@@ -283,7 +283,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 4,
         "pipeFluidPerMin": 0,
-        "powerMW": 12,
+        "powerMW": 0.5333333333333333,
         "machines": 0.13333333333333333,
         "recipeIds": [
           "Recipe_Cable_C",
@@ -302,7 +302,7 @@
         "scarcityCost": 0.00004181184668989547,
         "beltItemsPerMin": 1.2,
         "pipeFluidPerMin": 0.44999999999999996,
-        "powerMW": 53,
+        "powerMW": 0.69,
         "machines": 0.0475,
         "recipeIds": [
           "Recipe_Alternate_Cable_1_C",
@@ -328,7 +328,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 4,
         "pipeFluidPerMin": 0,
-        "powerMW": 12,
+        "powerMW": 0.5333333333333333,
         "machines": 0.13333333333333333,
         "recipeIds": [
           "Recipe_Cable_C",
@@ -347,7 +347,7 @@
         "scarcityCost": 0.00003255406666666667,
         "beltItemsPerMin": 0.6727273545454545,
         "pipeFluidPerMin": 0.272727,
-        "powerMW": 53,
+        "powerMW": 0.850908812121212,
         "machines": 0.05363635303030303,
         "recipeIds": [
           "Recipe_Alternate_Cable_2_C",
@@ -373,7 +373,7 @@
         "scarcityCost": 0.0002,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
@@ -389,7 +389,7 @@
         "scarcityCost": 0.00017716129629596295,
         "beltItemsPerMin": 2.333333,
         "pipeFluidPerMin": 1.6666663333333331,
-        "powerMW": 60,
+        "powerMW": 1.3333331333333334,
         "machines": 0.044444437777777776,
         "recipeIds": [
           "Recipe_Alternate_CateriumIngot_Leached_C",
@@ -412,7 +412,7 @@
         "scarcityCost": 0.0002,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
@@ -427,7 +427,7 @@
         "scarcityCost": 0.00015978833333333333,
         "beltItemsPerMin": 2.666666666666667,
         "pipeFluidPerMin": 0.5555553333333334,
-        "powerMW": 76,
+        "powerMW": 1.211110861111111,
         "machines": 0.06111110277777778,
         "recipeIds": [
           "Recipe_Alternate_CateriumIngot_Tempered_C",
@@ -453,7 +453,7 @@
         "scarcityCost": 0.0005845915602013163,
         "beltItemsPerMin": 14,
         "pipeFluidPerMin": 6,
-        "powerMW": 53,
+        "powerMW": 9.333333333333332,
         "machines": 0.6666666666666667,
         "recipeIds": [
           "Recipe_CircuitBoard_C",
@@ -474,7 +474,7 @@
         "scarcityCost": 0.0002170189701897019,
         "beltItemsPerMin": 14.520000000000001,
         "pipeFluidPerMin": 0,
-        "powerMW": 27,
+        "powerMW": 2.9013333333333335,
         "machines": 0.5053333333333334,
         "recipeIds": [
           "Recipe_Alternate_CircuitBoard_1_C",
@@ -500,7 +500,7 @@
         "scarcityCost": 0.0005845915602013163,
         "beltItemsPerMin": 14,
         "pipeFluidPerMin": 6,
-        "powerMW": 53,
+        "powerMW": 9.333333333333332,
         "machines": 0.6666666666666667,
         "recipeIds": [
           "Recipe_CircuitBoard_C",
@@ -521,7 +521,7 @@
         "scarcityCost": 0.00034149692063492067,
         "beltItemsPerMin": 9.142856714285713,
         "pipeFluidPerMin": 2.142855,
-        "powerMW": 53,
+        "powerMW": 4.371426180952381,
         "machines": 0.31428558095238096,
         "recipeIds": [
           "Recipe_Alternate_CircuitBoard_2_C",
@@ -551,7 +551,7 @@
         "scarcityCost": 0.0005522888419823561,
         "beltItemsPerMin": 13.6250002,
         "pipeFluidPerMin": 13.75,
-        "powerMW": 189,
+        "powerMW": 6.823611146666667,
         "machines": 0.18819445333333334,
         "recipeIds": [
           "Recipe_Battery_C",
@@ -579,7 +579,7 @@
         "scarcityCost": 0.0006612215013474628,
         "beltItemsPerMin": 22.479161333333337,
         "pipeFluidPerMin": 7.375,
-        "powerMW": 188,
+        "powerMW": 7.664582533333334,
         "machines": 0.4510414666666667,
         "recipeIds": [
           "Recipe_Alternate_ClassicBattery_C",
@@ -628,7 +628,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 4,
         "pipeFluidPerMin": 0,
-        "powerMW": 12,
+        "powerMW": 0.5333333333333333,
         "machines": 0.13333333333333333,
         "recipeIds": [
           "Recipe_Cable_C",
@@ -647,7 +647,7 @@
         "scarcityCost": 0.000033982859078590784,
         "beltItemsPerMin": 1.1111115555555557,
         "pipeFluidPerMin": 0.5555552222222222,
-        "powerMW": 68,
+        "powerMW": 0.8888886444444444,
         "machines": 0.05370371481481481,
         "recipeIds": [
           "Recipe_Alternate_CoatedCable_C",
@@ -673,7 +673,7 @@
         "scarcityCost": 0.000059523809523809524,
         "beltItemsPerMin": 0.5,
         "pipeFluidPerMin": 0.75,
-        "powerMW": 34,
+        "powerMW": 0.8166666666666667,
         "machines": 0.04166666666666667,
         "recipeIds": ["Recipe_FluidCanister_C", "Recipe_Plastic_C"],
         "byproducts": {
@@ -689,7 +689,7 @@
         "scarcityCost": 0.000021693457976925044,
         "beltItemsPerMin": 3.25,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 0.6166666666666666,
         "machines": 0.10833333333333334,
         "recipeIds": [
           "Recipe_Alternate_CoatedIronCanister_C",
@@ -715,7 +715,7 @@
         "scarcityCost": 0.000016286644951140064,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.4,
         "machines": 0.1,
         "recipeIds": ["Recipe_IronPlate_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -730,7 +730,7 @@
         "scarcityCost": 0.000017333643555141928,
         "beltItemsPerMin": 1.1,
         "pipeFluidPerMin": 0.19999994999999998,
-        "powerMW": 79,
+        "powerMW": 0.44166664166666664,
         "machines": 0.035833332499999995,
         "recipeIds": [
           "Recipe_Alternate_CoatedIronPlate_C",
@@ -757,7 +757,7 @@
         "scarcityCost": 0.000034498425239294326,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.35555555555555557,
         "machines": 0.022222222222222223,
         "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
@@ -772,7 +772,7 @@
         "scarcityCost": 0.00003790522723747479,
         "beltItemsPerMin": 1.5,
         "pipeFluidPerMin": 0.625,
-        "powerMW": 76,
+        "powerMW": 0.7225,
         "machines": 0.02875,
         "recipeIds": [
           "Recipe_Alternate_CokeSteelIngot_C",
@@ -798,7 +798,7 @@
         "scarcityCost": 0.00445993031358885,
         "beltItemsPerMin": 116,
         "pipeFluidPerMin": 48,
-        "powerMW": 146,
+        "powerMW": 87.60000000000001,
         "machines": 4.933333333333333,
         "recipeIds": [
           "Recipe_Computer_C",
@@ -823,7 +823,7 @@
         "scarcityCost": 0.0036126519550909795,
         "beltItemsPerMin": 91.19999999999999,
         "pipeFluidPerMin": 33,
-        "powerMW": 146,
+        "powerMW": 62.68,
         "machines": 3.6533333333333333,
         "recipeIds": [
           "Recipe_Alternate_Computer_1_C",
@@ -854,7 +854,7 @@
         "scarcityCost": 0.00445993031358885,
         "beltItemsPerMin": 116,
         "pipeFluidPerMin": 48,
-        "powerMW": 146,
+        "powerMW": 87.60000000000001,
         "machines": 4.933333333333333,
         "recipeIds": [
           "Recipe_Computer_C",
@@ -880,7 +880,7 @@
         "scarcityCost": 0.002340566797943456,
         "beltItemsPerMin": 139.5,
         "pipeFluidPerMin": 9,
-        "powerMW": 166,
+        "powerMW": 61.08333333333333,
         "machines": 4.883333333333333,
         "recipeIds": [
           "Recipe_Alternate_Computer_2_C",
@@ -916,7 +916,7 @@
         "scarcityCost": 0.00004291845493562232,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
@@ -931,7 +931,7 @@
         "scarcityCost": 0.00003050071530758226,
         "beltItemsPerMin": 1.68,
         "pipeFluidPerMin": 0,
-        "powerMW": 19,
+        "powerMW": 0.33199999999999996,
         "machines": 0.028,
         "recipeIds": ["Recipe_Alternate_Concrete_C", "Recipe_Silica_C"],
         "byproducts": {
@@ -957,7 +957,7 @@
         "scarcityCost": 0.004038561966938767,
         "beltItemsPerMin": 108.16663133333334,
         "pipeFluidPerMin": 58,
-        "powerMW": 223,
+        "powerMW": 36.2499952,
         "machines": 2.4916654666666664,
         "recipeIds": [
           "Recipe_CoolingSystem_C",
@@ -989,7 +989,7 @@
         "scarcityCost": 0.0031029222302314113,
         "beltItemsPerMin": 199.91663133333333,
         "pipeFluidPerMin": 37,
-        "powerMW": 274,
+        "powerMW": 54.799995200000005,
         "machines": 5.374998799999999,
         "recipeIds": [
           "Recipe_Alternate_CoolingDevice_C",
@@ -1028,7 +1028,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
@@ -1043,7 +1043,7 @@
         "scarcityCost": 0.000018979017151735035,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.16,
         "machines": 0.01,
         "recipeIds": ["Recipe_Alternate_CopperAlloyIngot_C"],
         "byproducts": {
@@ -1063,7 +1063,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
@@ -1079,7 +1079,7 @@
         "scarcityCost": 0.00003213050053406595,
         "beltItemsPerMin": 0.636363909090909,
         "pipeFluidPerMin": 0.45454572727272724,
-        "powerMW": 60,
+        "powerMW": 0.40909107272727274,
         "machines": 0.013636369090909092,
         "recipeIds": [
           "Recipe_Alternate_CopperIngot_Leached_C",
@@ -1102,7 +1102,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
@@ -1117,7 +1117,7 @@
         "scarcityCost": 0.00003774678861788618,
         "beltItemsPerMin": 1.0833333333333333,
         "pipeFluidPerMin": 0.5555553333333334,
-        "powerMW": 76,
+        "powerMW": 0.7666664166666667,
         "machines": 0.033333325,
         "recipeIds": [
           "Recipe_Alternate_CopperIngot_Tempered_C",
@@ -1142,7 +1142,7 @@
         "scarcityCost": 0.0001221498371335505,
         "beltItemsPerMin": 58.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 27,
+        "powerMW": 10.75,
         "machines": 2,
         "recipeIds": [
           "Recipe_Rotor_C",
@@ -1162,7 +1162,7 @@
         "scarcityCost": 0.00015545135545492263,
         "beltItemsPerMin": 40.33331833333334,
         "pipeFluidPerMin": 0,
-        "powerMW": 35,
+        "powerMW": 6.133328666666667,
         "machines": 1.2888877222222224,
         "recipeIds": [
           "Recipe_Alternate_CopperRotor_C",
@@ -1191,7 +1191,7 @@
         "scarcityCost": 0.0029273589152829637,
         "beltItemsPerMin": 233,
         "pipeFluidPerMin": 0,
-        "powerMW": 102,
+        "powerMW": 85.16666666666667,
         "machines": 7.166666666666667,
         "recipeIds": [
           "Recipe_CrystalOscillator_C",
@@ -1219,7 +1219,7 @@
         "scarcityCost": 0.0031389064137308043,
         "beltItemsPerMin": 95.66666666666666,
         "pipeFluidPerMin": 10.5,
-        "powerMW": 120,
+        "powerMW": 50.344444444444456,
         "machines": 2.961111111111111,
         "recipeIds": [
           "Recipe_Alternate_CrystalOscillator_C",
@@ -1250,7 +1250,7 @@
         "scarcityCost": 0.010276734807398137,
         "beltItemsPerMin": 33.5,
         "pipeFluidPerMin": 5,
-        "powerMW": 4.3,
+        "powerMW": 71.16666666666667,
         "machines": 0.2,
         "recipeIds": [
           "Recipe_DarkMatter_C",
@@ -1269,7 +1269,7 @@
         "scarcityCost": 0.0196078431372549,
         "beltItemsPerMin": 25,
         "pipeFluidPerMin": 10,
-        "powerMW": 4.2,
+        "powerMW": 69.41666666666667,
         "machines": 0.31666666666666665,
         "recipeIds": [
           "Recipe_Alternate_DarkMatter_Crystallization_C",
@@ -1294,7 +1294,7 @@
         "scarcityCost": 0.010276734807398137,
         "beltItemsPerMin": 33.5,
         "pipeFluidPerMin": 5,
-        "powerMW": 4.3,
+        "powerMW": 71.16666666666667,
         "machines": 0.2,
         "recipeIds": [
           "Recipe_DarkMatter_C",
@@ -1314,7 +1314,7 @@
         "scarcityCost": 0.0020150841922773836,
         "beltItemsPerMin": 79.714343,
         "pipeFluidPerMin": 8.571441,
-        "powerMW": 4.499999999999999,
+        "powerMW": 188.26924685999995,
         "machines": 0.67857165,
         "recipeIds": [
           "Recipe_Alternate_DarkMatter_Trap_C",
@@ -1342,7 +1342,7 @@
         "scarcityCost": 0.00047281323877068556,
         "beltItemsPerMin": 20,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 29.166666666666668,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
@@ -1357,7 +1357,7 @@
         "scarcityCost": 0.0006270355827473899,
         "beltItemsPerMin": 36,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 43.75,
         "machines": 0.05,
         "recipeIds": ["Recipe_Alternate_Diamond_Cloudy_C"],
         "byproducts": {
@@ -1377,7 +1377,7 @@
         "scarcityCost": 0.00047281323877068556,
         "beltItemsPerMin": 20,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 29.166666666666668,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
@@ -1391,7 +1391,7 @@
         "scarcityCost": 0.0003968253968253968,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 5,
-        "powerMW": 0.1,
+        "powerMW": 21.875,
         "machines": 0.025,
         "recipeIds": ["Recipe_Alternate_Diamond_OilBased_C"],
         "byproducts": {
@@ -1411,7 +1411,7 @@
         "scarcityCost": 0.00047281323877068556,
         "beltItemsPerMin": 20,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 29.166666666666668,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
@@ -1425,7 +1425,7 @@
         "scarcityCost": 0.0009523809523809524,
         "beltItemsPerMin": 24,
         "pipeFluidPerMin": 20,
-        "powerMW": 60.1,
+        "powerMW": 47.16666666666667,
         "machines": 0.6333333333333333,
         "recipeIds": [
           "Recipe_Alternate_Diamond_Petroleum_C",
@@ -1450,7 +1450,7 @@
         "scarcityCost": 0.00047281323877068556,
         "beltItemsPerMin": 20,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 29.166666666666668,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
@@ -1465,7 +1465,7 @@
         "scarcityCost": 0.0005594956658786446,
         "beltItemsPerMin": 16,
         "pipeFluidPerMin": 0,
-        "powerMW": 4.1,
+        "powerMW": 17.200000000000003,
         "machines": 0.2,
         "recipeIds": [
           "Recipe_Alternate_Diamond_Pink_C",
@@ -1480,7 +1480,7 @@
       "recipeId": "Recipe_Alternate_Diamond_Turbo_C",
       "productId": "Desc_Diamond_C",
       "mam": false,
-      "requires": [],
+      "requires": ["Recipe_Alternate_EnrichedCoal_C"],
       "baseline": {
         "resources": {
           "Desc_Coal_C": 20
@@ -1488,15 +1488,40 @@
         "scarcityCost": 0.00047281323877068556,
         "beltItemsPerMin": 20,
         "pipeFluidPerMin": 0,
-        "powerMW": 0.1,
+        "powerMW": 29.166666666666668,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Diamond_C"],
         "byproducts": {
           "Desc_Diamond_C": 1
         }
       },
-      "alternate": null,
-      "reason": "no feasible plan"
+      "alternate": {
+        "resources": {
+          "Desc_Coal_C": 10.5333,
+          "Desc_Sulfur_C": 0.533333,
+          "Desc_LiquidOil_C": 1.34545,
+          "Desc_Water_C": 0.187879
+        },
+        "scarcityCost": 0.0004051788034930944,
+        "beltItemsPerMin": 13.830303766666669,
+        "pipeFluidPerMin": 3.0727286000000005,
+        "powerMW": 17.447779150000006,
+        "machines": 0.15466672166666667,
+        "recipeIds": [
+          "Recipe_Alternate_Diamond_Turbo_C",
+          "Recipe_PackagedTurboFuel_C",
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_FluidCanister_C",
+          "Recipe_Plastic_C",
+          "Recipe_ResidualPlastic_C",
+          "Recipe_ResidualFuel_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_Diamond_C": 1
+        }
+      }
     },
     {
       "recipeId": "Recipe_Alternate_DilutedFuel_C",
@@ -1510,7 +1535,7 @@
         "scarcityCost": 0.00011904761904761905,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 30,
+        "powerMW": 0.75,
         "machines": 0.025,
         "recipeIds": ["Recipe_LiquidFuel_C"],
         "byproducts": {
@@ -1526,7 +1551,7 @@
         "scarcityCost": 0.000059524809523809526,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 2.25,
-        "powerMW": 105,
+        "powerMW": 1.5,
         "machines": 0.035,
         "recipeIds": ["Recipe_Alternate_DilutedFuel_C", "Recipe_Rubber_C"],
         "byproducts": {
@@ -1548,7 +1573,7 @@
         "scarcityCost": 0.00014069308441585715,
         "beltItemsPerMin": 2.181819,
         "pipeFluidPerMin": 3.13636365,
-        "powerMW": 134,
+        "powerMW": 1.8166667416666666,
         "machines": 0.09166666916666667,
         "recipeIds": [
           "Recipe_Fuel_C",
@@ -1570,7 +1595,7 @@
         "scarcityCost": 0.00008928671428571429,
         "beltItemsPerMin": 2.5,
         "pipeFluidPerMin": 2.625,
-        "powerMW": 104,
+        "powerMW": 1.8583333333333334,
         "machines": 0.0875,
         "recipeIds": [
           "Recipe_Alternate_DilutedPackagedFuel_C",
@@ -1599,7 +1624,7 @@
         "scarcityCost": 0.0007715876694424301,
         "beltItemsPerMin": 186.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 93,
+        "powerMW": 38.1,
         "machines": 5.9,
         "recipeIds": [
           "Recipe_Motor_C",
@@ -1627,7 +1652,7 @@
         "scarcityCost": 0.000855384190337849,
         "beltItemsPerMin": 116.375,
         "pipeFluidPerMin": 0,
-        "powerMW": 127,
+        "powerMW": 24.09166666666667,
         "machines": 3.7125000000000004,
         "recipeIds": [
           "Recipe_Alternate_ElectricMotor_C",
@@ -1665,7 +1690,7 @@
         "scarcityCost": 0.00006208144853864852,
         "beltItemsPerMin": 1.0000003333333334,
         "pipeFluidPerMin": 1.6666671666666668,
-        "powerMW": 60,
+        "powerMW": 0.25000008333333334,
         "machines": 0.008333336111111112,
         "recipeIds": ["Recipe_AluminumScrap_C", "Recipe_AluminaSolution_C"],
         "byproducts": {
@@ -1682,7 +1707,7 @@
         "scarcityCost": 0.00005671754574138598,
         "beltItemsPerMin": 0.8,
         "pipeFluidPerMin": 1.6666667166666667,
-        "powerMW": 120,
+        "powerMW": 0.40000005,
         "machines": 0.013333335,
         "recipeIds": [
           "Recipe_Alternate_ElectroAluminumScrap_C",
@@ -1710,7 +1735,7 @@
         "scarcityCost": 0.0005845915602013163,
         "beltItemsPerMin": 14,
         "pipeFluidPerMin": 6,
-        "powerMW": 53,
+        "powerMW": 9.333333333333332,
         "machines": 0.6666666666666667,
         "recipeIds": [
           "Recipe_CircuitBoard_C",
@@ -1730,7 +1755,7 @@
         "scarcityCost": 0.0004761904761904762,
         "beltItemsPerMin": 12,
         "pipeFluidPerMin": 10,
-        "powerMW": 75,
+        "powerMW": 12,
         "machines": 0.5,
         "recipeIds": [
           "Recipe_Alternate_ElectrodeCircuitBoard_C",
@@ -1758,7 +1783,7 @@
         "scarcityCost": 0.0014664687064085973,
         "beltItemsPerMin": 112.25,
         "pipeFluidPerMin": 0,
-        "powerMW": 85,
+        "powerMW": 22.68333333333333,
         "machines": 3.1583333333333337,
         "recipeIds": [
           "Recipe_ElectromagneticControlRod_C",
@@ -1787,7 +1812,7 @@
         "scarcityCost": 0.001811441132701873,
         "beltItemsPerMin": 116.89999999999999,
         "pipeFluidPerMin": 3,
-        "powerMW": 174,
+        "powerMW": 26.701666666666664,
         "machines": 2.9483333333333333,
         "recipeIds": [
           "Recipe_Alternate_ElectromagneticControlRod_1_C",
@@ -1824,7 +1849,7 @@
         "scarcityCost": 0.0006714918324852658,
         "beltItemsPerMin": 63,
         "pipeFluidPerMin": 0,
-        "powerMW": 39,
+        "powerMW": 9.166666666666666,
         "machines": 1.0333333333333332,
         "recipeIds": [
           "Recipe_EncasedIndustrialBeam_C",
@@ -1845,7 +1870,7 @@
         "scarcityCost": 0.0005250781018317605,
         "beltItemsPerMin": 53,
         "pipeFluidPerMin": 0,
-        "powerMW": 39,
+        "powerMW": 9.483333333333334,
         "machines": 1.0833333333333333,
         "recipeIds": [
           "Recipe_Alternate_EncasedIndustrialBeam_C",
@@ -1872,7 +1897,7 @@
         "scarcityCost": 0.00011623325453112687,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 15,
+        "powerMW": 0.6,
         "machines": 0.04,
         "recipeIds": ["Recipe_Alternate_EnrichedCoal_C"],
         "byproducts": {
@@ -1901,7 +1926,7 @@
         "scarcityCost": 0.0011087825022776734,
         "beltItemsPerMin": 18.588750000000005,
         "pipeFluidPerMin": 22.5,
-        "powerMW": 430,
+        "powerMW": 9.609583333333335,
         "machines": 0.5332083333333333,
         "recipeIds": [
           "Recipe_NonFissileUranium_C",
@@ -1947,7 +1972,7 @@
         "scarcityCost": 0.0005120612787041773,
         "beltItemsPerMin": 6.396249999999998,
         "pipeFluidPerMin": 8.1,
-        "powerMW": 426,
+        "powerMW": 3.657083333333333,
         "machines": 0.18295833333333336,
         "recipeIds": [
           "Recipe_Alternate_FertileUranium_C",
@@ -1991,7 +2016,7 @@
         "scarcityCost": 0.0009582553653521842,
         "beltItemsPerMin": 122,
         "pipeFluidPerMin": 0,
-        "powerMW": 81,
+        "powerMW": 23.933333333333334,
         "machines": 2.7333333333333334,
         "recipeIds": [
           "Recipe_SpaceElevatorPart_2_C",
@@ -2017,7 +2042,7 @@
         "scarcityCost": 0.0010204647386711286,
         "beltItemsPerMin": 87,
         "pipeFluidPerMin": 6,
-        "powerMW": 151,
+        "powerMW": 29.199999999999996,
         "machines": 2.4000000000000004,
         "recipeIds": [
           "Recipe_Alternate_FlexibleFramework_C",
@@ -2049,7 +2074,7 @@
         "scarcityCost": 0.000013550135501355014,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.2,
         "machines": 0.05,
         "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
@@ -2064,7 +2089,7 @@
         "scarcityCost": 0.000010280027100271003,
         "beltItemsPerMin": 0.3999995666666667,
         "pipeFluidPerMin": 0,
-        "powerMW": 23,
+        "powerMW": 0.19333328,
         "machines": 0.017777764444444445,
         "recipeIds": [
           "Recipe_Alternate_FusedWire_C",
@@ -2089,7 +2114,7 @@
         "scarcityCost": 0.000058116627265563436,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 15,
+        "powerMW": 0.5,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_Gunpowder_C"],
         "byproducts": {
@@ -2104,7 +2129,7 @@
         "scarcityCost": 0.00005417650906225374,
         "beltItemsPerMin": 1.166666,
         "pipeFluidPerMin": 0,
-        "powerMW": 30,
+        "powerMW": 0.5333331333333333,
         "machines": 0.03555554222222222,
         "recipeIds": [
           "Recipe_Alternate_Gunpowder_1_C",
@@ -2133,7 +2158,7 @@
         "scarcityCost": 0.017866348324135067,
         "beltItemsPerMin": 1562.25,
         "pipeFluidPerMin": 212.5,
-        "powerMW": 452,
+        "powerMW": 328.125,
         "machines": 34.68749999999999,
         "recipeIds": [
           "Recipe_FusedModularFrame_C",
@@ -2173,7 +2198,7 @@
         "scarcityCost": 0.016429617375786777,
         "beltItemsPerMin": 1379.1667366666668,
         "pipeFluidPerMin": 198,
-        "powerMW": 541,
+        "powerMW": 310.0944546666667,
         "machines": 33.019447,
         "recipeIds": [
           "Recipe_Alternate_HeatFusedFrame_C",
@@ -2218,7 +2243,7 @@
         "scarcityCost": 0.0008585647397605181,
         "beltItemsPerMin": 52.08333866666667,
         "pipeFluidPerMin": 12.5,
-        "powerMW": 118,
+        "powerMW": 10.375000799999999,
         "machines": 1.1125002000000002,
         "recipeIds": [
           "Recipe_HeatSink_C",
@@ -2245,7 +2270,7 @@
         "scarcityCost": 0.0009428591717078113,
         "beltItemsPerMin": 31.875,
         "pipeFluidPerMin": 15.75,
-        "powerMW": 129,
+        "powerMW": 9.4875,
         "machines": 0.53125,
         "recipeIds": [
           "Recipe_Alternate_HeatSink_1_C",
@@ -2276,7 +2301,7 @@
         "scarcityCost": 0.0060210764147191655,
         "beltItemsPerMin": 1080,
         "pipeFluidPerMin": 0,
-        "powerMW": 273,
+        "powerMW": 220,
         "machines": 29.333333333333332,
         "recipeIds": [
           "Recipe_ModularFrameHeavy_C",
@@ -2306,7 +2331,7 @@
         "scarcityCost": 0.0059806613203191444,
         "beltItemsPerMin": 834,
         "pipeFluidPerMin": 30,
-        "powerMW": 279,
+        "powerMW": 200.9666666666667,
         "machines": 25.56666666666667,
         "recipeIds": [
           "Recipe_Alternate_HeavyFlexibleFrame_C",
@@ -2340,7 +2365,7 @@
         "scarcityCost": 0.00011904761904761905,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 30,
+        "powerMW": 1.5,
         "machines": 0.05,
         "recipeIds": ["Recipe_Rubber_C"],
         "byproducts": {
@@ -2355,7 +2380,7 @@
         "scarcityCost": 0.000059523809523809524,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 0.75,
-        "powerMW": 30,
+        "powerMW": 0.75,
         "machines": 0.025,
         "recipeIds": ["Recipe_Alternate_HeavyOilResidue_C"],
         "byproducts": {
@@ -2378,7 +2403,7 @@
         "scarcityCost": 0.003095594270228417,
         "beltItemsPerMin": 165.8,
         "pipeFluidPerMin": 6,
-        "powerMW": 124,
+        "powerMW": 36.05333333333333,
         "machines": 3.9466666666666668,
         "recipeIds": [
           "Recipe_HighSpeedConnector_C",
@@ -2406,7 +2431,7 @@
         "scarcityCost": 0.002340147115756872,
         "beltItemsPerMin": 89,
         "pipeFluidPerMin": 6,
-        "powerMW": 120,
+        "powerMW": 32.6,
         "machines": 2.2333333333333334,
         "recipeIds": [
           "Recipe_Alternate_HighSpeedConnector_C",
@@ -2438,7 +2463,7 @@
         "scarcityCost": 0.0008056494176418651,
         "beltItemsPerMin": 133.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 66,
+        "powerMW": 23.46666666666667,
         "machines": 3.9166666666666665,
         "recipeIds": [
           "Recipe_SpaceElevatorPart_3_C",
@@ -2464,7 +2489,7 @@
         "scarcityCost": 0.0010412219213644866,
         "beltItemsPerMin": 78.44999999999999,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 214,
+        "powerMW": 21.746666666666666,
         "machines": 2.0450000000000004,
         "recipeIds": [
           "Recipe_Alternate_HighSpeedWiring_C",
@@ -2499,7 +2524,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
@@ -2514,7 +2539,7 @@
         "scarcityCost": 0.000009404163908088592,
         "beltItemsPerMin": 0.6666666666666666,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.21333333333333335,
         "machines": 0.013333333333333334,
         "recipeIds": ["Recipe_Alternate_IngotIron_C"],
         "byproducts": {
@@ -2535,7 +2560,7 @@
         "scarcityCost": 0.000034498425239294326,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.35555555555555557,
         "machines": 0.022222222222222223,
         "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
@@ -2550,7 +2575,7 @@
         "scarcityCost": 0.00002299896165900463,
         "beltItemsPerMin": 2.0000003333333334,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 0.35555559999999997,
         "machines": 0.038888900000000004,
         "recipeIds": ["Recipe_Alternate_IngotSteel_1_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -2571,7 +2596,7 @@
         "scarcityCost": 0.000034498425239294326,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.35555555555555557,
         "machines": 0.022222222222222223,
         "recipeIds": ["Recipe_IngotSteel_C"],
         "byproducts": {
@@ -2587,7 +2612,7 @@
         "scarcityCost": 0.000034487195283161736,
         "beltItemsPerMin": 1.25,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 1.75,
         "machines": 0.11,
         "recipeIds": [
           "Recipe_Alternate_IngotSteel_2_C",
@@ -2619,7 +2644,7 @@
         "scarcityCost": 0.009690550060325827,
         "beltItemsPerMin": 186.56669810000005,
         "pipeFluidPerMin": 194.66699400000002,
-        "powerMW": 445.1,
+        "powerMW": 142.21108401666663,
         "machines": 5.141112333333335,
         "recipeIds": [
           "Recipe_PlutoniumCell_C",
@@ -2669,7 +2694,7 @@
         "scarcityCost": 0.00851110771109633,
         "beltItemsPerMin": 156.540615,
         "pipeFluidPerMin": 172.5,
-        "powerMW": 510.1,
+        "powerMW": 160.73437322222222,
         "machines": 4.192812388888889,
         "recipeIds": [
           "Recipe_Alternate_InstantPlutoniumCell_C",
@@ -2720,7 +2745,7 @@
         "scarcityCost": 0.00006208144853864852,
         "beltItemsPerMin": 1.0000003333333334,
         "pipeFluidPerMin": 1.6666671666666668,
-        "powerMW": 60,
+        "powerMW": 0.25000008333333334,
         "machines": 0.008333336111111112,
         "recipeIds": ["Recipe_AluminumScrap_C", "Recipe_AluminaSolution_C"],
         "byproducts": {
@@ -2738,7 +2763,7 @@
         "scarcityCost": 0.00006396294889965213,
         "beltItemsPerMin": 1.0000003333333334,
         "pipeFluidPerMin": 0.5333336666666667,
-        "powerMW": 105,
+        "powerMW": 0.3500002,
         "machines": 0.006666673333333334,
         "recipeIds": [
           "Recipe_Alternate_InstantScrap_C",
@@ -2753,10 +2778,122 @@
       "recipeId": "Recipe_Alternate_IonizedFuel_Dark_C",
       "productId": "Desc_IonizedFuel_C",
       "mam": false,
-      "requires": [],
-      "baseline": null,
-      "alternate": null,
-      "reason": "no feasible plan"
+      "requires": ["Recipe_Alternate_EnrichedCoal_C"],
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.08,
+          "Desc_Water_C": 0.1,
+          "Desc_RawQuartz_C": 1.25,
+          "Desc_Sulfur_C": 0.255,
+          "Desc_Coal_C": 7.755,
+          "Desc_OreIron_C": 0.05,
+          "Desc_NitrogenGas_C": 0.4
+        },
+        "scarcityCost": 0.0004191276442496941,
+        "beltItemsPerMin": 11.310833283333334,
+        "pipeFluidPerMin": 5.375,
+        "powerMW": 24.280083326666666,
+        "machines": 0.18894999833333334,
+        "recipeIds": [
+          "Recipe_IonizedFuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_RocketFuel_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Alternate_EnrichedCoal_C",
+          "Recipe_SyntheticPowerShard_C",
+          "Recipe_TimeCrystal_C",
+          "Recipe_Diamond_C",
+          "Recipe_DarkMatter_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_QuantumEnergy_C"
+        ],
+        "byproducts": {
+          "Desc_IonizedFuel_C": 1,
+          "Desc_PolymerResin_C": 0.54,
+          "Desc_DarkEnergy_C": 0.125
+        }
+      },
+      "alternate": {
+        "resources": {
+          "Desc_LiquidOil_C": 7.776,
+          "Desc_Water_C": 2.33486,
+          "Desc_OreBauxite_C": 2.09486,
+          "Desc_SAM_C": 2.45714,
+          "Desc_OreGold_C": 4.22126,
+          "Desc_OreCopper_C": 5.89371,
+          "Desc_RawQuartz_C": 1.97314,
+          "Desc_Sulfur_C": 0.712,
+          "Desc_Coal_C": 21.6934,
+          "Desc_OreIron_C": 4.03114,
+          "Desc_NitrogenGas_C": 0.96
+        },
+        "scarcityCost": 0.004486258213093579,
+        "beltItemsPerMin": 95.89978310000004,
+        "pipeFluidPerMin": 27.853147500000002,
+        "powerMW": 87.61296696450002,
+        "machines": 2.206424036666667,
+        "recipeIds": [
+          "Recipe_Alternate_IonizedFuel_Dark_C",
+          "Recipe_PackagedRocketFuel_C",
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_ResidualFuel_C",
+          "Recipe_Plastic_C",
+          "Recipe_AluminumScrap_C",
+          "Recipe_AluminaSolution_C",
+          "Recipe_IngotSAM_C",
+          "Recipe_IngotAluminum_C",
+          "Recipe_Silica_C",
+          "Recipe_SteelBeam_C",
+          "Recipe_IngotSteel_C",
+          "Recipe_ElectromagneticControlRod_C",
+          "Recipe_Stator_C",
+          "Recipe_SteelPipe_C",
+          "Recipe_Wire_C",
+          "Recipe_IngotCopper_C",
+          "Recipe_AILimiter_C",
+          "Recipe_CopperSheet_C",
+          "Recipe_Quickwire_C",
+          "Recipe_IngotCaterium_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_GasTank_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_RocketFuel_C",
+          "Recipe_Alternate_EnrichedCoal_C",
+          "Recipe_DarkMatter_C",
+          "Recipe_Diamond_C",
+          "Recipe_DarkEnergy_C",
+          "Recipe_SuperpositionOscillator_C",
+          "Recipe_CrystalOscillator_C",
+          "Recipe_QuartzCrystal_C",
+          "Recipe_Cable_C",
+          "Recipe_IronPlateReinforced_C",
+          "Recipe_Screw_C",
+          "Recipe_IronRod_C",
+          "Recipe_AluminumSheet_C",
+          "Recipe_QuantumEnergy_C",
+          "Recipe_TemporalProcessor_C",
+          "Recipe_TimeCrystal_C",
+          "Recipe_ComputerSuper_C",
+          "Recipe_Computer_C",
+          "Recipe_CircuitBoard_C",
+          "Recipe_HighSpeedConnector_C",
+          "Recipe_FicsiteMesh_C",
+          "Recipe_FicsiteIngot_AL_C",
+          "Recipe_SpaceElevatorPart_12_C",
+          "Recipe_SpaceElevatorPart_6_C",
+          "Recipe_SpaceElevatorPart_2_C",
+          "Recipe_ModularFrame_C"
+        ],
+        "byproducts": {
+          "Desc_IonizedFuel_C": 1,
+          "Desc_SpaceElevatorPart_12_C": 0.0308571
+        }
+      },
+      "baselineRequires": ["Recipe_Alternate_EnrichedCoal_C"]
     },
     {
       "recipeId": "Recipe_Alternate_IronIngot_Basic_C",
@@ -2770,7 +2907,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
@@ -2785,7 +2922,7 @@
         "scarcityCost": 0.000016873802966545976,
         "beltItemsPerMin": 1.3,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.32,
         "machines": 0.02,
         "recipeIds": ["Recipe_Alternate_IronIngot_Basic_C"],
         "byproducts": {
@@ -2805,7 +2942,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
@@ -2821,7 +2958,7 @@
         "scarcityCost": 0.000014688240909639282,
         "beltItemsPerMin": 0.6,
         "pipeFluidPerMin": 0.2,
-        "powerMW": 60,
+        "powerMW": 0.36,
         "machines": 0.012,
         "recipeIds": [
           "Recipe_Alternate_IronIngot_Leached_C",
@@ -2844,7 +2981,7 @@
         "scarcityCost": 0.000260586319218241,
         "beltItemsPerMin": 87,
         "pipeFluidPerMin": 0,
-        "powerMW": 46,
+        "powerMW": 21.6,
         "machines": 3.2,
         "recipeIds": [
           "Recipe_ModularFrame_C",
@@ -2866,7 +3003,7 @@
         "scarcityCost": 0.00025935423260255196,
         "beltItemsPerMin": 49.000001,
         "pipeFluidPerMin": 0,
-        "powerMW": 66,
+        "powerMW": 12.644444777777778,
         "machines": 1.5444443444444445,
         "recipeIds": [
           "Recipe_Alternate_ModularFrame_C",
@@ -2897,7 +3034,7 @@
         "scarcityCost": 0.0060210764147191655,
         "beltItemsPerMin": 1080,
         "pipeFluidPerMin": 0,
-        "powerMW": 273,
+        "powerMW": 220,
         "machines": 29.333333333333332,
         "recipeIds": [
           "Recipe_ModularFrameHeavy_C",
@@ -2926,7 +3063,7 @@
         "scarcityCost": 0.0038689099500347234,
         "beltItemsPerMin": 543.3332283333333,
         "pipeFluidPerMin": 0,
-        "powerMW": 199,
+        "powerMW": 118.46667444444446,
         "machines": 13.82222111111111,
         "recipeIds": [
           "Recipe_Alternate_ModularFrameHeavy_C",
@@ -2961,7 +3098,7 @@
         "scarcityCost": 0.0007715876694424301,
         "beltItemsPerMin": 186.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 93,
+        "powerMW": 38.1,
         "machines": 5.9,
         "recipeIds": [
           "Recipe_Motor_C",
@@ -2989,7 +3126,7 @@
         "scarcityCost": 0.0006807899795735315,
         "beltItemsPerMin": 85.62500916666666,
         "pipeFluidPerMin": 0,
-        "powerMW": 207,
+        "powerMW": 30.302796666666673,
         "machines": 2.7527780666666666,
         "recipeIds": [
           "Recipe_Alternate_Motor_1_C",
@@ -3032,7 +3169,7 @@
         "scarcityCost": 0.06380903585217063,
         "beltItemsPerMin": 1088.25,
         "pipeFluidPerMin": 140,
-        "powerMW": 573,
+        "powerMW": 472.4166666666667,
         "machines": 26.59166666666667,
         "recipeIds": [
           "Recipe_NuclearFuelRod_C",
@@ -3071,7 +3208,7 @@
         "scarcityCost": 0.044530913578544856,
         "beltItemsPerMin": 1030.6662450000001,
         "pipeFluidPerMin": 93.33328,
-        "powerMW": 540,
+        "powerMW": 417.610945,
         "machines": 29.494433,
         "recipeIds": [
           "Recipe_Alternate_NuclearFuelRod_1_C",
@@ -3117,7 +3254,7 @@
         "scarcityCost": 0.032601842818428185,
         "beltItemsPerMin": 1120.4,
         "pipeFluidPerMin": 252,
-        "powerMW": 654,
+        "powerMW": 547.36,
         "machines": 36.77333333333333,
         "recipeIds": [
           "Recipe_ComputerSuper_C",
@@ -3152,7 +3289,7 @@
         "scarcityCost": 0.026171986875058145,
         "beltItemsPerMin": 996.3333866666666,
         "pipeFluidPerMin": 332,
-        "powerMW": 644,
+        "powerMW": 419.06667466666664,
         "machines": 26.150002000000004,
         "recipeIds": [
           "Recipe_Alternate_OCSupercomputer_C",
@@ -3199,7 +3336,7 @@
         "scarcityCost": 0.00011904761904761905,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 30,
+        "powerMW": 1.5,
         "machines": 0.05,
         "recipeIds": ["Recipe_Plastic_C"],
         "byproducts": {
@@ -3215,7 +3352,7 @@
         "scarcityCost": 0.0000760583412701746,
         "beltItemsPerMin": 0.6666666,
         "pipeFluidPerMin": 2.0416671,
-        "powerMW": 150,
+        "powerMW": 1.6250004500000002,
         "machines": 0.05416668166666666,
         "recipeIds": [
           "Recipe_Alternate_Plastic_1_C",
@@ -3241,7 +3378,7 @@
         "scarcityCost": 0.000252442996742671,
         "beltItemsPerMin": 105.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 61,
+        "powerMW": 26.05,
         "machines": 3.9000000000000004,
         "recipeIds": [
           "Recipe_SpaceElevatorPart_1_C",
@@ -3264,7 +3401,7 @@
         "scarcityCost": 0.0003047929269427641,
         "beltItemsPerMin": 54.375,
         "pipeFluidPerMin": 2.25,
-        "powerMW": 131,
+        "powerMW": 22.525,
         "machines": 1.9750000000000003,
         "recipeIds": [
           "Recipe_Alternate_PlasticSmartPlating_C",
@@ -3304,7 +3441,7 @@
         "scarcityCost": 0.31058530528334727,
         "beltItemsPerMin": 7071.333866666666,
         "pipeFluidPerMin": 5965,
-        "powerMW": 3103.2,
+        "powerMW": 4756.583413333333,
         "machines": 191.1083533333333,
         "recipeIds": [
           "Recipe_PlutoniumFuelRod_C",
@@ -3361,7 +3498,7 @@
         "scarcityCost": 0.22977265885201026,
         "beltItemsPerMin": 6093.581174000001,
         "pipeFluidPerMin": 4321.8294000000005,
-        "powerMW": 2779.2,
+        "powerMW": 3558.9126333333325,
         "machines": 161.3430183333333,
         "recipeIds": [
           "Recipe_Alternate_PlutoniumFuelUnit_C",
@@ -3429,7 +3566,7 @@
         "scarcityCost": 0.00015873115873015872,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 2.9999949999999997,
-        "powerMW": 60,
+        "powerMW": 1.9999974999999999,
         "machines": 0.06666658333333333,
         "recipeIds": [
           "Recipe_Alternate_PolyesterFabric_C",
@@ -3453,7 +3590,7 @@
         "scarcityCost": 0.00015873015873015873,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 1.9999949999999997,
-        "powerMW": 30,
+        "powerMW": 0.9999974999999999,
         "machines": 0.033333249999999995,
         "recipeIds": ["Recipe_LiquidFuel_C"],
         "byproducts": {
@@ -3468,7 +3605,7 @@
         "scarcityCost": 0.00003663,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 0.46153846153846156,
-        "powerMW": 30,
+        "powerMW": 0.23076923076923078,
         "machines": 0.007692307692307693,
         "recipeIds": ["Recipe_Alternate_PolymerResin_C"],
         "byproducts": {
@@ -3489,7 +3626,7 @@
         "scarcityCost": 0.0002,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_IngotCaterium_C"],
         "byproducts": {
@@ -3504,7 +3641,7 @@
         "scarcityCost": 0.00013333533333333334,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 2,
-        "powerMW": 30,
+        "powerMW": 2.5,
         "machines": 0.08333333333333333,
         "recipeIds": ["Recipe_Alternate_PureCateriumIngot_C"],
         "byproducts": {
@@ -3524,7 +3661,7 @@
         "scarcityCost": 0.000027100271002710027,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotCopper_C"],
         "byproducts": {
@@ -3539,7 +3676,7 @@
         "scarcityCost": 0.000010840375068084012,
         "beltItemsPerMin": 0.4,
         "pipeFluidPerMin": 0.26666666666666666,
-        "powerMW": 30,
+        "powerMW": 0.8,
         "machines": 0.02666666666666667,
         "recipeIds": ["Recipe_Alternate_PureCopperIngot_C"],
         "byproducts": {
@@ -3559,7 +3696,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.13333333333333333,
         "machines": 0.03333333333333333,
         "recipeIds": ["Recipe_IngotIron_C"],
         "byproducts": {
@@ -3574,7 +3711,7 @@
         "scarcityCost": 0.000005846800634453855,
         "beltItemsPerMin": 0.5384615384615385,
         "pipeFluidPerMin": 0.3076923076923077,
-        "powerMW": 30,
+        "powerMW": 0.46153846153846156,
         "machines": 0.015384615384615385,
         "recipeIds": ["Recipe_Alternate_PureIronIngot_C"],
         "byproducts": {
@@ -3594,7 +3731,7 @@
         "scarcityCost": 0.00012345703703703703,
         "beltItemsPerMin": 1.6666666666666667,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.17777777777777778,
         "machines": 0.044444444444444446,
         "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
@@ -3609,7 +3746,7 @@
         "scarcityCost": 0.00009523849206377777,
         "beltItemsPerMin": 1.2857142857142858,
         "pipeFluidPerMin": 0.7142857142857143,
-        "powerMW": 30,
+        "powerMW": 0.5714285714285715,
         "machines": 0.01904761904761905,
         "recipeIds": ["Recipe_Alternate_PureQuartzCrystal_C"],
         "byproducts": {
@@ -3629,7 +3766,7 @@
         "scarcityCost": 0.00012345703703703703,
         "beltItemsPerMin": 1.6666666666666667,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.17777777777777778,
         "machines": 0.044444444444444446,
         "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
@@ -3644,7 +3781,7 @@
         "scarcityCost": 0.00011864118991331757,
         "beltItemsPerMin": 2.0555555555555554,
         "pipeFluidPerMin": 0,
-        "powerMW": 16,
+        "powerMW": 0.2962962962962963,
         "machines": 0.018518518518518517,
         "recipeIds": ["Recipe_Alternate_Quartz_Fused_C"],
         "byproducts": {
@@ -3664,7 +3801,7 @@
         "scarcityCost": 0.00012345703703703703,
         "beltItemsPerMin": 1.6666666666666667,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.17777777777777778,
         "machines": 0.044444444444444446,
         "recipeIds": ["Recipe_QuartzCrystal_C"],
         "byproducts": {
@@ -3681,7 +3818,7 @@
         "scarcityCost": 0.00016368691976682796,
         "beltItemsPerMin": 1.7777776333333335,
         "pipeFluidPerMin": 0.7999983333333334,
-        "powerMW": 113,
+        "powerMW": 0.7511102733333334,
         "machines": 0.02222221,
         "recipeIds": [
           "Recipe_Alternate_Quartz_Purified_C",
@@ -3707,7 +3844,7 @@
         "scarcityCost": 0.000039999999999999996,
         "beltItemsPerMin": 0.8,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.12,
         "machines": 0.03,
         "recipeIds": ["Recipe_Quickwire_C", "Recipe_IngotCaterium_C"],
         "byproducts": {
@@ -3722,7 +3859,7 @@
         "scarcityCost": 0.000027958455284552848,
         "beltItemsPerMin": 1.1666669,
         "pipeFluidPerMin": 0,
-        "powerMW": 23,
+        "powerMW": 0.24444448000000002,
         "machines": 0.030555564444444447,
         "recipeIds": [
           "Recipe_Alternate_Quickwire_C",
@@ -3752,7 +3889,7 @@
         "scarcityCost": 0.009047430115576755,
         "beltItemsPerMin": 388,
         "pipeFluidPerMin": 108,
-        "powerMW": 379,
+        "powerMW": 170.7833333333333,
         "machines": 10.416666666666668,
         "recipeIds": [
           "Recipe_RadioControlUnit_C",
@@ -3794,7 +3931,7 @@
         "scarcityCost": 0.008019676460007927,
         "beltItemsPerMin": 330.4999741666667,
         "pipeFluidPerMin": 109.99995,
-        "powerMW": 320,
+        "powerMW": 109.97214755555555,
         "machines": 7.208331155555555,
         "recipeIds": [
           "Recipe_Alternate_RadioControlSystem_C",
@@ -3842,7 +3979,7 @@
         "scarcityCost": 0.009047430115576755,
         "beltItemsPerMin": 388,
         "pipeFluidPerMin": 108,
-        "powerMW": 379,
+        "powerMW": 170.7833333333333,
         "machines": 10.416666666666668,
         "recipeIds": [
           "Recipe_RadioControlUnit_C",
@@ -3884,7 +4021,7 @@
         "scarcityCost": 0.011106929522985809,
         "beltItemsPerMin": 577.9333866666666,
         "pipeFluidPerMin": 62,
-        "powerMW": 313,
+        "powerMW": 130.40667466666667,
         "machines": 13.143335333333333,
         "recipeIds": [
           "Recipe_Alternate_RadioControlUnit_1_C",
@@ -3923,7 +4060,7 @@
         "scarcityCost": 0.00011904761904761905,
         "beltItemsPerMin": 0,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 30,
+        "powerMW": 1.5,
         "machines": 0.05,
         "recipeIds": ["Recipe_Rubber_C"],
         "byproducts": {
@@ -3939,7 +4076,7 @@
         "scarcityCost": 0.00009199136075036984,
         "beltItemsPerMin": 0.7727273,
         "pipeFluidPerMin": 1.9545456,
-        "powerMW": 150,
+        "powerMW": 1.62500015,
         "machines": 0.054166671666666666,
         "recipeIds": [
           "Recipe_Alternate_RecycledRubber_C",
@@ -3965,7 +4102,7 @@
         "scarcityCost": 0.0001302931596091205,
         "beltItemsPerMin": 45,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 7.800000000000001,
         "machines": 1.4,
         "recipeIds": [
           "Recipe_IronPlateReinforced_C",
@@ -3985,7 +4122,7 @@
         "scarcityCost": 0.00014296091205211726,
         "beltItemsPerMin": 53.16671166666667,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 6.733342,
         "machines": 1.5000021666666665,
         "recipeIds": [
           "Recipe_Alternate_ReinforcedIronPlate_1_C",
@@ -4011,7 +4148,7 @@
         "scarcityCost": 0.0001302931596091205,
         "beltItemsPerMin": 45,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 7.800000000000001,
         "machines": 1.4,
         "recipeIds": [
           "Recipe_IronPlateReinforced_C",
@@ -4032,7 +4169,7 @@
         "scarcityCost": 0.00014462296284526365,
         "beltItemsPerMin": 26.666659999999997,
         "pipeFluidPerMin": 0,
-        "powerMW": 31,
+        "powerMW": 5.333332666666667,
         "machines": 0.8444442777777776,
         "recipeIds": [
           "Recipe_Alternate_ReinforcedIronPlate_2_C",
@@ -4051,7 +4188,34 @@
       "productId": "Desc_RocketFuel_C",
       "mam": false,
       "requires": [],
-      "baseline": null,
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.08,
+          "Desc_Water_C": 0.1,
+          "Desc_Sulfur_C": 0.38,
+          "Desc_Coal_C": 0.38,
+          "Desc_OreIron_C": 0.05,
+          "Desc_NitrogenGas_C": 0.4
+        },
+        "scarcityCost": 0.00016375924393448527,
+        "beltItemsPerMin": 1.3733332833333334,
+        "pipeFluidPerMin": 3,
+        "powerMW": 2.741333326666667,
+        "machines": 0.08186666499999999,
+        "recipeIds": [
+          "Recipe_RocketFuel_C",
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_NitricAcid_C",
+          "Recipe_IronPlate_C",
+          "Recipe_IngotIron_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_RocketFuel_C": 1,
+          "Desc_PolymerResin_C": 0.54
+        }
+      },
       "alternate": {
         "resources": {
           "Desc_LiquidOil_C": 1,
@@ -4062,7 +4226,7 @@
         "scarcityCost": 0.0001906403847236294,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 2.1666671666666666,
-        "powerMW": 105,
+        "powerMW": 1.0000002499999998,
         "machines": 0.023333341666666667,
         "recipeIds": [
           "Recipe_Alternate_RocketFuel_Nitro_C",
@@ -4073,7 +4237,8 @@
           "Desc_CompactedCoal_C": 0.166667,
           "Desc_PolymerResin_C": 0.5
         }
-      }
+      },
+      "baselineRequires": ["Recipe_Alternate_EnrichedCoal_C"]
     },
     {
       "recipeId": "Recipe_Alternate_Rotor_C",
@@ -4087,7 +4252,7 @@
         "scarcityCost": 0.0001221498371335505,
         "beltItemsPerMin": 58.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 27,
+        "powerMW": 10.75,
         "machines": 2,
         "recipeIds": [
           "Recipe_Rotor_C",
@@ -4108,7 +4273,7 @@
         "scarcityCost": 0.00018479608872601304,
         "beltItemsPerMin": 23,
         "pipeFluidPerMin": 0,
-        "powerMW": 43,
+        "powerMW": 5.666666666666667,
         "machines": 0.6666666666666666,
         "recipeIds": [
           "Recipe_Alternate_Rotor_C",
@@ -4134,7 +4299,7 @@
         "scarcityCost": 0.00004291845493562232,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
@@ -4149,7 +4314,7 @@
         "scarcityCost": 0.00004235070815450644,
         "beltItemsPerMin": 1.3333333333333335,
         "pipeFluidPerMin": 0.333333,
-        "powerMW": 45,
+        "powerMW": 0.4999996666666667,
         "machines": 0.022222211111111112,
         "recipeIds": ["Recipe_Alternate_RubberConcrete_C", "Recipe_Rubber_C"],
         "byproducts": {
@@ -4170,7 +4335,7 @@
         "scarcityCost": 0.000002714440825190011,
         "beltItemsPerMin": 0.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 12,
+        "powerMW": 0.2,
         "machines": 0.05,
         "recipeIds": [
           "Recipe_Screw_C",
@@ -4189,7 +4354,7 @@
         "scarcityCost": 0.000002653725814524761,
         "beltItemsPerMin": 0.2500001692307692,
         "pipeFluidPerMin": 0,
-        "powerMW": 24,
+        "powerMW": 0.04786326427350427,
         "machines": 0.0068376094017094016,
         "recipeIds": [
           "Recipe_Alternate_Screw_2_C",
@@ -4213,7 +4378,7 @@
         "scarcityCost": 0.000002714440825190011,
         "beltItemsPerMin": 0.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 12,
+        "powerMW": 0.2,
         "machines": 0.05,
         "recipeIds": [
           "Recipe_Screw_C",
@@ -4231,7 +4396,7 @@
         "scarcityCost": 0.000002714440825190011,
         "beltItemsPerMin": 0.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.11333333333333334,
         "machines": 0.028333333333333335,
         "recipeIds": ["Recipe_Alternate_Screw_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -4251,7 +4416,7 @@
         "scarcityCost": 0.00004444444444444444,
         "beltItemsPerMin": 0.6000000000000001,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.10666666666666667,
         "machines": 0.02666666666666667,
         "recipeIds": ["Recipe_Silica_C"],
         "byproducts": {
@@ -4266,7 +4431,7 @@
         "scarcityCost": 0.00004196468383404864,
         "beltItemsPerMin": 1.1428571428571428,
         "pipeFluidPerMin": 0,
-        "powerMW": 15,
+        "powerMW": 0.28571428571428575,
         "machines": 0.01904761904761905,
         "recipeIds": ["Recipe_Alternate_Silica_C"],
         "byproducts": {
@@ -4286,7 +4451,7 @@
         "scarcityCost": 0.00004444444444444444,
         "beltItemsPerMin": 0.6000000000000001,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.10666666666666667,
         "machines": 0.02666666666666667,
         "recipeIds": ["Recipe_Silica_C"],
         "byproducts": {
@@ -4304,7 +4469,7 @@
         "scarcityCost": 0.00009358653478275094,
         "beltItemsPerMin": 1.172840251851852,
         "pipeFluidPerMin": 1.2592594481481483,
-        "powerMW": 188,
+        "powerMW": 0.6950619744444444,
         "machines": 0.01604939037037037,
         "recipeIds": [
           "Recipe_Alternate_Silica_Distilled_C",
@@ -4332,7 +4497,7 @@
         "scarcityCost": 0.00008130231300813008,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 1.5,
-        "powerMW": 30,
+        "powerMW": 0.25,
         "machines": 0.008333333333333333,
         "recipeIds": ["Recipe_AluminaSolution_C"],
         "byproducts": {
@@ -4348,7 +4513,7 @@
         "scarcityCost": 0.00006775148373950407,
         "beltItemsPerMin": 0.8333333333333334,
         "pipeFluidPerMin": 0.8333333333333334,
-        "powerMW": 30,
+        "powerMW": 0.125,
         "machines": 0.004166666666666667,
         "recipeIds": ["Recipe_Alternate_SloppyAlumina_C"],
         "byproducts": {
@@ -4370,7 +4535,7 @@
         "scarcityCost": 0.00026364399758766453,
         "beltItemsPerMin": 32.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 43,
+        "powerMW": 6.8,
         "machines": 0.8499999999999999,
         "recipeIds": [
           "Recipe_Stator_C",
@@ -4392,7 +4557,7 @@
         "scarcityCost": 0.0004034952757178829,
         "beltItemsPerMin": 24.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 43,
+        "powerMW": 4.241666666666667,
         "machines": 0.5166666666666667,
         "recipeIds": [
           "Recipe_Alternate_Stator_C",
@@ -4418,7 +4583,7 @@
         "scarcityCost": 0.000054200542005420054,
         "beltItemsPerMin": 4,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.6666666666666667,
         "machines": 0.16666666666666669,
         "recipeIds": ["Recipe_CopperSheet_C", "Recipe_IngotCopper_C"],
         "byproducts": {
@@ -4433,7 +4598,7 @@
         "scarcityCost": 0.000027101271002710026,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 1,
-        "powerMW": 34,
+        "powerMW": 1.4666666666666668,
         "machines": 0.07777777777777778,
         "recipeIds": [
           "Recipe_Alternate_SteamedCopperSheet_C",
@@ -4457,7 +4622,7 @@
         "scarcityCost": 0.0001379937009571773,
         "beltItemsPerMin": 12,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 1.6888888888888889,
         "machines": 0.15555555555555556,
         "recipeIds": ["Recipe_SteelBeam_C", "Recipe_IngotSteel_C"],
         "byproducts": {
@@ -4474,7 +4639,7 @@
         "scarcityCost": 0.00013015918101443423,
         "beltItemsPerMin": 5.7499998,
         "pipeFluidPerMin": 2.5,
-        "powerMW": 84,
+        "powerMW": 0.9083332977777777,
         "machines": 0.09583332444444445,
         "recipeIds": [
           "Recipe_Alternate_SteelBeam_Aluminum_C",
@@ -4501,7 +4666,7 @@
         "scarcityCost": 0.0001379937009571773,
         "beltItemsPerMin": 12,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 1.6888888888888889,
         "machines": 0.15555555555555556,
         "recipeIds": ["Recipe_SteelBeam_C", "Recipe_IngotSteel_C"],
         "byproducts": {
@@ -4517,7 +4682,7 @@
         "scarcityCost": 0.00016829534338680318,
         "beltItemsPerMin": 15.111124444444444,
         "pipeFluidPerMin": 0,
-        "powerMW": 36,
+        "powerMW": 1.7777795555555556,
         "machines": 0.20000022222222222,
         "recipeIds": [
           "Recipe_Alternate_SteelBeam_Molded_C",
@@ -4541,7 +4706,7 @@
         "scarcityCost": 0.000059523809523809524,
         "beltItemsPerMin": 0.5,
         "pipeFluidPerMin": 0.75,
-        "powerMW": 34,
+        "powerMW": 0.8166666666666667,
         "machines": 0.04166666666666667,
         "recipeIds": ["Recipe_FluidCanister_C", "Recipe_Plastic_C"],
         "byproducts": {
@@ -4557,7 +4722,7 @@
         "scarcityCost": 0.000034498425239294326,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 0.4555555555555556,
         "machines": 0.04722222222222222,
         "recipeIds": [
           "Recipe_Alternate_SteelCanister_C",
@@ -4580,7 +4745,7 @@
         "scarcityCost": 0.000016286644951140064,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.4,
         "machines": 0.1,
         "recipeIds": ["Recipe_IronPlate_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -4595,7 +4760,7 @@
         "scarcityCost": 0.000015118725252385242,
         "beltItemsPerMin": 1.6666656666666668,
         "pipeFluidPerMin": 0,
-        "powerMW": 36,
+        "powerMW": 0.5185183555555556,
         "machines": 0.04074072222222223,
         "recipeIds": [
           "Recipe_Alternate_SteelCastedPlate_C",
@@ -4620,7 +4785,7 @@
         "scarcityCost": 0.00005174763785894148,
         "beltItemsPerMin": 4.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 0.7333333333333334,
         "machines": 0.08333333333333334,
         "recipeIds": ["Recipe_SteelPipe_C", "Recipe_IngotSteel_C"],
         "byproducts": {
@@ -4634,7 +4799,7 @@
         "scarcityCost": 0.00004343105320304018,
         "beltItemsPerMin": 8,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.6933333333333334,
         "machines": 0.17333333333333334,
         "recipeIds": [
           "Recipe_Alternate_SteelPipe_Iron_C",
@@ -4658,7 +4823,7 @@
         "scarcityCost": 0.00005174763785894148,
         "beltItemsPerMin": 4.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 0.7333333333333334,
         "machines": 0.08333333333333334,
         "recipeIds": ["Recipe_SteelPipe_C", "Recipe_IngotSteel_C"],
         "byproducts": {
@@ -4674,7 +4839,7 @@
         "scarcityCost": 0.00006024949820066772,
         "beltItemsPerMin": 5.4,
         "pipeFluidPerMin": 0,
-        "powerMW": 36,
+        "powerMW": 0.8355555555555556,
         "machines": 0.08222222222222222,
         "recipeIds": [
           "Recipe_Alternate_SteelPipe_Molded_C",
@@ -4698,7 +4863,7 @@
         "scarcityCost": 0.000010857763300760044,
         "beltItemsPerMin": 2,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.4,
         "machines": 0.1,
         "recipeIds": ["Recipe_IronRod_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -4713,7 +4878,7 @@
         "scarcityCost": 0.000008624606309823581,
         "beltItemsPerMin": 0.75,
         "pipeFluidPerMin": 0,
-        "powerMW": 20,
+        "powerMW": 0.17222222222222222,
         "machines": 0.02638888888888889,
         "recipeIds": ["Recipe_Alternate_SteelRod_C", "Recipe_IngotSteel_C"],
         "byproducts": {
@@ -4735,7 +4900,7 @@
         "scarcityCost": 0.032601842818428185,
         "beltItemsPerMin": 1120.4,
         "pipeFluidPerMin": 252,
-        "powerMW": 654,
+        "powerMW": 547.36,
         "machines": 36.77333333333333,
         "recipeIds": [
           "Recipe_ComputerSuper_C",
@@ -4771,7 +4936,7 @@
         "scarcityCost": 0.020707901454532582,
         "beltItemsPerMin": 660.500002,
         "pipeFluidPerMin": 281.5,
-        "powerMW": 651,
+        "powerMW": 381.63611146666653,
         "machines": 21.50694453333333,
         "recipeIds": [
           "Recipe_Alternate_SuperStateComputer_C",
@@ -4808,7 +4973,27 @@
       "productId": "Desc_LiquidTurboFuel_C",
       "mam": false,
       "requires": [],
-      "baseline": null,
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.8,
+          "Desc_Sulfur_C": 0.8,
+          "Desc_Coal_C": 0.8
+        },
+        "scarcityCost": 0.00023584374648204435,
+        "beltItemsPerMin": 2.4000000000000004,
+        "pipeFluidPerMin": 3,
+        "powerMW": 2.98,
+        "machines": 0.11533333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidTurboFuel_C": 1,
+          "Desc_PolymerResin_C": 0.9
+        }
+      },
       "alternate": {
         "resources": {
           "Desc_LiquidOil_C": 1.75,
@@ -4818,7 +5003,7 @@
         "scarcityCost": 0.00018518526851848518,
         "beltItemsPerMin": 1.2499999,
         "pipeFluidPerMin": 2.9999989666666664,
-        "powerMW": 195,
+        "powerMW": 3.4166658666666665,
         "machines": 0.08055552888888888,
         "recipeIds": [
           "Recipe_Alternate_TurboBlendFuel_C",
@@ -4832,14 +5017,35 @@
           "Desc_Plastic_C": 0.0833333,
           "Desc_Rubber_C": 0.833333
         }
-      }
+      },
+      "baselineRequires": ["Recipe_Alternate_EnrichedCoal_C"]
     },
     {
       "recipeId": "Recipe_Alternate_TurboHeavyFuel_C",
       "productId": "Desc_LiquidTurboFuel_C",
       "mam": false,
       "requires": ["Recipe_Alternate_EnrichedCoal_C"],
-      "baseline": null,
+      "baseline": {
+        "resources": {
+          "Desc_LiquidOil_C": 1.8,
+          "Desc_Sulfur_C": 0.8,
+          "Desc_Coal_C": 0.8
+        },
+        "scarcityCost": 0.00023584374648204435,
+        "beltItemsPerMin": 2.4000000000000004,
+        "pipeFluidPerMin": 3,
+        "powerMW": 2.98,
+        "machines": 0.11533333333333334,
+        "recipeIds": [
+          "Recipe_Alternate_Turbofuel_C",
+          "Recipe_LiquidFuel_C",
+          "Recipe_Alternate_EnrichedCoal_C"
+        ],
+        "byproducts": {
+          "Desc_LiquidTurboFuel_C": 1,
+          "Desc_PolymerResin_C": 0.9
+        }
+      },
       "alternate": {
         "resources": {
           "Desc_LiquidOil_C": 1.875,
@@ -4849,7 +5055,7 @@
         "scarcityCost": 0.00026504277834065067,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 3.125,
-        "powerMW": 75,
+        "powerMW": 3.475,
         "machines": 0.13583333333333333,
         "recipeIds": [
           "Recipe_Alternate_TurboHeavyFuel_C",
@@ -4860,7 +5066,8 @@
           "Desc_LiquidTurboFuel_C": 1,
           "Desc_Rubber_C": 1.25
         }
-      }
+      },
+      "baselineRequires": ["Recipe_Alternate_EnrichedCoal_C"]
     },
     {
       "recipeId": "Recipe_Alternate_TurboMotor_1_C",
@@ -4881,7 +5088,7 @@
         "scarcityCost": 0.04019259621376695,
         "beltItemsPerMin": 1988.6663133333334,
         "pipeFluidPerMin": 484,
-        "powerMW": 923,
+        "powerMW": 704.299952,
         "machines": 56.13332133333333,
         "recipeIds": [
           "Recipe_MotorTurbo_C",
@@ -4934,7 +5141,7 @@
         "scarcityCost": 0.031671783339331544,
         "beltItemsPerMin": 1932.6662183333337,
         "pipeFluidPerMin": 324,
-        "powerMW": 969,
+        "powerMW": 683.6943633888887,
         "machines": 55.3027533888889,
         "recipeIds": [
           "Recipe_Alternate_TurboMotor_1_C",
@@ -4993,7 +5200,7 @@
         "scarcityCost": 0.04019259621376695,
         "beltItemsPerMin": 1988.6663133333334,
         "pipeFluidPerMin": 484,
-        "powerMW": 923,
+        "powerMW": 704.299952,
         "machines": 56.13332133333333,
         "recipeIds": [
           "Recipe_MotorTurbo_C",
@@ -5047,7 +5254,7 @@
         "scarcityCost": 0.026140265779053012,
         "beltItemsPerMin": 1773.125,
         "pipeFluidPerMin": 292.25,
-        "powerMW": 842,
+        "powerMW": 471.9791666666668,
         "machines": 44.74374999999999,
         "recipeIds": [
           "Recipe_Alternate_TurboPressureMotor_C",
@@ -5107,7 +5314,7 @@
         "scarcityCost": 0.0010892443364534368,
         "beltItemsPerMin": 5.6000000000000005,
         "pipeFluidPerMin": 2.8,
-        "powerMW": 109,
+        "powerMW": 3.88,
         "machines": 0.10400000000000001,
         "recipeIds": [
           "Recipe_UraniumCell_C",
@@ -5128,7 +5335,7 @@
         "scarcityCost": 0.0008943121693121693,
         "beltItemsPerMin": 10.45,
         "pipeFluidPerMin": 0,
-        "powerMW": 67,
+        "powerMW": 3.2800000000000002,
         "machines": 0.1825,
         "recipeIds": [
           "Recipe_Alternate_UraniumCell_1_C",
@@ -5153,7 +5360,7 @@
         "scarcityCost": 0.00004291845493562232,
         "beltItemsPerMin": 3,
         "pipeFluidPerMin": 0,
-        "powerMW": 4,
+        "powerMW": 0.26666666666666666,
         "machines": 0.06666666666666667,
         "recipeIds": ["Recipe_Concrete_C"],
         "byproducts": {
@@ -5168,7 +5375,7 @@
         "scarcityCost": 0.00002146047746781116,
         "beltItemsPerMin": 1.5,
         "pipeFluidPerMin": 1.25,
-        "powerMW": 30,
+        "powerMW": 0.375,
         "machines": 0.0125,
         "recipeIds": ["Recipe_Alternate_WetConcrete_C"],
         "byproducts": {
@@ -5188,7 +5395,7 @@
         "scarcityCost": 0.000013550135501355014,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.2,
         "machines": 0.05,
         "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
@@ -5202,7 +5409,7 @@
         "scarcityCost": 0.0000060320955483170476,
         "beltItemsPerMin": 1.1111115555555555,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.2518519111111111,
         "machines": 0.06296297777777778,
         "recipeIds": ["Recipe_Alternate_Wire_1_C", "Recipe_IngotIron_C"],
         "byproducts": {
@@ -5222,7 +5429,7 @@
         "scarcityCost": 0.000013550135501355014,
         "beltItemsPerMin": 1,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.2,
         "machines": 0.05,
         "recipeIds": ["Recipe_Wire_C", "Recipe_IngotCopper_C"],
         "byproducts": {
@@ -5236,7 +5443,7 @@
         "scarcityCost": 0.000025,
         "beltItemsPerMin": 0.5,
         "pipeFluidPerMin": 0,
-        "powerMW": 8,
+        "powerMW": 0.06666666666666667,
         "machines": 0.016666666666666666,
         "recipeIds": ["Recipe_Alternate_Wire_2_C", "Recipe_IngotCaterium_C"],
         "byproducts": {
@@ -5259,7 +5466,7 @@
         "scarcityCost": 0.00013015918101443423,
         "beltItemsPerMin": 4.7499998,
         "pipeFluidPerMin": 2.5,
-        "powerMW": 80,
+        "powerMW": 0.7305555199999999,
         "machines": 0.05138888,
         "recipeIds": [
           "Recipe_IngotAluminum_C",
@@ -5280,7 +5487,7 @@
         "scarcityCost": 0.00012416259551070692,
         "beltItemsPerMin": 3.999996666666667,
         "pipeFluidPerMin": 3.3333283333333332,
-        "powerMW": 64,
+        "powerMW": 0.6333325000000001,
         "machines": 0.04999997222222222,
         "recipeIds": [
           "Recipe_PureAluminumIngot_C",

@@ -22,6 +22,8 @@ export interface AlternateMetricsEntry {
   mam: boolean;
   /** Other alternates the plan needed to run at all. */
   requires: string[];
+  /** Alternates the default chain needed, such as Compacted Coal for Turbofuel. */
+  baselineRequires?: string[];
   baseline: PlanMetrics | null;
   alternate: PlanMetrics | null;
   reason?: string;

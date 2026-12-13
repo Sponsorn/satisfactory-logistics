@@ -99,6 +99,57 @@ describe('scoreAlternate', () => {
     expect(scored.why).toContain('makes Heavy Oil Residue');
   });
 
+  test('reports a belt load the default chain does not have as new', () => {
+    // Arrange
+    const newBelt = entry({
+      baseline: plan({ beltItemsPerMin: 0 }),
+      alternate: plan({ beltItemsPerMin: 0.67 }),
+    });
+
+    // Act
+    const scored = scoreAlternate(newBelt);
+
+    // Assert
+    expect(scored.why).toContain('belt load new');
+    expect(scored.why).not.toContain('+300%');
+  });
+
+  test('reports the real change when a ratio is beyond the clamp', () => {
+    // Arrange: 100x the power is clamped in the score, not in the text.
+    const hungry = entry({ alternate: plan({ powerMW: 4000 }) });
+
+    // Act
+    const scored = scoreAlternate(hungry);
+
+    // Assert
+    expect(scored.why).toContain('power +9900%');
+  });
+
+  test('reports a metric that drops to zero as -100%', () => {
+    // Arrange
+    const noBelt = entry({ alternate: plan({ beltItemsPerMin: 0 }) });
+
+    // Act
+    const scored = scoreAlternate(noBelt);
+
+    // Assert
+    expect(scored.why).toContain('belt load -100%');
+  });
+
+  test('a tiny belt load where the default has none is a small penalty', () => {
+    // Arrange: target rate is 1/min in the fixture file.
+    const tiny = entry({
+      baseline: plan({ beltItemsPerMin: 0 }),
+      alternate: plan({ beltItemsPerMin: 0.67 }),
+    });
+
+    // Act
+    const scored = scoreAlternate(tiny, 1);
+
+    // Assert
+    expect(scored.contributions.belt).toBeGreaterThan(-1);
+  });
+
   test('stays finite when a fluid product moves no belt items in either plan', () => {
     // Arrange
     const fluidOnly = entry({

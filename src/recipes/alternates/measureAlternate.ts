@@ -1,6 +1,10 @@
 import type { Highs } from 'highs';
+import { AllFactoryBuildingsMap } from '@/recipes/FactoryBuilding';
 import { AllFactoryItemsMap, FactoryItemForm } from '@/recipes/FactoryItem';
-import type { FactoryRecipe } from '@/recipes/FactoryRecipe';
+import {
+  AllFactoryRecipesMap,
+  type FactoryRecipe,
+} from '@/recipes/FactoryRecipe';
 import { isMAMRecipe } from '@/recipes/graph/SchematicGraph';
 import { getWorldResourceMax, isWorldResource } from '@/recipes/WorldResources';
 import { solveProduction } from '@/solver/algorithm/solveProduction';
@@ -49,7 +53,12 @@ export function measurePlan(
       const { recipe } = node.data;
       const buildings = calculateMachineNodeBuildings(node.data, null);
       metrics.machines += buildings.buildingsAmount;
-      metrics.powerMW += buildings.totalPower;
+      // Exact building count times average draw, as the solver's energy
+      // constraint uses; totalPower rounds machines up to whole buildings.
+      metrics.powerMW +=
+        buildings.buildingsAmount *
+        (AllFactoryBuildingsMap[recipe.producedIn]?.averagePowerConsumption ??
+          0);
       recipeIds.add(recipe.id);
       for (const ingredient of recipe.ingredients) {
         const perMin =
@@ -76,18 +85,61 @@ export function measurePlan(
   return metrics;
 }
 
-/** Ingredients the base pool cannot actually produce, even if a recipe lists them. */
-function findBlockingIngredients(
+/**
+ * Alternates that could unblock items the base pool cannot actually produce,
+ * found by walking down through pool recipes that exist but cannot run.
+ */
+function findMissingAlternates(
   highs: Highs,
-  alternate: FactoryRecipe,
+  itemIds: readonly string[],
+  seen = new Set<string>(),
 ): string[] {
-  return alternate.ingredients
-    .map(i => i.resource)
-    .filter(
-      resource =>
-        !isWorldResource(resource) &&
-        !measurePlan(highs, getBasePoolRecipeIds(), resource, 1),
-    );
+  const pool = getBasePoolRecipeIds();
+  const found = new Set<string>();
+  for (const item of itemIds) {
+    if (seen.has(item) || isWorldResource(item)) continue;
+    seen.add(item);
+    if (measurePlan(highs, pool, item, 1)) continue;
+    // Only recipes with the item as main product count: Rocket Fuel lists
+    // Compacted Coal as a byproduct but needs it upstream.
+    const poolRecipes = pool
+      .map(id => AllFactoryRecipesMap[id])
+      .filter(r => r?.products[0]?.resource === item);
+    if (poolRecipes.length === 0) {
+      for (const id of findAlternatesMaking(item)) found.add(id);
+    }
+    for (const recipe of poolRecipes) {
+      const ingredients = recipe.ingredients.map(i => i.resource);
+      for (const id of findMissingAlternates(highs, ingredients, seen)) {
+        found.add(id);
+      }
+    }
+  }
+  return [...found];
+}
+
+/** Retries a failed plan with the missing alternates, keeping only those it used. */
+function solveWithMissingAlternates(
+  highs: Highs,
+  pool: (extra: string[]) => string[],
+  startItems: readonly string[],
+  productId: string,
+  targetPerMin: number,
+): { plan: PlanMetrics | null; requires: string[] } {
+  // Helpers must not make the product itself, or they would replace the
+  // chain being measured (and the measured alternate would list itself).
+  const candidates = findMissingAlternates(highs, startItems).filter(
+    id =>
+      !AllFactoryRecipesMap[id]?.products.some(p => p.resource === productId),
+  );
+  if (candidates.length === 0) return { plan: null, requires: [] };
+  const plan = measurePlan(highs, pool(candidates), productId, targetPerMin);
+  return {
+    plan,
+    requires: plan
+      ? candidates.filter(id => plan.recipeIds.includes(id))
+      : candidates,
+  };
 }
 
 export function measureAlternate(
@@ -112,12 +164,21 @@ export function measureAlternate(
     return entry;
   }
 
-  entry.baseline = measurePlan(
-    highs,
-    getBasePoolRecipeIds(),
-    productId,
-    targetPerMin,
-  );
+  const basePool = getBasePoolRecipeIds();
+  entry.baseline = measurePlan(highs, basePool, productId, targetPerMin);
+  if (!entry.baseline) {
+    const retry = solveWithMissingAlternates(
+      highs,
+      extra => [...basePool, ...extra],
+      [productId],
+      productId,
+      targetPerMin,
+    );
+    entry.baseline = retry.plan;
+    if (retry.plan && retry.requires.length > 0) {
+      entry.baselineRequires = retry.requires;
+    }
+  }
 
   let plan = measurePlan(
     highs,
@@ -126,20 +187,15 @@ export function measureAlternate(
     targetPerMin,
   );
   if (!plan) {
-    const candidates = findBlockingIngredients(highs, alternate).flatMap(
-      findAlternatesMaking,
+    const retry = solveWithMissingAlternates(
+      highs,
+      extra => getAlternatePoolRecipeIds(alternate, extra),
+      alternate.ingredients.map(i => i.resource),
+      productId,
+      targetPerMin,
     );
-    if (candidates.length > 0) {
-      plan = measurePlan(
-        highs,
-        getAlternatePoolRecipeIds(alternate, candidates),
-        productId,
-        targetPerMin,
-      );
-      entry.requires = plan
-        ? candidates.filter(id => plan!.recipeIds.includes(id))
-        : candidates;
-    }
+    plan = retry.plan;
+    entry.requires = retry.requires;
   }
 
   if (!plan) {

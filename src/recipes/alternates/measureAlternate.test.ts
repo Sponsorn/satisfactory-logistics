@@ -104,6 +104,44 @@ describe('measureAlternate', () => {
     }
   });
 
+  test('power follows exact building counts, not whole machines', () => {
+    // Act: 1 Iron Ingot per minute needs a small fraction of one refinery.
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Pure Iron Ingot'),
+      1,
+    );
+
+    // Assert
+    expect(entry.alternate!.powerMW).toBeLessThan(5);
+  });
+
+  test('gives the default chain the alternate it cannot run without', () => {
+    // Act: default Rocket Fuel needs Turbofuel, which needs Compacted Coal.
+    const entry = measureAlternate(
+      highs,
+      recipeNamed('Alternate: Nitro Rocket Fuel'),
+      1,
+    );
+
+    // Assert
+    expect(entry.baseline).not.toBeNull();
+    expect(entry.baselineRequires).toEqual([
+      recipeNamed('Alternate: Compacted Coal').id,
+    ]);
+  });
+
+  test('never lists the measured alternate as its own requirement', () => {
+    // Arrange: Dark-Ion Fuel also makes Compacted Coal, which its chain needs.
+    const darkIon = recipeNamed('Alternate: Dark-Ion Fuel');
+
+    // Act
+    const entry = measureAlternate(highs, darkIon, 1);
+
+    // Assert
+    expect(entry.requires).not.toContain(darkIon.id);
+  });
+
   test('baseline is null when the pool cannot make the product', () => {
     // Act
     const entry = measureAlternate(
