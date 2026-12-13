@@ -196,3 +196,28 @@ Run a local Supabase (`supabase/` in the repo has the schema) or a fake, point `
 - Cons: heaviest option, needs Docker or a Supabase CLI stack and accounts, and couples the connector to the sync protocol.
 
 **Recommendation: B**, built on A. Write the `SerializedFactory` producer first: it is the shared core, and it works on its own as a fallback. Then add the small dev-only bridge so factories show up live. A related cleanup is worth doing separately: the solver bundle drags in React and xyflow only because of `useHighs` and `MarkerType`. Moving those two out of `solveProduction.tsx` would make the Node bundle lean. That is a refactor, so I left it out of this session.
+
+## 6. Connector as built (option B)
+
+Built on branch `feat/mcp-connector`. Setup and tool reference: [tools/mcp-server/README.md](../tools/mcp-server/README.md).
+
+Files:
+
+- `scripts/vite-mcp-bridge.ts`: new, dev-only Vite plugin
+- `src/dev/mcpBridge.ts`: new, the tab-side listener
+- `vite.config.ts`: 2 lines added
+- `src/main.tsx`: 4 lines added
+- `tools/mcp-server/`: new, with its own package.json (MCP SDK and zod), so the app's dependencies and lockfile are unchanged
+
+What I checked on this machine:
+
+- **[ran]** `read_save` on the real autosave: session "noname", 25.1 hours, 255 unlocked recipes (18 alternates), building counts and production lines.
+- **[ran]** `solve_production` with the save's recipes chose the unlocked Stitched Iron Plate and Iron Wire alternates for 10 Reinforced Iron Plate/min.
+- **[ran]** `create_factory` added that plan to the open tab. The tab navigated to it, and its flow chart matched the server's building counts.
+- **[ran]** The save watcher picked up a newly written save about 4 seconds after it landed and parsed it in 0.5 s. With `SL_AUTO_SYNC_SAVE=1` it pushed the unlocks to the app's game.
+- **[ran]** With the app unreachable, `create_factory` wrote a `.factory.json` file instead.
+- **[ran]** The bridge rejects requests that carry an `Origin` header or lack the `x-sl-mcp` header.
+- **[ran]** `npm run lint` shows no errors and the same 43 warnings as before. `npm run check-types` is clean, and all 187 tests pass.
+- **[ran]** The game currently autosaves every 5 minutes, judging by the autosave file times, rotating through `<session>_autosave_0..2.sav`.
+
+Not done: I haven't registered the server with Claude Code or Claude Desktop. The README has the commands.

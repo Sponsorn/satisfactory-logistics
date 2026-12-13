@@ -5,11 +5,13 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
 import pkg from './package.json' with { type: 'json' };
+import { mcpBridgePlugin } from './scripts/vite-mcp-bridge';
 
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
     react(),
+    mcpBridgePlugin(),
     sentryVitePlugin({
       org: 'leonardfactory',
       project: 'satisfactory-logistics',

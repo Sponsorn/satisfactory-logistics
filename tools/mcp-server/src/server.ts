@@ -1,0 +1,400 @@
+import './stdioGuard';
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
+import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
+import { z } from 'zod';
+import { appUrl, BridgeUnavailableError, callApp } from './bridge';
+import { describeRecipe, resolveRecipe, searchGameData } from './gameData';
+import {
+  listSaves,
+  loadSave,
+  type ParsedSave,
+  saveRoot,
+  watchSaves,
+} from './saves';
+import {
+  type PlanSpec,
+  recipesFor,
+  recipesFromSave,
+  solvePlan,
+  toSerializedFactory,
+} from './solve';
+import { AllFactoryRecipesMap } from '@/recipes/FactoryRecipe';
+
+const EXPORT_DIR = path.resolve(
+  path.dirname(fileURLToPath(import.meta.url)),
+  '..',
+  'exports',
+);
+
+function text(value: unknown) {
+  return {
+    content: [
+      {
+        type: 'text' as const,
+        text: typeof value === 'string' ? value : JSON.stringify(value, null, 2),
+      },
+    ],
+  };
+}
+
+function errorText(error: unknown) {
+  const message = error instanceof Error ? error.message : String(error);
+  return { ...text(message), isError: true };
+}
+
+const outputSchema = z.object({
+  item: z
+    .string()
+    .describe('Item name ("Iron Plate") or id ("Desc_IronPlate_C")'),
+  amount: z.number().positive().describe('Items per minute (m³/min for fluids)'),
+  maximize: z
+    .boolean()
+    .optional()
+    .describe('Produce as much as possible instead of a fixed amount'),
+});
+
+const inputSchema = z.object({
+  item: z.string().describe('Item name or id fed into the factory'),
+  amount: z.number().positive().describe('Per minute'),
+  constraint: z
+    .enum(['input', 'exact', 'max'])
+    .optional()
+    .describe(
+      'input (default): use at least this, world resources may top up. exact: use exactly this. max: use at most this.',
+    ),
+});
+
+const planShape = {
+  outputs: z.array(outputSchema).min(1).describe('What the factory must produce'),
+  inputs: z
+    .array(inputSchema)
+    .optional()
+    .describe('Items delivered from elsewhere (other factories, trains)'),
+  recipe_source: z
+    .enum(['auto', 'save', 'default', 'all'])
+    .optional()
+    .describe(
+      'Which recipes the solver may use. auto (default): unlocked recipes from the newest save if one exists, else the base recipe set. save: the save named by `save`. default: base recipes, no alternates. all: every recipe including all alternates.',
+    ),
+  save: z
+    .string()
+    .optional()
+    .describe('Save name, part of a name, or path. Defaults to the newest save.'),
+  include_recipes: z
+    .array(z.string())
+    .optional()
+    .describe('Extra recipes to allow, by name or id'),
+  exclude_recipes: z
+    .array(z.string())
+    .optional()
+    .describe('Recipes to forbid, by name or id'),
+  objective: z
+    .enum(['minimize_resources', 'minimize_power', 'minimize_area'])
+    .optional(),
+  resource_limits: z
+    .array(z.object({ item: z.string(), max: z.number().nonnegative() }))
+    .optional()
+    .describe('Caps on raw resources per minute, e.g. Iron Ore max 240'),
+  blocked_resources: z
+    .array(z.string())
+    .optional()
+    .describe('Raw resources the plan must not use'),
+};
+
+type PlanArgs = z.infer<z.ZodObject<typeof planShape>>;
+
+async function buildSpec(
+  args: PlanArgs,
+): Promise<{ spec: PlanSpec; recipeSourceUsed: string }> {
+  const source = args.recipe_source ?? 'auto';
+  let allowedRecipes: string[];
+  let recipeSourceUsed: string;
+  if (source === 'default' || source === 'all') {
+    allowedRecipes = recipesFor(source);
+    recipeSourceUsed = source;
+  } else {
+    try {
+      const save = await loadSave(args.save);
+      allowedRecipes = recipesFromSave(save.inspect.availableRecipes);
+      recipeSourceUsed = `save "${save.file.name}" (session ${save.sessionName}, saved ${save.file.modified})`;
+    } catch (error) {
+      if (source === 'save') throw error;
+      allowedRecipes = recipesFor('default');
+      recipeSourceUsed = 'default (no save found)';
+    }
+  }
+  return {
+    spec: {
+      outputs: args.outputs,
+      inputs: args.inputs,
+      allowedRecipes,
+      includeRecipes: args.include_recipes,
+      excludeRecipes: args.exclude_recipes,
+      objective: args.objective,
+      resourceLimits: args.resource_limits,
+      blockedResources: args.blocked_resources,
+    },
+    recipeSourceUsed,
+  };
+}
+
+function describeSave(save: ParsedSave, detail: boolean) {
+  const alternates = save.inspect.availableRecipes
+    .map(id => AllFactoryRecipesMap[id])
+    .filter(r => r?.name.startsWith('Alternate'))
+    .map(r => r.name.replace(/^Alternate:\s*/, ''))
+    .sort();
+  return {
+    file: save.file.name,
+    path: save.file.path,
+    modified: save.file.modified,
+    sessionName: save.sessionName,
+    playHours: save.playHours,
+    unlockedRecipeCount: save.inspect.availableRecipes.length,
+    unlockedAlternates: alternates,
+    usedResourceNodes: save.inspect.usedNodeIds.length,
+    buildingCounts: detail ? save.buildingCounts : undefined,
+    production: detail ? save.production : undefined,
+    productionNote: detail
+      ? 'nominalOutputPerMin assumes every machine runs nonstop at its clock speed with no somersloops; it is an upper bound, not measured throughput.'
+      : undefined,
+    parsedAt: save.parsedAt,
+  };
+}
+
+const server = new McpServer({
+  name: 'satisfactory-logistics',
+  version: '0.1.0',
+});
+
+server.registerTool(
+  'get_status',
+  {
+    title: 'Planner and save status',
+    description:
+      'Shows whether the planner app is open, which game is selected, and the newest save file. Call this first when unsure what is available.',
+    inputSchema: {},
+  },
+  async () => {
+    const status: Record<string, unknown> = { appUrl: appUrl(), saveFolder: saveRoot() };
+    try {
+      status.app = await callApp('status');
+    } catch (error) {
+      status.app = { connected: false, reason: (error as Error).message };
+    }
+    const newest = listSaves()[0];
+    status.newestSave = newest ?? null;
+    return text(status);
+  },
+);
+
+server.registerTool(
+  'list_saves',
+  {
+    title: 'List save files',
+    description:
+      'Lists Satisfactory save files, newest first. Autosaves rotate through <session>_autosave_0..2.',
+    inputSchema: {
+      filter: z.string().optional().describe('Only names containing this text'),
+      limit: z.number().int().positive().optional(),
+    },
+  },
+  async ({ filter, limit }) => text(listSaves(filter).slice(0, limit ?? 20)),
+);
+
+server.registerTool(
+  'read_save',
+  {
+    title: 'Read a save file',
+    description:
+      'Parses a save (the newest by default) and returns the session, unlocked alternate recipes, building counts and current production lines grouped by recipe. Results are cached until the file changes.',
+    inputSchema: {
+      save: z.string().optional().describe('Save name, part of a name, or path'),
+      detail: z
+        .boolean()
+        .optional()
+        .describe('Include building counts and production lines (default true)'),
+    },
+  },
+  async ({ save, detail }) => {
+    try {
+      return text(describeSave(await loadSave(save), detail !== false));
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'search_game_data',
+  {
+    title: 'Search items and recipes',
+    description:
+      'Finds items and recipes by name, with per-minute rates and the building each recipe uses. Use it to check names before solving.',
+    inputSchema: {
+      query: z.string().min(1),
+      kind: z.enum(['item', 'recipe', 'both']).optional(),
+    },
+  },
+  async ({ query, kind }) => text(searchGameData(query, kind ?? 'both')),
+);
+
+server.registerTool(
+  'get_recipe',
+  {
+    title: 'Recipe details',
+    description: 'Returns one recipe by name or id.',
+    inputSchema: { recipe: z.string() },
+  },
+  async ({ recipe }) => {
+    try {
+      return text(describeRecipe(resolveRecipe(recipe)));
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'solve_production',
+  {
+    title: 'Solve a production chain',
+    description:
+      "Runs the planner's own LP solver and returns machines, building counts, raw resources and power. Does not change the app. By default it only uses recipes unlocked in the newest save.",
+    inputSchema: planShape,
+  },
+  async args => {
+    try {
+      const { spec, recipeSourceUsed } = await buildSpec(args);
+      const { summary } = await solvePlan(spec);
+      return text({ recipeSource: recipeSourceUsed, ...summary });
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'create_factory',
+  {
+    title: 'Create a factory in the planner',
+    description:
+      'Solves the plan and, if feasible, adds it as a factory to the selected game in the open planner tab, which then shows its flow chart. If the app is not reachable, writes a factory JSON file to import by hand.',
+    inputSchema: {
+      name: z.string().min(1).describe('Factory name shown in the planner'),
+      description: z.string().optional(),
+      open_in_app: z
+        .boolean()
+        .optional()
+        .describe('Navigate the tab to the new factory (default true)'),
+      ...planShape,
+    },
+  },
+  async ({ name, description, open_in_app, ...plan }) => {
+    try {
+      const { spec, recipeSourceUsed } = await buildSpec(plan);
+      const { summary, resolved } = await solvePlan(spec);
+      if (!summary.feasible) {
+        return {
+          ...text({ created: false, recipeSource: recipeSourceUsed, ...summary }),
+          isError: true,
+        };
+      }
+      const payload = toSerializedFactory(resolved, name, description);
+      try {
+        const created = await callApp('importFactory', {
+          payload,
+          navigate: open_in_app !== false,
+        });
+        return text({ created: true, app: created, recipeSource: recipeSourceUsed, ...summary });
+      } catch (error) {
+        if (!(error instanceof BridgeUnavailableError)) throw error;
+        fs.mkdirSync(EXPORT_DIR, { recursive: true });
+        const safeName = name.replace(/[^\w.-]+/g, '_').slice(0, 80);
+        const file = path.join(EXPORT_DIR, `${safeName}.factory.json`);
+        fs.writeFileSync(file, JSON.stringify(payload, null, 2));
+        return text({
+          created: false,
+          reason: error.message,
+          exportedFile: file,
+          howToImport:
+            'In the planner: Factories, then the import button next to "Add Factory", then choose this file.',
+          recipeSource: recipeSourceUsed,
+          ...summary,
+        });
+      }
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'list_factories',
+  {
+    title: 'List factories in the planner',
+    description: 'Lists factories in the selected game of the open planner tab.',
+    inputSchema: {},
+  },
+  async () => {
+    try {
+      return text(await callApp('listFactories'));
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+server.registerTool(
+  'sync_save_to_app',
+  {
+    title: 'Apply a save to the planner game',
+    description:
+      "Sets the selected game's default allowed recipes from a save's unlocks (same as importing the save in the app). Optionally marks resource nodes in use on the map. Existing factories keep their own recipe lists.",
+    inputSchema: {
+      save: z.string().optional(),
+      used_nodes: z
+        .boolean()
+        .optional()
+        .describe('Also replace the used resource nodes and collected items (default false)'),
+    },
+  },
+  async ({ save, used_nodes }) => {
+    try {
+      const parsed = await loadSave(save);
+      const result = await callApp('applySave', {
+        save: parsed.inspect,
+        recipes: true,
+        usedNodes: used_nodes === true,
+      });
+      return text({ save: parsed.file.name, ...(result as object) });
+    } catch (error) {
+      return errorText(error);
+    }
+  },
+);
+
+// Pre-parse new saves; with SL_AUTO_SYNC_SAVE=1 also push their unlocks to the app.
+const autoSync = process.env.SL_AUTO_SYNC_SAVE === '1';
+let lastSynced = '';
+watchSaves(save => {
+  console.error(
+    `[saves] parsed ${save.file.name} (${save.parseMs} ms, ${save.inspect.availableRecipes.length} recipes)`,
+  );
+  if (!autoSync) return;
+  const key = `${save.file.path}:${save.file.modifiedMs}`;
+  if (key === lastSynced) return;
+  callApp('applySave', { save: save.inspect, recipes: true, usedNodes: false })
+    .then(() => {
+      lastSynced = key;
+      console.error(`[saves] synced recipes from ${save.file.name} to the app`);
+    })
+    .catch(error => console.error('[saves] auto sync skipped:', (error as Error).message));
+});
+
+await server.connect(new StdioServerTransport());
+console.error('satisfactory-logistics MCP server ready');

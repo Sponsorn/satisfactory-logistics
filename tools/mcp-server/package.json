@@ -1,0 +1,16 @@
+{
+  "name": "satisfactory-logistics-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server for the Satisfactory Logistics planner: solves factories with the app's own solver, reads save games and pushes factories into the running dev app.",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node dist/server.mjs",
+    "check-types": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

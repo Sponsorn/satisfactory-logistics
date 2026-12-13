@@ -14,6 +14,10 @@ import { supabaseClient } from './core/supabase';
 
 setAutoFreeze(false); // TODO Bug on change solver
 
+if (import.meta.env.DEV) {
+  import('./dev/mcpBridge');
+}
+
 Sentry.init({
   dsn: SENTRY_DSN,
   integrations: [

@@ -1,0 +1,99 @@
+# Satisfactory Logistics MCP server
+
+A local MCP server for this fork. It lets Claude:
+
+- plan production chains with the planner's own solver
+- read your Satisfactory saves
+- add the result to the running planner as a normal factory with its flow chart
+
+It runs on your machine only. There are no accounts and no network calls beyond `localhost`.
+
+## How it fits together
+
+```
+Claude ──stdio──> MCP server ──HTTP──> Vite dev server ──HMR websocket──> planner tab
+                    │                  (scripts/vite-mcp-bridge.ts)       (src/dev/mcpBridge.ts)
+                    └── reads %LOCALAPPDATA%\FactoryGame\Saved\SaveGames\*\*.sav
+```
+
+- **Solving** happens inside the server. It bundles `src/solver/algorithm/solveProduction.tsx` and the recipe data, so the server works even when the app is closed.
+- **Creating a factory** sends the app's own factory backup format (`SerializedFactory`) to the open tab. The tab imports it with the same action as Factories → Import, then switches to the new factory. The app doesn't store solve results, so it re-solves and draws the chart itself.
+- **Saves** are found automatically, newest first. The server watches the save folder, so a new autosave is parsed a few seconds after the game writes it, and later calls use the cached result. Parsing a 1 MB save takes about half a second.
+
+The bridge exists only under `npm run dev`. Production builds don't include it. It only accepts requests from local processes that have no browser `Origin` header and send an `x-sl-mcp: 1` header, so web pages can't call it.
+
+## Setup
+
+From the repo root, with Node 22 or newer:
+
+```powershell
+npm install
+npm --prefix tools/mcp-server install
+npm --prefix tools/mcp-server run build
+```
+
+Start the planner and keep a tab open at http://localhost:5173:
+
+```powershell
+npm run dev
+```
+
+### Register with Claude Code
+
+```powershell
+claude mcp add satisfactory-logistics --scope user -- node "<repo>\tools\mcp-server\dist\server.mjs"
+```
+
+### Register with Claude Desktop
+
+Add this to `%APPDATA%\Claude\claude_desktop_config.json`, then restart Claude Desktop:
+
+```json
+{
+  "mcpServers": {
+    "satisfactory-logistics": {
+      "command": "node",
+      "args": ["<repo>\\tools\\mcp-server\\dist\\server.mjs"],
+      "env": { "SL_AUTO_SYNC_SAVE": "1" }
+    }
+  }
+}
+```
+
+Rebuild with `npm --prefix tools/mcp-server run build` after pulling changes to the solver or game data.
+
+## Settings (environment variables)
+
+| Variable | Default | Effect |
+|---|---|---|
+| `SL_SAVE_DIR` | `%LOCALAPPDATA%\FactoryGame\Saved\SaveGames` | Where to look for `.sav` files. Account subfolders are searched too. |
+| `SL_APP_URL` | `http://localhost:5173` | Dev server address |
+| `SL_AUTO_SYNC_SAVE` | off | Set to `1` to copy each new save's unlocked recipes into the selected game in the app (the same as importing the save in the Recipes drawer). Existing factories keep their own recipe lists. |
+
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `get_status` | Whether the app tab is reachable, the selected game, and the newest save |
+| `list_saves` | Save files, newest first |
+| `read_save` | Session, play time, unlocked alternates, building counts, and production lines grouped by recipe |
+| `search_game_data` / `get_recipe` | Look up items and recipes with per-minute rates |
+| `solve_production` | Solve without touching the app |
+| `create_factory` | Solve, then add the factory to the open app. If the app can't be reached, it writes `tools/mcp-server/exports/<name>.factory.json` for Factories → Import. |
+| `list_factories` | Factories in the selected game |
+| `sync_save_to_app` | Apply a save's unlocked recipes (and optionally used resource nodes) to the selected game |
+
+Items and recipes can be given by in-game name ("Reinforced Iron Plate", "Stitched Iron Plate") or by id. Unknown names come back with suggestions.
+
+`recipe_source` decides which recipes the solver may use:
+
+- `auto` (default): the newest save's unlocks, or the base set if no save is found
+- `save`
+- `default`: base recipes, no alternates
+- `all`: every recipe, including alternates you haven't unlocked
+
+## Limits
+
+- Building counts and power assume default game settings and 100% clock speed. If you changed recipe or power multipliers in the planner's game settings, the app's numbers will differ from the server's.
+- The production lines in `read_save` are nominal: each machine running nonstop at its clock speed, with no somersloops. They are an upper bound, not measured throughput.
+- Only one planner tab needs to be open. If several are open, the first to answer handles the request.
