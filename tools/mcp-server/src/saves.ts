@@ -12,7 +12,11 @@ import {
   inspectSavegame,
 } from '@/recipes/savegame/inspectSavegame';
 import { buildingName, itemName } from './gameData';
-import { type MachineLocation, readMachineLocation } from './locations';
+import {
+  type MachineLocation,
+  readLightweightLocations,
+  readMachineLocation,
+} from './locations';
 
 /** Default Windows location; override with SL_SAVE_DIR. */
 export function saveRoot(): string {
@@ -135,12 +139,13 @@ function summarizeBuildings(save: SatisfactorySave) {
         properties?: Record<string, PropertyLike>;
       };
       if (typeof obj.typePath !== 'string') continue;
+      const location = readMachineLocation(raw);
+      if (location) machines.push(location);
+      else machines.push(...readLightweightLocations(raw));
       const classId = obj.typePath.split('.').pop() ?? '';
       if (!AllFactoryBuildingsMap[classId]) continue;
       const label = buildingName(classId);
       buildingCounts[label] = (buildingCounts[label] ?? 0) + 1;
-      const location = readMachineLocation(raw);
-      if (location) machines.push(location);
 
       const recipeId = objectRefTail(obj.properties?.mCurrentRecipe);
       if (!recipeId || !AllFactoryRecipesMap[recipeId]) continue;

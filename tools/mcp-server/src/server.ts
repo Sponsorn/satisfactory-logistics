@@ -233,15 +233,28 @@ server.registerTool(
 server.registerTool(
   'locate_buildings',
   {
-    title: 'Locate machines in a save',
+    title: 'Locate buildings in a save',
     description:
-      'Returns where machines stand in the world, from a save (the newest by default). By default groups nearby machines into areas with their center, bounds and recipes; set list_machines for one entry per machine. Coordinates are game world meters, z is height. Belts, pipes, power poles and foundations are left out.',
+      'Returns where buildings stand in the world, from a save (the newest by default). By default groups nearby buildings into areas with their center, bounds and recipes; set list_machines for one entry per building. Coordinates are game world meters, z is height. Belts, pipes and railways are placed at their start point.',
     inputSchema: {
       save: z.string().optional().describe('Save name, part of a name, or path'),
       category: z
-        .enum(['production', 'power', 'storage', 'all'])
+        .enum([
+          'production',
+          'power',
+          'power_network',
+          'storage',
+          'logistics',
+          'transport',
+          'foundation',
+          'decor',
+          'other',
+          'all',
+        ])
         .optional()
-        .describe('Which machines to include (default production: manufacturers and extractors)'),
+        .describe(
+          'Which buildings to include. production (default): manufacturers and extractors. power: generators and batteries. power_network: poles, wall outlets, towers. storage: containers. logistics: belts, lifts, splitters, mergers, pipes, pumps. transport: train stations, freight platforms, railways, truck stations, drone ports, vehicles. foundation: foundations, walls, ramps, roofs. decor: signs, lights. all: everything.',
+        ),
       building: z
         .string()
         .optional()

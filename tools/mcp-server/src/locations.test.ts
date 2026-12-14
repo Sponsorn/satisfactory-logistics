@@ -2,6 +2,7 @@ import { describe, expect, test } from 'vitest';
 import {
   clusterMachines,
   type MachineLocation,
+  readLightweightLocations,
   readMachineLocation,
 } from './locations';
 
@@ -54,19 +55,52 @@ describe('readMachineLocation', () => {
     });
   });
 
-  test('returns null for logistics pieces such as conveyor belts', () => {
+  test('reports conveyor belts as logistics', () => {
     // Arrange
-    const obj = {
-      typePath:
-        '/Game/FactoryGame/Buildable/Factory/ConveyorBeltMk1/Build_ConveyorBeltMk1.Build_ConveyorBeltMk1_C',
-      transform: { translation: { x: 0, y: 0, z: 0 } },
-    };
+    const obj = { typePath: '/Game/FactoryGame/Buildable/Factory/ConveyorBeltMk1/Build_ConveyorBeltMk1.Build_ConveyorBeltMk1_C', transform: { translation: { x: 1000, y: 0, z: 0 } } };
 
     // Act
     const result = readMachineLocation(obj);
 
     // Assert
-    expect(result).toBeNull();
+    expect(result).toEqual({ building: 'Conveyor Belt Mk.1', category: 'logistics', x: 10, y: 0, z: 0 });
+  });
+
+  test('reports train stations as transport', () => {
+    const obj = { typePath: '/Game/FactoryGame/Buildable/Factory/Train/Station/Build_TrainStation.Build_TrainStation_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+
+    const result = readMachineLocation(obj);
+
+    expect(result).toMatchObject({ building: 'Train Station', category: 'transport' });
+  });
+
+  test('keeps power poles apart from generators', () => {
+    const pole = { typePath: '/Game/FactoryGame/Buildable/Factory/PowerPoleMk1/Build_PowerPoleMk1.Build_PowerPoleMk1_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+    const generator = { typePath: '/Game/FactoryGame/Buildable/Factory/GeneratorCoal/Build_GeneratorCoal.Build_GeneratorCoal_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+
+    const results = [readMachineLocation(pole), readMachineLocation(generator)];
+
+    expect(results.map(r => r?.category)).toEqual(['power_network', 'power']);
+  });
+
+  test('names a buildable missing from the catalog from its class id', () => {
+    const obj = { typePath: '/Game/FactoryGame/Buildable/Building/Foundation/Build_Foundation_Test.Build_Foundation_Test_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+
+    const result = readMachineLocation(obj);
+
+    expect(result).toMatchObject({ building: 'Foundation Test', category: 'foundation' });
+  });
+
+  test('splits camel-case class ids into words', () => {
+    const obj = { typePath: '/Game/FactoryGame/Buildable/Factory/Train/Track/Build_RailroadTrackIntegrated.Build_RailroadTrackIntegrated_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+
+    expect(readMachineLocation(obj)?.building).toBe('Railroad Track Integrated');
+  });
+
+  test('returns null for objects that are not buildables', () => {
+    const obj = { typePath: '/Game/FactoryGame/Character/Player/Char_Player.Char_Player_C', transform: { translation: { x: 0, y: 0, z: 0 } } };
+
+    expect(readMachineLocation(obj)).toBeNull();
   });
 
   test('returns null when the object has no position', () => {
@@ -151,5 +185,42 @@ describe('clusterMachines', () => {
       [1, 3],
       [2, 1],
     ]);
+  });
+});
+
+describe('readLightweightLocations', () => {
+  test('returns one location per foundation instance in the lightweight subsystem', () => {
+    // Arrange
+    const subsystem = {
+      typePath: '/Script/FactoryGame.FGLightweightBuildableSubsystem',
+      specialProperties: {
+        type: 'BuildableSubsystemSpecialProperties',
+        buildables: [
+          {
+            typeReference: {
+              pathName:
+                '/Game/FactoryGame/Buildable/Building/Foundation/Build_Foundation_Test.Build_Foundation_Test_C',
+            },
+            instances: [
+              { transform: { translation: { x: 100, y: 200, z: 0 } } },
+              { transform: { translation: { x: 900, y: 200, z: 0 } } },
+            ],
+          },
+        ],
+      },
+    };
+
+    // Act
+    const result = readLightweightLocations(subsystem);
+
+    // Assert
+    expect(result).toEqual([
+      { building: 'Foundation Test', category: 'foundation', x: 1, y: 2, z: 0 },
+      { building: 'Foundation Test', category: 'foundation', x: 9, y: 2, z: 0 },
+    ]);
+  });
+
+  test('returns nothing for other objects', () => {
+    expect(readLightweightLocations({ typePath: '/Script/FactoryGame.FGRecipeManager' })).toEqual([]);
   });
 });

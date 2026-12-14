@@ -3,10 +3,39 @@ import { AllFactoryBuildingsMap } from '@/recipes/FactoryBuilding';
 import { AllFactoryRecipesMap } from '@/recipes/FactoryRecipe';
 import { buildingName, itemName } from './gameData';
 
-/** Categories worth locating; belts, pipes, poles and foundations are left out. */
-export type MachineCategory = 'production' | 'power' | 'storage';
+/** power is generators and batteries; power_network is poles, wall outlets and towers. */
+export type MachineCategory =
+  | 'production'
+  | 'power'
+  | 'power_network'
+  | 'storage'
+  | 'logistics'
+  | 'transport'
+  | 'foundation'
+  | 'decor'
+  | 'other';
 
-const MACHINE_CATEGORIES = new Set<string>(['production', 'power', 'storage']);
+const POWER_NETWORK_PATHS = ['/Buildable/Factory/PowerPole', '/Buildable/Factory/PowerLine', '/Buildable/Factory/PowerTower'];
+
+const LIGHTWEIGHT_SUBSYSTEM_TYPEPATH = '/Script/FactoryGame.FGLightweightBuildableSubsystem';
+
+function locationCategory(typePath: string): MachineCategory {
+  const category = categoryFor(typePath);
+  if (category === 'power' && POWER_NETWORK_PATHS.some(path => typePath.includes(path))) {
+    return 'power_network';
+  }
+  return category;
+}
+
+/** Catalog name, else the class id made readable: Build_Foundation_8x4_01_C becomes "Foundation 8x4 01". */
+function displayName(classId: string): string {
+  if (AllFactoryBuildingsMap[classId]) return buildingName(classId);
+  return classId
+    .replace(/^Build_/, '')
+    .replace(/_C$/, '')
+    .replace(/_/g, ' ')
+    .replace(/([a-z])([A-Z])/g, '$1 $2');
+}
 
 /** One placed machine. Coordinates are game world meters (the save stores cm). */
 export interface MachineLocation {
@@ -45,10 +74,9 @@ function finiteNumber(value: unknown): number | undefined {
 export function readMachineLocation(raw: unknown): MachineLocation | null {
   const obj = raw as SaveObjectLike;
   if (typeof obj?.typePath !== 'string') return null;
+  if (!obj.typePath.includes('/Buildable/')) return null;
   const classId = obj.typePath.split('.').pop() ?? '';
-  if (!AllFactoryBuildingsMap[classId]) return null;
-  const category = categoryFor(obj.typePath);
-  if (!MACHINE_CATEGORIES.has(category)) return null;
+  const category = locationCategory(obj.typePath);
 
   const t = obj.transform?.translation;
   const x = finiteNumber(t?.x);
@@ -69,8 +97,8 @@ export function readMachineLocation(raw: unknown): MachineLocation | null {
   const clock = finiteNumber(obj.properties?.mCurrentPotential?.value) ?? 1;
 
   return {
-    building: buildingName(classId),
-    category: category as MachineCategory,
+    building: displayName(classId),
+    category,
     ...(recipe && {
       recipe: recipe.name,
       ...(product && { product: itemName(product) }),
@@ -80,6 +108,38 @@ export function readMachineLocation(raw: unknown): MachineLocation | null {
     y: cmToM(y),
     z: cmToM(z),
   };
+}
+
+interface LightweightSubsystemLike {
+  typePath?: unknown;
+  specialProperties?: {
+    buildables?: {
+      typeReference?: { pathName?: unknown };
+      instances?: { transform?: { translation?: { x?: unknown; y?: unknown; z?: unknown } } }[];
+    }[];
+  };
+}
+
+/** Since 1.0 foundations, walls and most decor live as instances inside one lightweight subsystem object. */
+export function readLightweightLocations(raw: unknown): MachineLocation[] {
+  const obj = raw as LightweightSubsystemLike;
+  if (obj?.typePath !== LIGHTWEIGHT_SUBSYSTEM_TYPEPATH) return [];
+  const locations: MachineLocation[] = [];
+  for (const group of obj.specialProperties?.buildables ?? []) {
+    const typePath = group.typeReference?.pathName;
+    if (typeof typePath !== 'string') continue;
+    const building = displayName(typePath.split('.').pop() ?? '');
+    const category = locationCategory(typePath);
+    for (const instance of group.instances ?? []) {
+      const t = instance.transform?.translation;
+      const x = finiteNumber(t?.x);
+      const y = finiteNumber(t?.y);
+      const z = finiteNumber(t?.z);
+      if (x === undefined || y === undefined || z === undefined) continue;
+      locations.push({ building, category, x: cmToM(x), y: cmToM(y), z: cmToM(z) });
+    }
+  }
+  return locations;
 }
 
 /**
