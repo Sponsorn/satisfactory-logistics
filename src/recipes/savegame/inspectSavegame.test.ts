@@ -4,6 +4,7 @@ import {
   createInspectAccumulator,
   finalizeInspect,
   inspectCollectableRef,
+  inspectObject,
   inspectSavegame,
   isObjectReference,
 } from './inspectSavegame';
@@ -135,5 +136,35 @@ describe('finalizeInspect', () => {
       'BP_WAT130',
       'BP_WAT24',
     ]);
+  });
+});
+
+describe('inspectObject looted drop pods', () => {
+  const scannableSubsystem = (guids: number[][]) => ({
+    typePath: '/Script/FactoryGame.FGScannableSubsystem',
+    instanceName: 'Persistent_Level:PersistentLevel.ScannableSubsystem',
+    properties: {
+      mLootedDropPods: { type: 'SetProperty', values: guids },
+    },
+  });
+
+  it('marks a drop pod collected when its guid is in the looted set', () => {
+    // Arrange: BP_DropPod2's dataset guid is 8C7AD0A7-49E75403-224E7CBD-691DB5E7.
+    const acc = createInspectAccumulator();
+    const lootedGuid = [0x8c7ad0a7, 0x49e75403, 0x224e7cbd, 0x691db5e7];
+
+    // Act
+    inspectObject(acc, scannableSubsystem([lootedGuid]));
+
+    // Assert
+    expect([...acc.collectedCollectibleIds]).toEqual(['BP_DropPod2']);
+  });
+
+  it('ignores looted guids that match no known drop pod', () => {
+    const acc = createInspectAccumulator();
+
+    inspectObject(acc, scannableSubsystem([[1, 2, 3, 4], [5, 6]]));
+
+    expect(acc.collectedCollectibleIds.size).toBe(0);
   });
 });

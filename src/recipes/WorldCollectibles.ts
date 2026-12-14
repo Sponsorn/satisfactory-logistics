@@ -255,6 +255,16 @@ export const STATIC_COLLECTIBLE_IDS: ReadonlySet<string> = new Set(
 );
 
 /**
+ * Drop pod ids keyed by `pickupGuid`. The save lists opened pods only as
+ * GUIDs in `FGScannableSubsystem.mLootedDropPods`, not as collectable refs.
+ */
+export const DROP_POD_IDS_BY_GUID: ReadonlyMap<string, string> = new Map(
+  StaticWorldCollectibles.filter(
+    c => c.type === 'hardDrive' && c.pickupGuid,
+  ).map(c => [c.pickupGuid as string, c.id]),
+);
+
+/**
  * Total counts per type across the static dataset, for the filter
  * panel's "X of Y collected" rendering. Computed once at module load.
  */

@@ -3,6 +3,7 @@ import type {
   ObjectProperty,
   SatisfactorySave,
 } from '@etothepii/satisfactory-file-parser';
+import { DROP_POD_IDS_BY_GUID } from '@/recipes/WorldCollectibles';
 import type { Vec3 } from './infrastructure/types';
 import type { SavegameNodeOverride } from './ParseSavegameMessages';
 
@@ -29,6 +30,9 @@ const EXPLICIT_EXTRACTOR_TYPE_PATHS = new Set<string>([
 const MINER_LAST_SEGMENT_RE = /^Build_MinerMk\d+_C$/;
 
 const RECIPE_MANAGER_TYPEPATH = '/Script/FactoryGame.FGRecipeManager';
+
+const SCANNABLE_SUBSYSTEM_TYPEPATH =
+  '/Script/FactoryGame.FGScannableSubsystem';
 
 const PLAYER_TYPEPATH =
   '/Game/FactoryGame/Character/Player/Char_Player.Char_Player_C';
@@ -179,6 +183,30 @@ export function inspectCollectableRef(
 }
 
 /**
+ * Formats a save GUID (four uint32 words) the way the static dataset
+ * stores `pickupGuid`: `8C7AD0A7-49E75403-224E7CBD-691DB5E7`.
+ */
+export function formatSaveGuid(raw: unknown): string | null {
+  if (!Array.isArray(raw) || raw.length !== 4) return null;
+  const words: string[] = [];
+  for (const word of raw) {
+    if (!Number.isInteger(word) || word < 0 || word > 0xffffffff) return null;
+    words.push((word as number).toString(16).toUpperCase().padStart(8, '0'));
+  }
+  return words.join('-');
+}
+
+function inspectLootedDropPods(acc: InspectAccumulator, obj: SaveObjectLike): void {
+  const looted = obj.properties?.mLootedDropPods as { values?: unknown } | undefined;
+  if (!Array.isArray(looted?.values)) return;
+  for (const raw of looted.values) {
+    const guid = formatSaveGuid(raw);
+    const id = guid ? DROP_POD_IDS_BY_GUID.get(guid) : undefined;
+    if (id) acc.collectedCollectibleIds.add(id);
+  }
+}
+
+/**
  * Pulls the two pieces of game state we want from a single save
  * object: the recipe-manager's `mAvailableRecipes` (one object per
  * save) and the `mExtractableResource` reference of every miner /
@@ -224,6 +252,11 @@ export function inspectObject(acc: InspectAccumulator, rawObj: unknown): void {
     ) {
       acc.players.push({ x: t.x, y: t.y, z: t.z });
     }
+    return;
+  }
+
+  if (obj.typePath === SCANNABLE_SUBSYSTEM_TYPEPATH) {
+    inspectLootedDropPods(acc, obj);
     return;
   }
 
