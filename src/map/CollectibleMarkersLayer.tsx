@@ -7,6 +7,7 @@ import {
   COLLECTIBLE_TYPE_META,
   type WorldCollectible,
 } from '@/recipes/WorldCollectibles';
+import { formatInGameCoords, formatPreciseCoords } from './coordinateFormat';
 import { gameToLatLng } from './coords';
 import { getCollectibleMarkerIcon } from './markerIcons';
 
@@ -52,8 +53,8 @@ function buildPopupHtml(
   const meta = COLLECTIBLE_TYPE_META[collectible.type];
   const name = escapeHtml(meta.displayName);
   const description = escapeHtml(meta.description);
-  const x = formatNumber(collectible.x);
-  const y = formatNumber(collectible.y);
+  const inGameCoords = formatInGameCoords(collectible.x, collectible.y);
+  const preciseCoords = formatPreciseCoords(collectible.x, collectible.y);
   const altitude =
     collectible.z != null
       ? `${formatNumber(Math.round(collectible.z / 100))} m`
@@ -132,7 +133,8 @@ function buildPopupHtml(
       </div>
       <p class="map-marker-popup__method">${description}</p>
       <dl class="map-marker-popup__stats">
-        <dt>Coordinates</dt><dd>${x} / ${y}</dd>
+        <dt>In-game</dt><dd>${inGameCoords}</dd>
+        <dt>Precise (cm)</dt><dd>${preciseCoords}</dd>
         <dt>Altitude</dt><dd>${altitude}</dd>
         ${schematicHtml}
       </dl>

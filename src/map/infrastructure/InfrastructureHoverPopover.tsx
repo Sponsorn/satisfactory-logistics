@@ -1,6 +1,7 @@
 import { Group, Image, Stack, Text } from '@mantine/core';
 import { useMemo } from 'react';
 import { useStore } from '@/core/zustand';
+import { formatInGameCoords } from '@/map/coordinateFormat';
 import { AllFactoryBuildingsMap } from '@/recipes/FactoryBuilding';
 import { AllFactoryItemsMap } from '@/recipes/FactoryItem';
 import { AllFactoryRecipesMap } from '@/recipes/FactoryRecipe';
@@ -170,9 +171,8 @@ export function InfrastructureHoverPopover({
             {lengthM.toFixed(1)}m × {(hit.height / 100).toFixed(1)}m
           </Text>
           <Text size="xs" c="dimmed" className={classes.coords}>
-            ({Math.round(hit.positionGame.x / 100)}m,{' '}
-            {Math.round(hit.positionGame.y / 100)}m, z={' '}
-            {Math.round(hit.z / 100)}m)
+            In-game {formatInGameCoords(hit.positionGame.x, hit.positionGame.y)}{' '}
+            · z {Math.round(hit.z / 100)} m
           </Text>
         </Stack>
       </PopoverShell>

@@ -4,6 +4,7 @@ import { useMap } from 'react-leaflet';
 import { useStore } from '@/core/zustand';
 import { AllFactoryItemsMap } from '@/recipes/FactoryItem';
 import type { WorldResourceNode } from '@/recipes/WorldResourceNodes';
+import { formatInGameCoords, formatPreciseCoords } from './coordinateFormat';
 import { gameToLatLng } from './coords';
 import {
   getExtractionMethodLabel,
@@ -81,8 +82,8 @@ function buildPopupHtml(
   const imagePath = item?.imagePath?.replace('_256', '_64') ?? '';
   const purityLabel = getPurityLabel(node.purity);
   const purityColor = getPurityColor(node.purity);
-  const x = formatNumber(node.x);
-  const y = formatNumber(node.y);
+  const inGameCoords = formatInGameCoords(node.x, node.y);
+  const preciseCoords = formatPreciseCoords(node.x, node.y);
   const altitude =
     node.z != null ? `${formatNumber(Math.round(node.z / 100))} m` : '—';
 
@@ -169,7 +170,8 @@ function buildPopupHtml(
         </div>
       </div>
       <dl class="map-marker-popup__stats">
-        <dt>Coordinates</dt><dd>${x} / ${y}</dd>
+        <dt>In-game</dt><dd>${inGameCoords}</dd>
+        <dt>Precise (cm)</dt><dd>${preciseCoords}</dd>
         <dt>Altitude</dt><dd>${altitude}</dd>
       </dl>
       ${methodHtml}

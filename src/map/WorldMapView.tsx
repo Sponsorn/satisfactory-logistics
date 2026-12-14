@@ -21,6 +21,7 @@ import {
 } from '@/recipes/WorldResourceNodes';
 import { AssignNodesToInputModal } from './AssignNodesToInputModal';
 import { CollectibleMarkersLayer } from './CollectibleMarkersLayer';
+import { CursorCoordinates } from './CursorCoordinates';
 import {
   DEFAULT_CENTER,
   DEFAULT_ZOOM,
@@ -352,6 +353,7 @@ export function WorldMapView({ gameId }: WorldMapViewProps) {
             gameId={gameId ?? null}
           />
           <PlayerMarkerLayer />
+          <CursorCoordinates />
           <ShareUrlSync />
         </MapContainer>
         <div className={classes.nodeCount}>

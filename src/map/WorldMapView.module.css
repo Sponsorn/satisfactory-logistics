@@ -630,3 +630,27 @@
   border-color: var(--mantine-color-dark-5);
   cursor: default;
 }
+
+/* Mirrors the in-game map's coordinate readout in the top-right corner. */
+.cursorCoords {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1000;
+  padding: 4px 10px;
+  border-radius: var(--mantine-radius-sm);
+  background-color: rgba(20, 21, 23, 0.85);
+  color: var(--mantine-color-gray-1);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+
+.cursorCoordsLabel {
+  color: var(--mantine-color-gray-5);
+}
+
+.cursorCoordsPrecise {
+  font-size: 11px;
+  color: var(--mantine-color-gray-4);
+}
