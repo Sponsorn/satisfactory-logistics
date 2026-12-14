@@ -163,7 +163,13 @@ describe('inspectObject looted drop pods', () => {
   it('ignores looted guids that match no known drop pod', () => {
     const acc = createInspectAccumulator();
 
-    inspectObject(acc, scannableSubsystem([[1, 2, 3, 4], [5, 6]]));
+    inspectObject(
+      acc,
+      scannableSubsystem([
+        [1, 2, 3, 4],
+        [5, 6],
+      ]),
+    );
 
     expect(acc.collectedCollectibleIds.size).toBe(0);
   });

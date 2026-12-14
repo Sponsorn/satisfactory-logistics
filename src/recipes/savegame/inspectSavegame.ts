@@ -31,8 +31,7 @@ const MINER_LAST_SEGMENT_RE = /^Build_MinerMk\d+_C$/;
 
 const RECIPE_MANAGER_TYPEPATH = '/Script/FactoryGame.FGRecipeManager';
 
-const SCANNABLE_SUBSYSTEM_TYPEPATH =
-  '/Script/FactoryGame.FGScannableSubsystem';
+const SCANNABLE_SUBSYSTEM_TYPEPATH = '/Script/FactoryGame.FGScannableSubsystem';
 
 const PLAYER_TYPEPATH =
   '/Game/FactoryGame/Character/Player/Char_Player.Char_Player_C';
@@ -196,8 +195,13 @@ export function formatSaveGuid(raw: unknown): string | null {
   return words.join('-');
 }
 
-function inspectLootedDropPods(acc: InspectAccumulator, obj: SaveObjectLike): void {
-  const looted = obj.properties?.mLootedDropPods as { values?: unknown } | undefined;
+function inspectLootedDropPods(
+  acc: InspectAccumulator,
+  obj: SaveObjectLike,
+): void {
+  const looted = obj.properties?.mLootedDropPods as
+    | { values?: unknown }
+    | undefined;
   if (!Array.isArray(looted?.values)) return;
   for (const raw of looted.values) {
     const guid = formatSaveGuid(raw);
