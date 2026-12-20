@@ -35,12 +35,14 @@ export function startSavegameParsing(
       const { data } = event;
       if (data.type === 'parsed') {
         //   console.log('Parsed:', data.json);
+        worker.terminate();
         resolve(data.save);
       } else if (data.type === 'progress') {
         console.log('Progress:', data.progress, data.message);
         onProgress?.(data.progress, data.message);
       } else if (data.type === 'error') {
         console.error('Error while parsing:', data.message);
+        worker.terminate();
         reject(data);
       }
     };

@@ -70,6 +70,17 @@ Rebuild with `npm --prefix tools/mcp-server run build` after pulling changes to 
 | `SL_APP_URL` | `http://localhost:5173` | Dev server address |
 | `SL_AUTO_SYNC_SAVE` | off | Set to `1` to copy each new save's unlocked recipes into the selected game in the app (the same as importing the save in the Recipes drawer). Existing factories keep their own recipe lists. |
 
+## Live map
+
+While `npm run dev` is running, the dev server watches the save folder itself, so this works without Claude. A few seconds after the game writes a save, including an autosave, every open planner tab re-reads it and updates the selected game's map: buildings, belts, player position, used resource nodes and collected items. The camera stays where you left it.
+
+- The newest save always goes to the selected game. Select the right game before you load a different world.
+- Used-node and collected marks you set by hand are replaced by what the save says.
+- Unlocked recipes are left alone. `SL_AUTO_SYNC_SAVE` controls those.
+- Reloading the page clears the buildings until the next save, or until you drop a save on the map.
+
+If your saves live elsewhere, set `SL_SAVE_DIR` for the dev server too.
+
 ## Tools
 
 | Tool | What it does |

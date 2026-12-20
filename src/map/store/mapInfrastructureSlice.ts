@@ -73,6 +73,21 @@ export const mapInfrastructureSlice = createSlice({
       // dispatched and would otherwise leave the view untouched).
       state.requestedFitAt = Date.now();
     },
+    // For background refreshes. A leftover `requestedFitAt` would recenter the
+    // map on every autosave, because the camera effect also depends on `players`.
+    refreshInfrastructure:
+      (
+        gameId: string,
+        infrastructure: ParsedInfrastructure | null,
+        players: ParsedPlayerPosition[],
+      ) =>
+      state => {
+        state.infrastructure = infrastructure;
+        state.players = players;
+        state.gameId = gameId;
+        state.loadedAt = Date.now();
+        state.requestedFitAt = null;
+      },
     clearInfrastructure: () => state => {
       state.infrastructure = null;
       state.players = [];

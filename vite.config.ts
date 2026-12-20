@@ -6,12 +6,14 @@ import { VitePWA } from 'vite-plugin-pwa';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
 import pkg from './package.json' with { type: 'json' };
 import { mcpBridgePlugin } from './scripts/vite-mcp-bridge';
+import { saveWatcherPlugin } from './scripts/vite-save-watcher';
 
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [
     react(),
     mcpBridgePlugin(),
+    saveWatcherPlugin(),
     sentryVitePlugin({
       org: 'leonardfactory',
       project: 'satisfactory-logistics',
@@ -98,6 +100,11 @@ export default defineConfig({
         './src/recipes/savegame/nodeStreamWebShim.ts',
       ),
     },
+  },
+  // Only the save worker imports these. Found late, they make Vite reload the
+  // tab during the first import, which drops the parsed save.
+  optimizeDeps: {
+    include: ['@etothepii/satisfactory-file-parser', '@streamparser/json'],
   },
   define: {
     APP_VERSION: JSON.stringify(pkg.version),

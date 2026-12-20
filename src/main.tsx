@@ -16,6 +16,7 @@ setAutoFreeze(false); // TODO Bug on change solver
 
 if (import.meta.env.DEV) {
   import('./dev/mcpBridge');
+  import('./dev/saveWatcher');
 }
 
 Sentry.init({
