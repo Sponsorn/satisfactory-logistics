@@ -21,6 +21,24 @@ export const pieceInfo = (className: string): PieceInfo =>
 export const isTrack = (object: BlueprintObject) =>
   classOf(object) === 'Build_RailroadTrack_C';
 
+/** Corners seen from above, relative to the object's position. */
+export function outlineOf(object: BlueprintObject): [number, number][] {
+  const { rotation } = object.transform!;
+  const length = object.properties.mLength?.value;
+  if (length === undefined) return footprintCorners(classOf(object), rotation);
+  // Beams run forward from their position instead of being centered on it.
+  const half = (pieceInfo(classOf(object)).size?.[1] ?? DEFAULT_SIZE[1]) / 2;
+  return [
+    [length, half],
+    [length, -half],
+    [0, -half],
+    [0, half],
+  ].map(([x, y]) => {
+    const p = rotate(rotation, { x, y, z: 0 });
+    return [p.x, p.y];
+  });
+}
+
 export function footprintCorners(
   className: string,
   rotation: Quat,

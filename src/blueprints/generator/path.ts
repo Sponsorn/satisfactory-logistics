@@ -25,9 +25,17 @@ export class BlueprintPath {
   readonly parts: PathPart[] = [];
   readonly length: number;
   readonly rise: number;
+  private readonly even: boolean;
+  private readonly easeIn: number;
+  private readonly easeOut: number;
 
   constructor(spec: BlueprintSpec) {
     this.rise = (spec.rise ?? 0) * 100;
+    this.even = spec.ease !== undefined;
+    const ease = (spec.ease ?? 0) * 100;
+    const level = spec.level ?? 'both';
+    this.easeIn = level === 'both' || level === 'start' ? ease : 0;
+    this.easeOut = level === 'both' || level === 'end' ? ease : 0;
     let x = 0;
     let y = 0;
     let heading = 0;
@@ -46,25 +54,47 @@ export class BlueprintPath {
     this.length = start;
   }
 
-  /** Height gained per cm. The rise eases in and out, so both ends are level. */
+  /** Slope between the eased ends, when the climb is even. */
+  private get steepest(): number {
+    return this.rise / (this.length - (this.easeIn + this.easeOut) / 2);
+  }
+
+  /** Height gained per cm. Level at both ends unless the spec says otherwise. */
   gradeAt(s: number): number {
+    if (this.even) {
+      const toStart = this.easeIn ? s / this.easeIn : 1;
+      const toEnd = this.easeOut ? (this.length - s) / this.easeOut : 1;
+      return this.steepest * Math.min(1, toStart, toEnd);
+    }
     const u = s / this.length;
     return (this.rise * 6 * u * (1 - u)) / this.length;
   }
 
+  heightAt(s: number): number {
+    if (this.even) {
+      if (s < this.easeIn) return (this.steepest * s * s) / (2 * this.easeIn);
+      const left = this.length - s;
+      if (left < this.easeOut) {
+        return this.rise - (this.steepest * left * left) / (2 * this.easeOut);
+      }
+      return this.steepest * (s - this.easeIn / 2);
+    }
+    const u = s / this.length;
+    return this.rise * u * u * (3 - 2 * u);
+  }
+
   get maxGrade(): number {
-    return Math.abs(this.gradeAt(this.length / 2));
+    return Math.abs(this.even ? this.steepest : this.gradeAt(this.length / 2));
   }
 
   /** The point `offset` cm right of the centerline, at fraction `u` of a part. */
   at(part: PathPart, u: number, offset: number): PathPoint {
     const s = part.start + u * part.length;
-    const v = s / this.length;
     const [x, y] = offsetPoint(part, u, offset);
     return {
       x,
       y,
-      z: this.rise * v * v * (3 - 2 * v),
+      z: this.heightAt(s),
       heading: part.heading + u * part.angle,
       pitch: Math.atan(this.gradeAt(s)),
     };

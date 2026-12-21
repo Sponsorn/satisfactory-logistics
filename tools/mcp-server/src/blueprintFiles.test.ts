@@ -6,7 +6,9 @@ import {
   createBlueprint,
   exportBlueprint,
   listBlueprints,
+  readBlueprint,
 } from './blueprintFiles';
+import { writeBlueprint } from '../../../src/blueprints/generator/files';
 
 const FIXTURES = path.resolve(
   import.meta.dirname,
@@ -74,6 +76,28 @@ describe('blueprint files', () => {
     exportBlueprint('Track', undefined, true);
 
     expect(listBlueprints().library[0].status).toBe('exported');
+  });
+
+  test('keeps the color and icon picked in the game when generating again', () => {
+    create('Curve');
+    exportBlueprint('Curve');
+    const inGame = readBlueprint('Curve', 'game');
+    const color = { r: 1, g: 0.25, b: 0, a: 1 };
+    Object.assign(inGame.config, { color, iconID: 12 });
+    const { sbpcfg } = writeBlueprint(inGame);
+    fs.writeFileSync(path.join(gameDir, 'Curve.sbpcfg'), sbpcfg);
+
+    createBlueprint({
+      source: 'Track',
+      name: 'Curve',
+      spec: curve,
+      save: true,
+      overwrite: true,
+    });
+
+    const { config } = readBlueprint('Curve', 'library');
+    expect(config).toMatchObject({ color, iconID: 12 });
+    expect(config.description).toMatch(/90 deg/);
   });
 
   test('refuses to reuse a name in the library', () => {

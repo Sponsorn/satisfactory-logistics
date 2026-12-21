@@ -8,6 +8,10 @@ import {
 } from '../../../src/blueprints/generator/files';
 import { generateBlueprint } from '../../../src/blueprints/generator/generateBlueprint';
 import {
+  generateSpiral,
+  type SpiralSection,
+} from '../../../src/blueprints/generator/generateSpiral';
+import {
   previewBlueprint,
   summarizeBlueprint,
 } from '../../../src/blueprints/generator/preview';
@@ -223,14 +227,83 @@ export function createBlueprint(options: CreateOptions): GeneratedBlueprint {
   const { source, session, spec, save, overwrite } = options;
   const name = checkName(options.name);
   const original = readBlueprint(source, 'game', session);
-  const { blueprint, warnings } = generateBlueprint(original, name, spec);
+  const generated = generateBlueprint(original, name, spec);
+  return finish(name, generated, save, overwrite === true, session);
+}
+
+export interface SpiralOptions {
+  source: string;
+  session?: string;
+  /** Section names are added to this. */
+  name: string;
+  turn: 'left' | 'right';
+  overwrite?: boolean;
+}
+
+/** Saves the bottom, middle and top of a stackable spiral to the library. */
+export function createSpiral(options: SpiralOptions): GeneratedBlueprint[] {
+  const original = readBlueprint(options.source, 'game', options.session);
+  const sections: SpiralSection[] = ['bottom', 'middle', 'top'];
+  const all = sections.map(section => {
+    const name = checkName(`${options.name} - ${section}`);
+    return {
+      name,
+      generated: generateSpiral(original, name, section, options.turn),
+    };
+  });
+  const taken = all.find(({ name }) => namesIn(libraryDir()).includes(name));
+  if (taken && !options.overwrite) {
+    throw new Error(`"${taken.name}" already exists in ${libraryDir()}`);
+  }
+  return all.map(({ name, generated }) =>
+    finish(
+      name,
+      generated,
+      true,
+      options.overwrite === true,
+      options.session,
+    ),
+  );
+}
+
+/** Keeps the color and icon the player gave this blueprint in the game. */
+function keepLook(blueprint: BlueprintData, session?: string): void {
+  const dir = sessionDir(session);
+  if (!namesIn(dir).includes(blueprint.name)) return;
+  try {
+    const { config } = parseBlueprint(
+      blueprint.name,
+      readBytes(dir, blueprint.name),
+    );
+    for (const key of [
+      'color',
+      'iconID',
+      'referencedIconLibrary',
+      'iconLibraryType',
+    ]) {
+      if (config[key] !== undefined) blueprint.config[key] = config[key];
+    }
+  } catch {
+    // An unreadable copy in the game has no look to keep.
+  }
+}
+
+function finish(
+  name: string,
+  generated: { blueprint: BlueprintData; warnings: string[] },
+  save: boolean,
+  overwrite: boolean,
+  session?: string,
+): GeneratedBlueprint {
+  const { blueprint, warnings } = generated;
+  keepLook(blueprint, session);
   const bytes = writeBlueprint(blueprint);
   // Reading the bytes back catches a broken file before the game sees it.
   const written = parseBlueprint(name, bytes);
   if (written.objects.length !== blueprint.objects.length) {
     throw new Error('The generated file did not read back correctly');
   }
-  if (save) writeBytes(libraryDir(), name, bytes, overwrite === true);
+  if (save) writeBytes(libraryDir(), name, bytes, overwrite);
   return {
     saved: save,
     warnings,

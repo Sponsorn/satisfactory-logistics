@@ -1,5 +1,5 @@
 import { boundsOf, trackLine } from './geometry';
-import { classOf, footprintCorners, isTrack, pieceInfo } from './pieces';
+import { classOf, isTrack, outlineOf, pieceInfo } from './pieces';
 import type {
   BlueprintData,
   BlueprintPreview,
@@ -17,15 +17,13 @@ export function previewBlueprint(blueprint: BlueprintData): BlueprintPreview {
       .filter(o => !isTrack(o))
       .sort((p, q) => p.transform!.translation.z - q.transform!.translation.z)
       .map(o => {
-        const { translation: t, rotation } = o.transform!;
+        const { translation: t } = o.transform!;
         const size = pieceInfo(classOf(o)).size ?? [100, 100];
         return {
-          points: footprintCorners(classOf(o), rotation).map(
-            ([px, py]): [number, number] => [
-              meters(t.x + px),
-              meters(t.y + py),
-            ],
-          ),
+          points: outlineOf(o).map(([px, py]): [number, number] => [
+            meters(t.x + px),
+            meters(t.y + py),
+          ]),
           kind: Math.min(...size) > 100 ? 'wide' : 'thin',
         };
       }),

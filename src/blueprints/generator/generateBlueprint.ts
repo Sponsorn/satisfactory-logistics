@@ -24,6 +24,12 @@ export function generateBlueprint(
   validate(spec);
   const design = analyzeSource(source);
   const path = new BlueprintPath(spec);
+  if (
+    spec.ease !== undefined &&
+    !(spec.ease > 0 && spec.ease * 200 <= path.length)
+  ) {
+    throw new Error('Ease must be above 0 and at most half the path');
+  }
   const warnings = [...design.warnings];
 
   for (const part of path.parts) {
@@ -132,10 +138,18 @@ export function generateBlueprint(
           (2 * Math.atan(row.along / 2 / outer));
     const count = Math.max(1, Math.ceil(needed - (wide ? 0.001 : 0.25)));
     const overlaps = part.angle !== 0 || count - needed > 0.01;
+    // Overlapping pieces would stick out past the joints at the path's ends.
+    const inset = (atEdge: boolean) =>
+      wide && part.angle === 0 && atEdge && row.along <= part.length
+        ? Math.max(0.5 / count, row.along / 2 / part.length)
+        : 0.5 / count;
+    const first = inset(part === path.parts[0]);
+    const last = 1 - inset(part === path.parts[path.parts.length - 1]);
     for (let i = 0; i < count; i++) {
       // Coplanar overlaps flicker in game, so neighbours differ by 1 cm.
       const lower = wide && overlaps ? 1 + (i % 2) : 0;
-      place(row, part, (i + 0.5) / count, lower);
+      const u = count === 1 ? 0.5 : first + (i / (count - 1)) * (last - first);
+      place(row, part, u, lower);
     }
   };
 

@@ -125,6 +125,59 @@ describe('generateBlueprint', () => {
     }
   });
 
+  test('climbs evenly between the eased ends of a spiral', () => {
+    const { result } = build(
+      {
+        segments: [
+          { length: 28 },
+          { angle: 360, radius: 20 },
+          { angle: 360, radius: 20 },
+          { length: 28 },
+        ],
+        rise: 24,
+        ease: 56,
+      },
+      fixture('narrow-track'),
+    );
+
+    // Per track: a straight, 8 arcs for each turn, a straight.
+    const track = trackEnds(result).slice(0, 18);
+    expect(track[0].startTangent.z).toBeCloseTo(0, 5);
+    expect(track[17].endTangent.z).toBeCloseTo(0, 5);
+    expect(track[17].end.z - track[0].start.z).toBeCloseTo(2400, 1);
+    for (let i = 1; i <= 9; i++) {
+      const headroom = track[i + 7].end.z - track[i].start.z;
+      expect(headroom).toBeGreaterThan(1100);
+      expect(headroom).toBeLessThan(1201);
+    }
+  });
+
+  test.each([
+    0,
+    -5,
+    60,
+    Number.NaN,
+  ])('rejects easing over %d m of an 80 m path', ease => {
+    expect(() => build({ segments: [{ length: 80 }], rise: 8, ease })).toThrow(
+      /Ease/,
+    );
+  });
+
+  test('keeps the outer platforms of a straight run inside the joints', () => {
+    const { result } = build(
+      {
+        segments: [{ length: 28 }, { angle: 360, radius: 20 }, { length: 28 }],
+      },
+      fixture('narrow-track'),
+    );
+
+    const platforms = result.objects.filter(o => o.transform && !isTrack(o));
+    const xs = platforms.map(o => o.transform!.translation.x);
+    const ends = trackEnds(result).flatMap(e => [e.start.x, e.end.x]);
+    expect(Math.min(...xs) - 400).toBeCloseTo(Math.min(...ends), 0);
+    expect(Math.max(...xs) + 400).toBeCloseTo(Math.max(...ends), 0);
+  });
+
   test('tilts deck pieces uphill in the middle of a slope', () => {
     const { result } = build({ segments: [{ length: 80 }], rise: 8 });
 

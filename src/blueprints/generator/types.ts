@@ -8,6 +8,10 @@ export interface BlueprintSpec {
   segments: PathSegment[];
   /** Height gained over the whole path. Negative goes down. */
   rise?: number;
+  /** Length at each end where the slope builds up, even in between. Defaults to the whole path. */
+  ease?: number;
+  /** Which ends are level when `ease` is set. The others keep the full slope. */
+  level?: 'both' | 'start' | 'end' | 'none';
   /** Side of the Blueprint Designer to fit. Defaults to the source's. */
   designer?: number;
 }

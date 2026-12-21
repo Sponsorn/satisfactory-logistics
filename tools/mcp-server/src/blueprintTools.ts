@@ -2,6 +2,7 @@ import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import {
   createBlueprint,
+  createSpiral,
   exportBlueprint,
   listBlueprints,
 } from './blueprintFiles';
@@ -78,6 +79,13 @@ export function registerBlueprintTools(server: McpServer): void {
           .describe(
             'Meters gained over the whole path, negative for down. Eases in and out so both ends are level.',
           ),
+        ease: z
+          .number()
+          .positive()
+          .optional()
+          .describe(
+            'Meters at each end where the slope builds up, with an even climb in between. At most half the path. Use it for spirals, so every turn gets the same headroom. Without it the middle is steepest.',
+          ),
         designer: z
           .union([z.literal(32), z.literal(40), z.literal(48)])
           .optional()
@@ -91,11 +99,11 @@ export function registerBlueprintTools(server: McpServer): void {
           .describe('Replace a generated blueprint with the same name'),
       },
     },
-    async ({ segments, rise, designer, ...options }) =>
+    async ({ segments, rise, ease, designer, ...options }) =>
       respond(() => {
         const { warnings, summary, preview } = createBlueprint({
           ...options,
-          spec: { segments, rise, designer },
+          spec: { segments, rise, ease, designer },
           save: true,
         });
         return {
@@ -105,6 +113,36 @@ export function registerBlueprintTools(server: McpServer): void {
           page: new URL('/blueprints', appUrl()).href,
         };
       }),
+  );
+
+  server.registerTool(
+    'generate_spiral',
+    {
+      title: 'Generate a stackable track spiral',
+      description:
+        "Makes three blueprints from a straight track design: the bottom, middle and top of a spiral around a concrete pillar. Each is a full turn and stands on the pillar of the one below, turned the same way. The track rides on beam-end supports, not on the source's floor. Bottom and top climb 32 m together, every middle adds 20 m. Stacked upwards they fit as placed; a section added under another needs 3 nudges up. Saves them to the planner's Blueprints page, not to the game. Relay every warning to the player.",
+      inputSchema: {
+        source: z.string().describe('Name of the in-game blueprint to build from'),
+        name: z
+          .string()
+          .describe('Name for the set. The section is added to each name.'),
+        turn: z.enum(['left', 'right']).describe('Which way it turns going up'),
+        session,
+        overwrite: z
+          .boolean()
+          .optional()
+          .describe('Replace generated blueprints with the same names'),
+      },
+    },
+    async args =>
+      respond(() => ({
+        sections: createSpiral(args).map(({ summary, warnings, preview }) => ({
+          ...summary,
+          warnings,
+          boundsMeters: preview.bounds,
+        })),
+        page: new URL('/blueprints', appUrl()).href,
+      })),
   );
 
   server.registerTool(

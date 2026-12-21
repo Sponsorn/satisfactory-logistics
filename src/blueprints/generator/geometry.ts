@@ -1,5 +1,5 @@
 import { rotate } from './math';
-import { classOf, footprintCorners, isTrack } from './pieces';
+import { isTrack, outlineOf } from './pieces';
 import type { BlueprintObject } from './types';
 
 /** Points along a track's spline, in cm. */
@@ -33,11 +33,11 @@ export function boundsOf(objects: BlueprintObject[]) {
   };
   for (const o of objects) {
     if (!o.transform) continue;
-    const { translation: t, rotation } = o.transform;
+    const { translation: t } = o.transform;
     if (isTrack(o)) {
       for (const [x, y] of trackLine(o)) add(x, y);
     } else {
-      for (const [x, y] of footprintCorners(classOf(o), rotation)) {
+      for (const [x, y] of outlineOf(o)) {
         add(t.x + x, t.y + y);
       }
     }

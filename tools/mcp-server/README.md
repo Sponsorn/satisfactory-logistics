@@ -92,6 +92,25 @@ Save a straight, level piece of track, road or wall as a blueprint in the game. 
 - Junctions and branches are not supported.
 - Piece sizes and costs come from `data/docs-en.json`. After a game update, run `npm run parse-blueprint-pieces`.
 
+### Placing them in the game
+
+The game positions a blueprint by the box around its contents: centered sideways, with the bottom of the box on whatever you aim at. The first piece doesn't matter. Press **H** to lock the hologram, then nudge it in 1 m steps with the arrow keys, or up and down with **Page Up** and **Page Down**.
+
+Straight pieces snap in line. A curve swings out to one side, so its start lands off center and needs a sideways nudge towards the inside of the bend:
+
+| Curve from an 8 m wide double track | Nudge |
+|---|---|
+| 30 degrees, 72 m radius | 4 to 5 m |
+| 30 degrees, 92 m radius | 6 m |
+
+Spirals come as a bottom, a middle and a top, and you can repeat the middle. All sections must come from the same export, because the joint height has changed between versions.
+
+- **From the top down:** aim at the underside of the pillar above, press **H**, then **Page Up** three times. Don't aim at the ground, since its height is uneven.
+- **From the bottom up:** aim at the top of the pillar below. The height should need no nudge, though nobody has tried this in the game yet.
+- The exit rail of the top is 17 m higher above the pillar's foot than a straight's rail is above its own underside. For the entry rail of the bottom it is 1 m.
+
+A locomotive's pantograph hit the track above with 12 m of climb per turn. The spiral now climbs 20 m per turn, which leaves 13.8 m above the rails at the tightest spot.
+
 ## Tools
 
 | Tool | What it does |
@@ -102,6 +121,7 @@ Save a straight, level piece of track, road or wall as a blueprint in the game. 
 | `locate_buildings` | Where buildings stand, in world meters: grouped into areas with their recipes, or one entry per building. Filter by category: production, power, power network, storage, logistics, transport (trains, trucks, drones), foundations or decor |
 | `list_blueprints` | Your in-game blueprints, and the generated ones with whether they are in the game yet |
 | `generate_blueprint` | Build a curve, slope, S-bend or longer piece from one of your straight blueprints. It appears on the Blueprints page. |
+| `generate_spiral` | Build the bottom, middle and top of a stackable track spiral from a straight track. They appear on the Blueprints page. |
 | `export_blueprint` | Copy a generated blueprint into the game folder |
 | `search_game_data` / `get_recipe` | Look up items and recipes with per-minute rates |
 | `solve_production` | Solve without touching the app |
