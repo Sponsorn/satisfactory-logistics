@@ -5,6 +5,7 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { viteStaticCopy } from 'vite-plugin-static-copy';
 import pkg from './package.json' with { type: 'json' };
+import { blueprintsPlugin } from './scripts/vite-blueprints';
 import { mcpBridgePlugin } from './scripts/vite-mcp-bridge';
 import { saveWatcherPlugin } from './scripts/vite-save-watcher';
 
@@ -14,6 +15,7 @@ export default defineConfig({
     react(),
     mcpBridgePlugin(),
     saveWatcherPlugin(),
+    blueprintsPlugin(),
     sentryVitePlugin({
       org: 'leonardfactory',
       project: 'satisfactory-logistics',

@@ -1,0 +1,3948 @@
+{
+  "Build_RailroadTrack_C": {
+    "name": "Railway",
+    "size": null,
+    "cost": {
+      "Desc_SteelPipe_C": 1,
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_C": {
+    "name": "Metal Beam",
+    "size": [400, 80],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_Painted_C": {
+    "name": "Painted Beam",
+    "size": [400, 100],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_Cable_C": {
+    "name": "Braided Cable",
+    "size": [400, 80],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_Cable_Cluster_C": {
+    "name": "Braided Cable Cluster",
+    "size": [400, 80],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_Concrete_C": {
+    "name": "Round Concrete Beam",
+    "size": [400, 80],
+    "cost": {
+      "Desc_Cement_C": 1
+    }
+  },
+  "Build_Beam_H_C": {
+    "name": "H-Beam",
+    "size": [100, 80],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Beam_Shelf_C": {
+    "name": "Shelf Beam",
+    "size": [400, 80],
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_Wall_Window_8x4_01_C": {
+    "name": "Single Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Window_Thin_8x4_01_C": {
+    "name": "Full Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2,
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Wall_Window_Thin_8x4_02_C": {
+    "name": "Hex Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2,
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_Window_01_C": {
+    "name": "Single Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_SteelWall_8x4_Window_01_C": {
+    "name": "Single Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Fence_01_C": {
+    "name": "Industrial Railing",
+    "size": [50, 800],
+    "cost": {
+      "Desc_IronRod_C": 4
+    }
+  },
+  "Build_SteelWall_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Window_8x4_03_C": {
+    "name": "Panel Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_8x4_02_C": {
+    "name": "Basic Wall (4 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_01_Steel_C": {
+    "name": "Conveyor Wall x 3",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_02_Steel_C": {
+    "name": "Conveyor Wall x 2",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_03_Steel_C": {
+    "name": "Conveyor Wall x 1",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_C": {
+    "name": "Basic Wall (4 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_ConveyorHole_01_C": {
+    "name": "Conveyor Wall x 1",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_ConveyorHole_02_C": {
+    "name": "Conveyor Wall x 2",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_ConveyorHole_03_C": {
+    "name": "Conveyor Wall x 3",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_Window_02_C": {
+    "name": "Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_Window_03_C": {
+    "name": "Panel Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_Window_04_C": {
+    "name": "Reinforced Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Concrete_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_Gate_8x4_C": {
+    "name": "Gate Hole Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Concrete_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_SteelWall_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_8x4_Gate_01_C": {
+    "name": "Gate Hole Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_8x4_Window_02_C": {
+    "name": "Reinforced Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_SteelWall_8x4_Window_03_C": {
+    "name": "Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_SteelWall_8x4_Window_04_C": {
+    "name": "Panel Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_SteelWall_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SteelWall_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_WallSet_Steel_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_WallSet_Steel_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_8x4_01_C": {
+    "name": "Basic Wall (4 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_01_C": {
+    "name": "Conveyor Wall x 3",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_02_C": {
+    "name": "Conveyor Wall x 2",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Conveyor_8x4_03_C": {
+    "name": "Conveyor Wall x 1",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Gate_8x4_01_C": {
+    "name": "Gate Hole Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_8x1_C": {
+    "name": "Basic Wall (1 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_Angular_8x4_C": {
+    "name": "Tilted Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_Angular_8x8_C": {
+    "name": "Tilted Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_FlipTris_8x1_C": {
+    "name": "Inverted Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_FlipTris_8x2_C": {
+    "name": "Inverted Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_FlipTris_8x4_C": {
+    "name": "Inverted Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_Tris_8x1_C": {
+    "name": "Ramp Wall (1 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_Tris_8x2_C": {
+    "name": "Ramp Wall (2 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_Tris_8x4_C": {
+    "name": "Ramp Wall (4 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Orange_Tris_8x8_C": {
+    "name": "Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": null
+  },
+  "Build_Wall_Window_8x4_02_C": {
+    "name": "Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Window_8x4_04_C": {
+    "name": "Reinforced Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2
+    }
+  },
+  "Build_Wall_Frame_01_C": {
+    "name": "Frame Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Railing_01_C": {
+    "name": "Modern Railing",
+    "size": [50, 400],
+    "cost": {
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_Wall_Window_8x4_05_C": {
+    "name": "Angled Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2,
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Wall_Window_8x4_06_C": {
+    "name": "Honeycomb Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2,
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Wall_Window_8x4_07_C": {
+    "name": "Triple Frame Window",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Silica_C": 2,
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_ChainLinkFence_C": {
+    "name": "Construction Fence",
+    "size": [50, 400],
+    "cost": {
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_TarpFence_C": {
+    "name": "Tarp Construction Fence",
+    "size": [50, 400],
+    "cost": {
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_Barrier_Low_01_C": {
+    "name": "Low Barrier",
+    "size": [60, 400],
+    "cost": {
+      "Desc_Cement_C": 1,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_Barrier_Tall_01_C": {
+    "name": "High Barrier",
+    "size": [60, 400],
+    "cost": {
+      "Desc_Cement_C": 1,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_Concrete_Barrier_01_C": {
+    "name": "Road Barrier",
+    "size": [50, 400],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_TradingPost_C": {
+    "name": "The HUB",
+    "size": [1400, 2600],
+    "cost": {
+      "Desc_OreIron_C": 20
+    }
+  },
+  "Build_WorkBench_C": {
+    "name": "Crafting Bench",
+    "size": [400, 600],
+    "cost": {
+      "Desc_IronPlate_C": 3,
+      "Desc_IronRod_C": 3
+    }
+  },
+  "Build_ConveyorPoleWall_C": {
+    "name": "Conveyor Wall Mount",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_PipelineSupportWall_C": {
+    "name": "Pipeline Wall Support",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_HyperTubeWallSupport_C": {
+    "name": "Hypertube Wall Support",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_LookoutTower_C": {
+    "name": "Lookout Tower",
+    "size": [800, 800],
+    "cost": {
+      "Desc_IronPlate_C": 5,
+      "Desc_IronRod_C": 5
+    }
+  },
+  "Build_WreathDecor_C": {
+    "name": "FICSMAS Decoration",
+    "size": [100, 200],
+    "cost": {
+      "Desc_XmasWreath_C": 1,
+      "Desc_XmasBow_C": 1
+    }
+  },
+  "Build_Snowman_C": {
+    "name": "FICSMAS Snowman",
+    "size": [400, 200],
+    "cost": {
+      "Desc_Snow_C": 50,
+      "Desc_CandyCane_C": 3,
+      "Desc_XmasBow_C": 1,
+      "Desc_XmasBall1_C": 3,
+      "Desc_XmasBall2_C": 2
+    }
+  },
+  "Build_XmassTree_C": {
+    "name": "Giant FICSMAS Tree",
+    "size": [1600, 1600],
+    "cost": null
+  },
+  "Build_CandyCaneDecor_C": {
+    "name": "FICSMAS Candy Cane",
+    "size": [100, 100],
+    "cost": {
+      "Desc_CandyCane_C": 10,
+      "Desc_XmasBow_C": 1
+    }
+  },
+  "Build_HyperTubeWallHole_C": {
+    "name": "Hypertube Wall Hole",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_PipelineSupportWallHole_C": {
+    "name": "Pipeline Wall Hole",
+    "size": [94, 200],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_LargeFan_C": {
+    "name": "Large Fan",
+    "size": [200, 400],
+    "cost": {
+      "Desc_IronPlate_C": 1,
+      "Desc_CopperSheet_C": 1
+    }
+  },
+  "Build_LargeVent_C": {
+    "name": "Large Vent",
+    "size": [200, 400],
+    "cost": {
+      "Desc_IronPlate_C": 1,
+      "Desc_CopperSheet_C": 1
+    }
+  },
+  "Build_ConveyorWallHole_C": {
+    "name": "Conveyor Wall Hole",
+    "size": [50, 200],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Workshop_C": {
+    "name": "Equipment Workshop",
+    "size": [600, 1000],
+    "cost": {
+      "Desc_IronPlate_C": 6,
+      "Desc_IronRod_C": 4
+    }
+  },
+  "Build_ConveyorCeilingAttachment_C": {
+    "name": "Conveyor Ceiling Mount",
+    "size": [20, 200],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_ConveyorPole_C": {
+    "name": "Conveyor Pole",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 1,
+      "Desc_IronPlate_C": 1,
+      "Desc_Cement_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk1_C": {
+    "name": "Conveyor Belt Mk.1",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk5_C": {
+    "name": "Conveyor Belt Mk.5",
+    "size": null,
+    "cost": {
+      "Desc_AluminumPlate_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk6_C": {
+    "name": "Conveyor Belt Mk.6",
+    "size": null,
+    "cost": {
+      "Desc_FicsiteMesh_C": 1,
+      "Desc_TimeCrystal_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk4_C": {
+    "name": "Conveyor Belt Mk.4",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk3_C": {
+    "name": "Conveyor Belt Mk.3",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlate_C": 1
+    }
+  },
+  "Build_ConveyorBeltMk2_C": {
+    "name": "Conveyor Belt Mk.2",
+    "size": null,
+    "cost": {
+      "Desc_IronPlateReinforced_C": 1
+    }
+  },
+  "Build_PowerLine_C": {
+    "name": "Power Line",
+    "size": null,
+    "cost": {
+      "Desc_Cable_C": 1
+    }
+  },
+  "Build_XmassLightsLine_C": {
+    "name": "FICSMAS Power Light",
+    "size": null,
+    "cost": null
+  },
+  "Build_PowerPoleMk1_C": {
+    "name": "Power Pole Mk.1",
+    "size": [80, 80],
+    "cost": {
+      "Desc_Wire_C": 3,
+      "Desc_IronRod_C": 1,
+      "Desc_Cement_C": 1
+    }
+  },
+  "Build_PowerPoleWall_C": {
+    "name": "Wall Outlet Mk.1",
+    "size": [90, 57],
+    "cost": {
+      "Desc_Wire_C": 4,
+      "Desc_IronRod_C": 1
+    }
+  },
+  "Build_PowerTower_C": {
+    "name": "Power Tower",
+    "size": [1200, 1200],
+    "cost": {
+      "Desc_Cement_C": 10,
+      "Desc_Wire_C": 20,
+      "Desc_SteelPlate_C": 20
+    }
+  },
+  "Build_PowerTowerPlatform_C": {
+    "name": "Power Tower Platform",
+    "size": [1200, 1200],
+    "cost": {
+      "Desc_Cement_C": 10,
+      "Desc_Wire_C": 20,
+      "Desc_SteelPlate_C": 20
+    }
+  },
+  "Build_PowerPoleMk3_C": {
+    "name": "Power Pole Mk.3",
+    "size": [80, 80],
+    "cost": {
+      "Desc_HighSpeedConnector_C": 2,
+      "Desc_SteelPipe_C": 2,
+      "Desc_Rubber_C": 3
+    }
+  },
+  "Build_PowerPoleMk2_C": {
+    "name": "Power Pole Mk.2",
+    "size": [80, 80],
+    "cost": {
+      "Desc_HighSpeedWire_C": 6,
+      "Desc_IronRod_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_PowerPoleWallDouble_C": {
+    "name": "Double Wall Outlet Mk.1",
+    "size": [200, 57],
+    "cost": {
+      "Desc_Wire_C": 8,
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_PowerPoleWallDouble_Mk2_C": {
+    "name": "Double Wall Outlet Mk.2",
+    "size": [200, 57],
+    "cost": null
+  },
+  "Build_PowerPoleWall_Mk2_C": {
+    "name": "Wall Outlet Mk.2",
+    "size": [90, 57],
+    "cost": null
+  },
+  "Build_PowerPoleWallDouble_Mk3_C": {
+    "name": "Double Wall Outlet Mk.3",
+    "size": [200, 57],
+    "cost": null
+  },
+  "Build_PowerPoleWall_Mk3_C": {
+    "name": "Wall Outlet Mk.3",
+    "size": [90, 57],
+    "cost": null
+  },
+  "Build_PillarTop_C": {
+    "name": "Pillar Top",
+    "size": [800, 800],
+    "cost": null
+  },
+  "Build_Pillar_Small_Metal_C": {
+    "name": "Small Metal Pillar",
+    "size": [200, 200],
+    "cost": {
+      "Desc_IronPlate_C": 1,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_PillarBase_Small_C": {
+    "name": "Small Pillar Support",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_PillarBase_C": {
+    "name": "Big Pillar Support",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_PillarMiddle_C": {
+    "name": "Big Metal Pillar",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Pillar_Small_Frame_C": {
+    "name": "Small Frame Pillar",
+    "size": [200, 200],
+    "cost": {
+      "Desc_SteelPlate_C": 3
+    }
+  },
+  "Build_PillarMiddle_Frame_C": {
+    "name": "Big Frame Pillar",
+    "size": [400, 400],
+    "cost": {
+      "Desc_SteelPlate_C": 5
+    }
+  },
+  "Build_Pillar_Small_Concrete_C": {
+    "name": "Small Concrete Pillar",
+    "size": [200, 200],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_PillarMiddle_Concrete_C": {
+    "name": "Big Concrete Pillar",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_JumpPad_C": {
+    "name": "Old Jump Pad",
+    "size": [600, 600],
+    "cost": null
+  },
+  "Build_JumpPadTilted_C": {
+    "name": "Old Tilted Jump Pad",
+    "size": [600, 600],
+    "cost": null
+  },
+  "Build_LandingPad_C": {
+    "name": "U-Jelly Landing Pad",
+    "size": [1000, 1000],
+    "cost": {
+      "Desc_Rotor_C": 2,
+      "Desc_Cable_C": 20,
+      "Desc_GenericBiomass_C": 200
+    }
+  },
+  "Build_WalkwayCross_C": {
+    "name": "Walkway Intersection",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_WalkwayRamp_C": {
+    "name": "Walkway Ramp",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_WalkwayT_C": {
+    "name": "Walkway T-Junction",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_WalkwayTrun_C": {
+    "name": "Walkway Corner",
+    "size": [400, 400],
+    "cost": null
+  },
+  "Build_CatwalkCross_C": {
+    "name": "Catwalk Intersection",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_CatwalkRamp_C": {
+    "name": "Catwalk Ramp",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_CatwalkStairs_C": {
+    "name": "Catwalk Stairs",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_CatwalkStraight_C": {
+    "name": "Straight Catwalk",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_CatwalkT_C": {
+    "name": "Catwalk T-Junction",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_CatwalkCorner_C": {
+    "name": "Catwalk Corner",
+    "size": [400, 400],
+    "cost": null
+  },
+  "Build_WalkwayStraight_C": {
+    "name": "Straight Walkway",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 1
+    }
+  },
+  "Build_Wall_Conveyor_8x4_04_C": {
+    "name": "Perpendicular Wall Conveyor",
+    "size": [50, 800],
+    "cost": {
+      "Desc_IronPlate_C": 3,
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Wall_Conveyor_8x4_04_Steel_C": {
+    "name": "Perpendicular Wall Conveyor",
+    "size": [50, 800],
+    "cost": {
+      "Desc_IronPlate_C": 3,
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_SteelWall_FlipTris_8x8_C": {
+    "name": "Inverted Ramp Wall (8 m)",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_GeneratorCoal_C": {
+    "name": "Coal-Powered Generator",
+    "size": [1000, 2600],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 20,
+      "Desc_Rotor_C": 10,
+      "Desc_Cable_C": 30
+    }
+  },
+  "Build_GeneratorFuel_C": {
+    "name": "Fuel-Powered Generator",
+    "size": [1838, 1838],
+    "cost": {
+      "Desc_Motor_C": 15,
+      "Desc_SteelPlateReinforced_C": 15,
+      "Desc_CopperSheet_C": 30,
+      "Desc_Rubber_C": 50,
+      "Desc_HighSpeedWire_C": 50
+    }
+  },
+  "Build_GeneratorBiomass_Automated_C": {
+    "name": "Biomass Burner",
+    "size": [800, 800],
+    "cost": {
+      "Desc_IronPlate_C": 15,
+      "Desc_IronRod_C": 15,
+      "Desc_Wire_C": 25
+    }
+  },
+  "Build_PipelineSupport_C": {
+    "name": "Pipeline Support",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_PipeHyperSupport_C": {
+    "name": "Hypertube Support",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Pipeline_C": {
+    "name": "Pipeline Mk.1",
+    "size": null,
+    "cost": {
+      "Desc_CopperSheet_C": 1
+    }
+  },
+  "Build_PipelineMK2_C": {
+    "name": "Pipeline Mk.2",
+    "size": null,
+    "cost": {
+      "Desc_CopperSheet_C": 2,
+      "Desc_Plastic_C": 1
+    }
+  },
+  "Build_PipelineMK2_NoIndicator_C": {
+    "name": "Clean Pipeline Mk.2",
+    "size": null,
+    "cost": {
+      "Desc_CopperSheet_C": 2,
+      "Desc_Plastic_C": 1
+    }
+  },
+  "Build_Pipeline_NoIndicator_C": {
+    "name": "Clean Pipeline Mk.1",
+    "size": null,
+    "cost": {
+      "Desc_CopperSheet_C": 1
+    }
+  },
+  "Build_PipelineJunction_Cross_C": {
+    "name": "Pipeline Junction",
+    "size": [240, 240],
+    "cost": {
+      "Desc_CopperSheet_C": 5
+    }
+  },
+  "Build_PipelinePump_C": {
+    "name": "Pipeline Pump Mk.1",
+    "size": [380, 120],
+    "cost": {
+      "Desc_CopperSheet_C": 2,
+      "Desc_Rotor_C": 2
+    }
+  },
+  "Build_Valve_C": {
+    "name": "Valve",
+    "size": [200, 120],
+    "cost": {
+      "Desc_Rubber_C": 4,
+      "Desc_SteelPlate_C": 4
+    }
+  },
+  "Build_PipelinePumpMk2_C": {
+    "name": "Pipeline Pump Mk.2",
+    "size": [500, 120],
+    "cost": {
+      "Desc_ModularFrameHeavy_C": 1,
+      "Desc_Motor_C": 2,
+      "Desc_Plastic_C": 10
+    }
+  },
+  "Build_PipeStorageTank_C": {
+    "name": "Fluid Buffer",
+    "size": [600, 600],
+    "cost": {
+      "Desc_CopperSheet_C": 10,
+      "Desc_ModularFrame_C": 5
+    }
+  },
+  "Build_IndustrialTank_C": {
+    "name": "Industrial Fluid Buffer",
+    "size": [1400, 1400],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 5,
+      "Desc_CopperSheet_C": 10,
+      "Desc_Plastic_C": 25
+    }
+  },
+  "Build_WaterPump_C": {
+    "name": "Water Extractor",
+    "size": [2000, 1800],
+    "cost": {
+      "Desc_CopperSheet_C": 20,
+      "Desc_IronPlateReinforced_C": 10,
+      "Desc_Rotor_C": 10
+    }
+  },
+  "Build_ResourceSink_C": {
+    "name": "AWESOME Sink",
+    "size": [1600, 1400],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 15,
+      "Desc_Cable_C": 30,
+      "Desc_Cement_C": 45
+    }
+  },
+  "Build_ResourceSinkShop_C": {
+    "name": "AWESOME Shop",
+    "size": [400, 600],
+    "cost": {
+      "Desc_IronScrew_C": 200,
+      "Desc_IronPlate_C": 10,
+      "Desc_Cable_C": 10
+    }
+  },
+  "Build_QuantumEncoder_C": {
+    "name": "Quantum Encoder",
+    "size": [1600, 1100],
+    "cost": {
+      "Desc_MotorLightweight_C": 20,
+      "Desc_ComputerSuper_C": 20,
+      "Desc_CoolingSystem_C": 50,
+      "Desc_TimeCrystal_C": 50,
+      "Desc_FicsiteMesh_C": 100
+    }
+  },
+  "Build_Converter_C": {
+    "name": "Converter",
+    "size": [1600, 1600],
+    "cost": {
+      "Desc_ModularFrameFused_C": 10,
+      "Desc_CoolingSystem_C": 25,
+      "Desc_ModularFrameLightweight_C": 50,
+      "Desc_SAMFluctuator_C": 100
+    }
+  },
+  "Build_HadronCollider_C": {
+    "name": "Particle Accelerator",
+    "size": [1266, 1000],
+    "cost": {
+      "Desc_MotorLightweight_C": 10,
+      "Desc_ComputerSuper_C": 10,
+      "Desc_ModularFrameFused_C": 25,
+      "Desc_CoolingSystem_C": 50,
+      "Desc_HighSpeedWire_C": 500
+    }
+  },
+  "Build_OilPump_C": {
+    "name": "Oil Extractor",
+    "size": [800, 1300],
+    "cost": {
+      "Desc_Motor_C": 15,
+      "Desc_SteelPlateReinforced_C": 20,
+      "Desc_Cable_C": 60
+    }
+  },
+  "Build_MinerMk2_C": {
+    "name": "Miner Mk.2",
+    "size": [600, 1400],
+    "cost": {
+      "BP_ItemDescriptorPortableMiner_C": 2,
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_SteelPipe_C": 20,
+      "Desc_ModularFrame_C": 10
+    }
+  },
+  "Build_MinerMk1_C": {
+    "name": "Miner Mk.1",
+    "size": [600, 1400],
+    "cost": {
+      "BP_ItemDescriptorPortableMiner_C": 1,
+      "Desc_IronPlate_C": 10,
+      "Desc_Cement_C": 10
+    }
+  },
+  "Build_MinerMk3_C": {
+    "name": "Miner Mk.3",
+    "size": [600, 1400],
+    "cost": {
+      "BP_ItemDescriptorPortableMiner_C": 3,
+      "Desc_SteelPipe_C": 50,
+      "Desc_ComputerSuper_C": 5,
+      "Desc_ModularFrameFused_C": 10,
+      "Desc_MotorLightweight_C": 3
+    }
+  },
+  "Build_OilRefinery_C": {
+    "name": "Refinery",
+    "size": [1000, 2200],
+    "cost": {
+      "Desc_Motor_C": 10,
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_SteelPipe_C": 30,
+      "Desc_CopperSheet_C": 20
+    }
+  },
+  "Build_FoundryMk1_C": {
+    "name": "Foundry",
+    "size": [1000, 1000],
+    "cost": {
+      "Desc_ModularFrame_C": 10,
+      "Desc_Rotor_C": 10,
+      "Desc_Cement_C": 20
+    }
+  },
+  "Build_Packager_C": {
+    "name": "Packager",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 20,
+      "Desc_Rubber_C": 10,
+      "Desc_Plastic_C": 10
+    }
+  },
+  "Build_ManufacturerMk1_C": {
+    "name": "Manufacturer",
+    "size": [1800, 1200],
+    "cost": {
+      "Desc_Motor_C": 10,
+      "Desc_ModularFrame_C": 20,
+      "Desc_Plastic_C": 50,
+      "Desc_Cable_C": 50
+    }
+  },
+  "Build_AssemblerMk1_C": {
+    "name": "Assembler",
+    "size": [900, 1600],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 8,
+      "Desc_Rotor_C": 4,
+      "Desc_Cable_C": 10
+    }
+  },
+  "Build_Blender_C": {
+    "name": "Blender",
+    "size": [1200, 1000],
+    "cost": {
+      "Desc_Computer_C": 10,
+      "Desc_ModularFrameHeavy_C": 10,
+      "Desc_Motor_C": 20,
+      "Desc_AluminumCasing_C": 50
+    }
+  },
+  "Build_ConstructorMk1_C": {
+    "name": "Constructor",
+    "size": [800, 1000],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 2,
+      "Desc_Cable_C": 8
+    }
+  },
+  "Build_SmelterMk1_C": {
+    "name": "Smelter",
+    "size": [500, 1000],
+    "cost": {
+      "Desc_IronRod_C": 5,
+      "Desc_Wire_C": 8
+    }
+  },
+  "Build_GeneratorNuclear_C": {
+    "name": "Nuclear Power Plant",
+    "size": [1200, 4200],
+    "cost": {
+      "Desc_ComputerSuper_C": 10,
+      "Desc_ModularFrameHeavy_C": 25,
+      "Desc_AluminumPlate_C": 100,
+      "Desc_Cable_C": 200,
+      "Desc_Cement_C": 250
+    }
+  },
+  "Build_FrackingExtractor_C": {
+    "name": "Resource Well Extractor",
+    "size": [500, 500],
+    "cost": {
+      "Desc_SteelPlate_C": 10,
+      "Desc_AluminumCasing_C": 10
+    }
+  },
+  "Build_FrackingSmasher_C": {
+    "name": "Resource Well Pressurizer",
+    "size": [1500, 1500],
+    "cost": {
+      "Desc_ModularFrameLightweight_C": 10,
+      "Desc_ModularFrameHeavy_C": 25,
+      "Desc_Motor_C": 50,
+      "Desc_AluminumPlate_C": 50,
+      "Desc_Rubber_C": 100
+    }
+  },
+  "Build_DroneStation_C": {
+    "name": "Drone Port",
+    "size": [1700, 2400],
+    "cost": {
+      "Desc_ModularFrameHeavy_C": 20,
+      "Desc_HighSpeedConnector_C": 20,
+      "Desc_AluminumPlate_C": 50,
+      "Desc_AluminumCasing_C": 50,
+      "Desc_ModularFrameLightweight_C": 10
+    }
+  },
+  "Build_ConveyorLiftMk1_C": {
+    "name": "Conveyor Lift Mk.1",
+    "size": null,
+    "cost": {
+      "Desc_IronPlate_C": 2
+    }
+  },
+  "Build_ConveyorLiftMk5_C": {
+    "name": "Conveyor Lift Mk.5",
+    "size": null,
+    "cost": {
+      "Desc_AluminumPlate_C": 2
+    }
+  },
+  "Build_ConveyorLiftMk6_C": {
+    "name": "Conveyor Lift Mk.6",
+    "size": null,
+    "cost": {
+      "Desc_FicsiteMesh_C": 2,
+      "Desc_TimeCrystal_C": 2
+    }
+  },
+  "Build_ConveyorLiftMk4_C": {
+    "name": "Conveyor Lift Mk.4",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 2
+    }
+  },
+  "Build_ConveyorLiftMk3_C": {
+    "name": "Conveyor Lift Mk.3",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_ConveyorLiftMk2_C": {
+    "name": "Conveyor Lift Mk.2",
+    "size": null,
+    "cost": {
+      "Desc_IronPlateReinforced_C": 2
+    }
+  },
+  "Build_Portal_C": {
+    "name": "Main Portal",
+    "size": [800, 800],
+    "cost": {
+      "Desc_MotorLightweight_C": 5,
+      "Desc_ModularFrameLightweight_C": 10,
+      "Desc_QuantumOscillator_C": 15,
+      "Desc_SAMFluctuator_C": 25,
+      "Desc_FicsiteMesh_C": 50
+    }
+  },
+  "Build_PortalSatellite_C": {
+    "name": "Satellite Portal",
+    "size": [800, 800],
+    "cost": {
+      "Desc_ModularFrameLightweight_C": 5,
+      "Desc_QuantumOscillator_C": 10,
+      "Desc_SAMFluctuator_C": 25,
+      "Desc_FicsiteMesh_C": 25
+    }
+  },
+  "Build_BlueprintDesigner_Mk3_C": {
+    "name": "Blueprint Designer Mk.3",
+    "size": null,
+    "cost": null
+  },
+  "Build_BlueprintDesigner_MK2_C": {
+    "name": "Blueprint Designer Mk.2",
+    "size": null,
+    "cost": {
+      "Desc_ModularFrameHeavy_C": 10,
+      "Desc_Computer_C": 20,
+      "Desc_Rubber_C": 100,
+      "Desc_Cement_C": 100
+    }
+  },
+  "Build_BlueprintDesigner_C": {
+    "name": "Blueprint Designer Mk.1",
+    "size": null,
+    "cost": {
+      "Desc_ModularFrame_C": 15,
+      "Desc_Cable_C": 25,
+      "Desc_Cement_C": 100,
+      "Desc_SteelPlate_C": 100
+    }
+  },
+  "Build_RailroadBlockSignal_C": {
+    "name": "Block Signal",
+    "size": null,
+    "cost": {
+      "Desc_SteelPipe_C": 2,
+      "Desc_Computer_C": 1
+    }
+  },
+  "Build_RailroadPathSignal_C": {
+    "name": "Path Signal",
+    "size": null,
+    "cost": {
+      "Desc_SteelPipe_C": 2,
+      "Desc_Computer_C": 1
+    }
+  },
+  "Build_RailroadEndStop_C": {
+    "name": "Buffer Stop",
+    "size": [600, -600],
+    "cost": {
+      "Desc_SteelPipe_C": 2,
+      "Desc_SteelPlateReinforced_C": 5,
+      "Desc_Cement_C": 20
+    }
+  },
+  "Build_TrainDockingStation_C": {
+    "name": "Freight Platform",
+    "size": [1600, 3400],
+    "cost": {
+      "Desc_Motor_C": 5,
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_Plastic_C": 25,
+      "Desc_Cement_C": 50,
+      "Desc_Wire_C": 100
+    }
+  },
+  "Build_TrainDockingStationLiquid_C": {
+    "name": "Fluid Freight Platform",
+    "size": [1600, 3400],
+    "cost": {
+      "Desc_Motor_C": 5,
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_Plastic_C": 25,
+      "Desc_Cement_C": 50,
+      "Desc_Wire_C": 100
+    }
+  },
+  "Build_TrainPlatformEmpty_C": {
+    "name": "Empty Platform",
+    "size": [1600, 3400],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_Cement_C": 50
+    }
+  },
+  "Build_TrainPlatformEmpty_02_C": {
+    "name": "Empty Platform With Catwalk",
+    "size": [1600, 3400],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_Cement_C": 50
+    }
+  },
+  "Build_TrainStation_C": {
+    "name": "Train Station",
+    "size": [1600, 3400],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 10,
+      "Desc_Plastic_C": 50,
+      "Desc_Cement_C": 50,
+      "Desc_Wire_C": 200
+    }
+  },
+  "Build_PipeSupportStackable_C": {
+    "name": "Stackable Pipeline Support",
+    "size": [100, 240],
+    "cost": {
+      "Desc_IronPlate_C": 4,
+      "Desc_IronRod_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_HyperPoleStackable_C": {
+    "name": "Stackable Hypertube Support",
+    "size": [100, 240],
+    "cost": {
+      "Desc_IronPlate_C": 4,
+      "Desc_IronRod_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_ConveyorPoleStackable_C": {
+    "name": "Stackable Conveyor Pole",
+    "size": [-100, -200],
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_StorageContainerMk2_C": {
+    "name": "Industrial Storage Container",
+    "size": [500, 1100],
+    "cost": {
+      "Desc_SteelPlate_C": 20,
+      "Desc_SteelPipe_C": 20
+    }
+  },
+  "Build_StoragePlayer_C": {
+    "name": "Personal Storage Box",
+    "size": [100, 160],
+    "cost": {
+      "Desc_IronPlate_C": 6,
+      "Desc_IronRod_C": 6
+    }
+  },
+  "Build_StorageMedkit_C": {
+    "name": "Medical Storage Box",
+    "size": [100, 160],
+    "cost": {
+      "Desc_IronPlate_C": 6,
+      "Desc_IronRod_C": 6
+    }
+  },
+  "Build_StorageHazard_C": {
+    "name": "Hazard Storage Box",
+    "size": [100, 160],
+    "cost": {
+      "Desc_IronPlate_C": 6,
+      "Desc_IronRod_C": 6
+    }
+  },
+  "Build_StorageContainerMk1_C": {
+    "name": "Storage Container",
+    "size": [500, 1100],
+    "cost": {
+      "Desc_IronPlate_C": 10,
+      "Desc_IronRod_C": 10
+    }
+  },
+  "Build_PipeHyperStart_C": {
+    "name": "Hypertube Entrance",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 4,
+      "Desc_Rotor_C": 4,
+      "Desc_SteelPipe_C": 10
+    }
+  },
+  "Build_HyperTubeJunction_C": {
+    "name": "Hypertube Junction",
+    "size": [403, 348],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 2,
+      "Desc_SteelPlate_C": 2,
+      "Desc_CopperSheet_C": 5
+    }
+  },
+  "Build_HypertubeTJunction_C": {
+    "name": "Hypertube Branch",
+    "size": [429, 532],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 2,
+      "Desc_SteelPipe_C": 2,
+      "Desc_CopperSheet_C": 5
+    }
+  },
+  "Build_PipeHyper_C": {
+    "name": "Hypertube",
+    "size": null,
+    "cost": {
+      "Desc_CopperSheet_C": 1,
+      "Desc_SteelPipe_C": 1
+    }
+  },
+  "Build_PowerStorageMk1_C": {
+    "name": "Power Storage",
+    "size": [600, 600],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 5,
+      "Desc_ModularFrame_C": 10,
+      "Desc_Wire_C": 100
+    }
+  },
+  "Build_TruckStation_C": {
+    "name": "Truck Station",
+    "size": [1700, 900],
+    "cost": {
+      "Desc_ModularFrame_C": 15,
+      "Desc_Rotor_C": 20,
+      "Desc_Cable_C": 50
+    }
+  },
+  "Build_JumpPadAdjustable_C": {
+    "name": "Jump Pad",
+    "size": [600, 600],
+    "cost": {
+      "Desc_Rotor_C": 2,
+      "Desc_IronPlate_C": 15,
+      "Desc_Cable_C": 10
+    }
+  },
+  "Build_Mam_C": {
+    "name": "MAM",
+    "size": [600, 900],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 5,
+      "Desc_Cable_C": 15,
+      "Desc_Wire_C": 45
+    }
+  },
+  "Build_ConveyorAttachmentMerger_C": {
+    "name": "Conveyor Merger",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_ConveyorAttachmentSplitter_C": {
+    "name": "Conveyor Splitter",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_Cable_C": 2
+    }
+  },
+  "Build_DownQuarterPipe_Asphalt_8x4_C": {
+    "name": "Inverted Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeInCorner_Asphalt_8x4_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeOutCorner_Asphalt_8x4_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Asphalt_8x1_C": {
+    "name": "Foundation (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Asphalt_8x2_C": {
+    "name": "Foundation (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Asphalt_8x4_C": {
+    "name": "Foundation (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x1_C": {
+    "name": "Inverted Down Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x2_C": {
+    "name": "Inverted Down Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Asphalt_8x4_C": {
+    "name": "Inverted Down Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x1_C": {
+    "name": "Inverted Up Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x2_C": {
+    "name": "Inverted Up Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Asphalt_8x4_C": {
+    "name": "Inverted Up Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_Asphalt_8x4_C": {
+    "name": "Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeInCorner_Asphalt_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x2_C": {
+    "name": "Half Foundation (2 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Asphalt_8x4_C": {
+    "name": "Half Foundation (4 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Asphalt_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Asphalt_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeOutCorner_Asphalt_8x4_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Asphalt_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Asphalt_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Asphalt_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Asphalt_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipe_Concrete_8x4_C": {
+    "name": "Inverted Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeInCorner_Concrete_8x4_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeOutCorner_Concrete_8x4_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Concrete_8x1_C": {
+    "name": "Foundation (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Concrete_8x2_C": {
+    "name": "Foundation (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Concrete_8x4_C": {
+    "name": "Foundation (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x1_C": {
+    "name": "Inverted Down Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x2_C": {
+    "name": "Inverted Down Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Concrete_8x4_C": {
+    "name": "Inverted Down Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x1_C": {
+    "name": "Inverted Up Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x2_C": {
+    "name": "Inverted Up Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Concrete_8x4_C": {
+    "name": "Inverted Up Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_Concrete_8x4_C": {
+    "name": "Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeInCorner_Concrete_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x2_C": {
+    "name": "Half Foundation (2 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Concrete_8x4_C": {
+    "name": "Half Foundation (4 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Concrete_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Concrete_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeOutCorner_Concrete_8x4_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Concrete_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Concrete_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Concrete_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Concrete_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Concrete_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Concrete_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "size": [400, 800],
+    "cost": null
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x2_C": {
+    "name": "Half Foundation (2 m)",
+    "size": [400, 800],
+    "cost": null
+  },
+  "Build_QuarterPipeMiddle_Ficsit_8x4_C": {
+    "name": "Half Foundation (4 m)",
+    "size": [400, 800],
+    "cost": null
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Ficsit_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Ficsit_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipe_Grip_8x4_C": {
+    "name": "Inverted Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeInCorner_Grip_8x4_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeOutCorner_Grip_8x4_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Metal_8x1_C": {
+    "name": "Foundation (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Metal_8x2_C": {
+    "name": "Foundation (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_Metal_8x4_C": {
+    "name": "Foundation (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x1_C": {
+    "name": "Inverted Down Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x2_C": {
+    "name": "Inverted Down Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Metal_8x4_C": {
+    "name": "Inverted Down Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x1_C": {
+    "name": "Inverted Up Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x2_C": {
+    "name": "Inverted Up Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Metal_8x4_C": {
+    "name": "Inverted Up Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_Grip_8x4_C": {
+    "name": "Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeInCorner_Grip_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Grip_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Grip_8x2_C": {
+    "name": "Half Foundation (2 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_Grip_8x4_C": {
+    "name": "Half Foundation (4 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_Grip_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_Grip_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeOutCorner_Grip_8x4_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Metal_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Metal_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Metal_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Metal_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Metal_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Metal_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipe_ConcretePolished_8x4_C": {
+    "name": "Inverted Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_DownQuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_ConcretePolished_8x1_C": {
+    "name": "Foundation (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_ConcretePolished_8x2_2_C": {
+    "name": "Foundation (2 m)",
+    "size": [800, 800],
+    "cost": null
+  },
+  "Build_Foundation_ConcretePolished_8x4_C": {
+    "name": "Foundation (4 m)",
+    "size": [800, 800],
+    "cost": null
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x1_C": {
+    "name": "Inverted Down Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x2_C": {
+    "name": "Inverted Down Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_DCorner_Polished_8x4_C": {
+    "name": "Inverted Down Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x1_C": {
+    "name": "Inverted Up Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x2_C": {
+    "name": "Inverted Up Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_UCorner_Polished_8x4_C": {
+    "name": "Inverted Up Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_ConcretePolished_8x4_C": {
+    "name": "Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeInCorner_ConcretePolished_8x4_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x1_C": {
+    "name": "Half Foundation (1 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x2_C": {
+    "name": "Half Foundation (2 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddle_PolishedConcrete_8x4_C": {
+    "name": "Half Foundation (4 m)",
+    "size": [400, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x1_C": {
+    "name": "Inner Corner Extension (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x2_C": {
+    "name": "Inner Corner Extension (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleInCorner_PolishedConcrete_8x4_C": {
+    "name": "Inner Corner Extension (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x1_C": {
+    "name": "Outer Corner Extension (1 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x2_C": {
+    "name": "Outer Corner Extension (2 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeMiddleOutCorner_PolishedConcrete_4x4_C": {
+    "name": "Outer Corner Extension (4 m)",
+    "size": [400, 400],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeOutCorner_ConcretePolished_8x4_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Polished_8x1_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Polished_8x2_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_DownCorner_Polished_8x4_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Polished_8x1_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Polished_8x2_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_UpCorner_Polished_8x4_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_8x1_01_C": {
+    "name": "Foundation (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_8x2_01_C": {
+    "name": "Foundation (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Foundation_8x4_01_C": {
+    "name": "Foundation (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_C": {
+    "name": "Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipe_02_C": {
+    "name": "Inverted Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeCorner_01_C": {
+    "name": "Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeCorner_02_C": {
+    "name": "Inverted Inner Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeCorner_03_C": {
+    "name": "Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_QuarterPipeCorner_04_C": {
+    "name": "Inverted Outer Corner Quarter Pipe",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x1_01_C": {
+    "name": "Down Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x1_02_C": {
+    "name": "Up Corner Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x2_01_C": {
+    "name": "Down Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x2_02_C": {
+    "name": "Up Corner Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x4_01_C": {
+    "name": "Down Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Diagonal_8x4_02_C": {
+    "name": "Up Corner Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x1_Corner_01_C": {
+    "name": "Inverted Up Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x1_Corner_02_C": {
+    "name": "Inverted Down Corner (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x2_Corner_01_C": {
+    "name": "Inverted Up Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x2_Corner_02_C": {
+    "name": "Inverted Down Corner (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x4_Corner_01_C": {
+    "name": "Inverted Up Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x4_Corner_02_C": {
+    "name": "Inverted Down Corner (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Flat_Frame_01_C": {
+    "name": "Frame Floor",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 2
+    }
+  },
+  "Build_Foundation_Frame_01_C": {
+    "name": "Frame Foundation",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 5
+    }
+  },
+  "Build_FoundationGlass_01_C": {
+    "name": "Glass Frame Foundation",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 2,
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Asphalt_8x1_C": {
+    "name": "Inverted Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Asphalt_8x2_C": {
+    "name": "Inverted Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Asphalt_8x4_C": {
+    "name": "Inverted Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Asphalt_8x1_C": {
+    "name": "Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Asphalt_8x2_C": {
+    "name": "Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Asphalt_8x4_C": {
+    "name": "Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Asphalt_8x1_C": {
+    "name": "Double Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Asphalt_8x2_C": {
+    "name": "Double Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Asphalt_8x4_C": {
+    "name": "Double Ramp (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Asphalt_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Asphalt_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Asphalt_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Concrete_8x1_C": {
+    "name": "Inverted Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Concrete_8x2_C": {
+    "name": "Inverted Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Concrete_8x4_C": {
+    "name": "Inverted Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Concrete_8x1_C": {
+    "name": "Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Concrete_8x2_C": {
+    "name": "Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Concrete_8x4_C": {
+    "name": "Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Concrete_8x1_C": {
+    "name": "Double Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Concrete_8x2_C": {
+    "name": "Double Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Concrete_8x4_C": {
+    "name": "Double Ramp (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Concrete_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Concrete_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_Concrete_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_FicsitSet_8x1_01_C": {
+    "name": "Foundation Stairs (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_FicsitSet_8x2_01_C": {
+    "name": "Foundation Stairs (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_FicsitSet_8x4_01_C": {
+    "name": "Foundation Stairs (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Metal_8x1_C": {
+    "name": "Inverted Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Metal_8x2_C": {
+    "name": "Inverted Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Metal_8x4_C": {
+    "name": "Inverted Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Metal_8x1_C": {
+    "name": "Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Metal_8x2_C": {
+    "name": "Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Metal_8x4_C": {
+    "name": "Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Metal_8x1_C": {
+    "name": "Double Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Metal_8x2_C": {
+    "name": "Double Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Metal_8x4_C": {
+    "name": "Double Ramp (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_GripMetal_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_GripMetal_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_GripMetal_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Polished_8x1_C": {
+    "name": "Inverted Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Polished_8x2_C": {
+    "name": "Inverted Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_InvertedRamp_Polished_8x4_C": {
+    "name": "Inverted Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Polished_8x1_C": {
+    "name": "Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Polished_8x2_C": {
+    "name": "Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Polished_8x4_C": {
+    "name": "Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Polished_8x1_C": {
+    "name": "Double Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Polished_8x2_C": {
+    "name": "Double Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_Polished_8x4_C": {
+    "name": "Double Ramp (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_PolishedConcrete_8x1_C": {
+    "name": "Foundation Stairs (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_PolishedConcrete_8x2_C": {
+    "name": "Foundation Stairs (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Stair_PolishedConcrete_8x4_C": {
+    "name": "Foundation Stairs (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_8x1_01_C": {
+    "name": "Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_8x2_01_C": {
+    "name": "Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_8x4_01_C": {
+    "name": "Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_8x4_Inverted_01_C": {
+    "name": "Inverted Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_8x8x8_C": {
+    "name": "Double Ramp (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_C": {
+    "name": "Double Ramp (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampDouble_8x1_C": {
+    "name": "Double Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x1_C": {
+    "name": "Inverted Ramp (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_RampInverted_8x2_01_C": {
+    "name": "Inverted Ramp (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 5
+    }
+  },
+  "Build_Ramp_Frame_01_C": {
+    "name": "Frame Ramp",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 5
+    }
+  },
+  "Build_Ramp_Frame_Inverted_01_C": {
+    "name": "Inverted Frame Ramp",
+    "size": [800, 800],
+    "cost": {
+      "Desc_SteelPlate_C": 5
+    }
+  },
+  "Build_Roof_A_01_C": {
+    "name": "Flat Roof",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_A_02_C": {
+    "name": "Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_A_03_C": {
+    "name": "Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_A_04_C": {
+    "name": "Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_01_C": {
+    "name": "Flat Roof",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_02_C": {
+    "name": "Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_03_C": {
+    "name": "Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_04_C": {
+    "name": "Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_01_C": {
+    "name": "Flat Roof",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_02_C": {
+    "name": "Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_03_C": {
+    "name": "Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_04_C": {
+    "name": "Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_01_C": {
+    "name": "Flat Roof",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_02_C": {
+    "name": "Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_03_C": {
+    "name": "Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_04_C": {
+    "name": "Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_BigGarageDoor_16x8_C": {
+    "name": "Roll-Up Gate",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 4,
+      "Desc_IronPlate_C": 4
+    }
+  },
+  "Build_BigGarageDoor_16x8_Concrete_C": {
+    "name": "Roll-Up Gate",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 8
+    }
+  },
+  "Build_BigGarageDoor_16x8_Steel_C": {
+    "name": "Roll-Up Gate",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 4,
+      "Desc_SteelPlate_C": 4
+    }
+  },
+  "Build_Wall_Door_8x4_01_Steel_C": {
+    "name": "Center Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Door_8x4_03_Steel_C": {
+    "name": "Side Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_CDoor_8x4_C": {
+    "name": "Center Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_SDoor_8x4_C": {
+    "name": "Side Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Door_8x4_01_C": {
+    "name": "Center Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Door_8x4_03_C": {
+    "name": "Side Door Wall",
+    "size": [50, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Gate_Automated_8x4_C": {
+    "name": "Automated Gate",
+    "size": [50, 800],
+    "cost": {
+      "Desc_IronPlate_C": 6
+    }
+  },
+  "Build_Wall_Concrete_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x4_Corner_2_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Concrete_8x8_Corner_2_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Steel_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Steel_8x4_Corner_2_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Steel_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Steel_8x8_Corner_2_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_8x4_Corner_01_C": {
+    "name": "Tilted Corner Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_8x4_Corner_02_C": {
+    "name": "Tilted Concave Wall (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_8x8_Corner_01_C": {
+    "name": "Tilted Corner Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Wall_Orange_8x8_Corner_02_C": {
+    "name": "Tilted Concave Wall (8 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_AlienPowerBuilding_C": {
+    "name": "Alien Power Augmenter",
+    "size": [3000, 3000],
+    "cost": {
+      "Desc_WAT1_C": 10,
+      "Desc_SAMFluctuator_C": 50,
+      "Desc_Cable_C": 100,
+      "Desc_SteelPlateReinforced_C": 50,
+      "Desc_Motor_C": 25,
+      "Desc_Computer_C": 10
+    }
+  },
+  "Build_CentralStorage_C": {
+    "name": "Dimensional Depot Uploader",
+    "size": [500, 900],
+    "cost": {
+      "Desc_WAT2_C": 1,
+      "Desc_SAMFluctuator_C": 10,
+      "Desc_ModularFrame_C": 10,
+      "Desc_Wire_C": 100
+    }
+  },
+  "Build_GeneratorGeoThermal_C": {
+    "name": "Geothermal Generator",
+    "size": [2000, 1900],
+    "cost": {
+      "Desc_Motor_C": 10,
+      "Desc_ModularFrame_C": 25,
+      "Desc_HighSpeedConnector_C": 25,
+      "Desc_CopperSheet_C": 50,
+      "Desc_Wire_C": 250
+    }
+  },
+  "Build_ConveyorAttachmentSplitterProgrammable_C": {
+    "name": "Programmable Splitter",
+    "size": [400, 400],
+    "cost": {
+      "Desc_ModularFrameHeavy_C": 1,
+      "Desc_Computer_C": 2,
+      "Desc_CircuitBoardHighSpeed_C": 5
+    }
+  },
+  "Build_ConveyorAttachmentSplitterSmart_C": {
+    "name": "Smart Splitter",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 2,
+      "Desc_Rotor_C": 2,
+      "Desc_CircuitBoardHighSpeed_C": 1
+    }
+  },
+  "Build_PriorityPowerSwitch_C": {
+    "name": "Priority Power Switch",
+    "size": [200, 100],
+    "cost": {
+      "Desc_HighSpeedConnector_C": 2,
+      "Desc_SteelPlate_C": 6,
+      "Desc_HighSpeedWire_C": 50
+    }
+  },
+  "Build_PowerSwitch_C": {
+    "name": "Power Switch",
+    "size": [200, 100],
+    "cost": {
+      "Desc_HighSpeedWire_C": 20,
+      "Desc_SteelPlate_C": 4,
+      "Desc_CircuitBoardHighSpeed_C": 1
+    }
+  },
+  "Build_ConveyorAttachmentMergerPriority_C": {
+    "name": "Priority Merger",
+    "size": [400, 400],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 2,
+      "Desc_ModularFrame_C": 1,
+      "Desc_CrystalOscillator_C": 1
+    }
+  },
+  "Build_RadarTower_C": {
+    "name": "Radar Tower",
+    "size": [1000, 1000],
+    "cost": {
+      "Desc_Computer_C": 10,
+      "Desc_ModularFrameHeavy_C": 20,
+      "Desc_CrystalOscillator_C": 25,
+      "Desc_Cable_C": 100
+    }
+  },
+  "Build_SnowDispenser_C": {
+    "name": "FICSMAS Snow Dispenser",
+    "size": [100, 400],
+    "cost": {
+      "Desc_CandyCane_C": 10,
+      "Desc_Snow_C": 100,
+      "Desc_XmasBall4_C": 20
+    }
+  },
+  "Build_SnowCannon_C": {
+    "name": "FICSMAS Snow Cannon",
+    "size": [200, 200],
+    "cost": {
+      "Desc_XmasBow_C": 10,
+      "Desc_Snow_C": 100,
+      "Desc_XmasBall3_C": 20
+    }
+  },
+  "Build_TreeGiftProducer_C": {
+    "name": "FICSMAS Gift Tree",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Gift_C": 50,
+      "Desc_XmasBranch_C": 100,
+      "Desc_XmasBall1_C": 30,
+      "Desc_XmasBall2_C": 30
+    }
+  },
+  "Build_Ladder_C": {
+    "name": "Ladder",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2
+    }
+  },
+  "Build_FoundationPassthrough_Pipe_C": {
+    "name": "Pipeline Floor Hole",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_FoundationPassthrough_Lift_C": {
+    "name": "Conveyor Lift Floor Hole",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_StreetLight_C": {
+    "name": "Street Light",
+    "size": [50, 50],
+    "cost": {
+      "Desc_HighSpeedWire_C": 10,
+      "Desc_Wire_C": 4,
+      "Desc_IronRod_C": 4
+    }
+  },
+  "Build_CeilingLight_C": {
+    "name": "Ceiling Light",
+    "size": [1100, 1200],
+    "cost": {
+      "Desc_HighSpeedWire_C": 50,
+      "Desc_Wire_C": 16,
+      "Desc_SteelPlate_C": 6
+    }
+  },
+  "Build_FloodlightPole_C": {
+    "name": "Flood Light Tower",
+    "size": [300, 300],
+    "cost": {
+      "Desc_HighSpeedWire_C": 25,
+      "Desc_CopperSheet_C": 4,
+      "Desc_SteelPlateReinforced_C": 8
+    }
+  },
+  "Build_FloodlightWall_C": {
+    "name": "Wall-Mounted Flood Light",
+    "size": null,
+    "cost": {
+      "Desc_HighSpeedWire_C": 25,
+      "Desc_CopperSheet_C": 4,
+      "Desc_SteelPlateReinforced_C": 2
+    }
+  },
+  "Build_StackableShelf_C": {
+    "name": "Basic Shelf Unit",
+    "size": [400, 200],
+    "cost": {
+      "Desc_IronPlate_C": 1,
+      "Desc_IronRod_C": 1
+    }
+  },
+  "Build_Roof_Metal_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Metal_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Metal_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Metal_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Metal_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Metal_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Tar_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Window_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_InCorner_01_C": {
+    "name": "Inner Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_InCorner_02_C": {
+    "name": "Inner Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_InCorner_03_C": {
+    "name": "Inner Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_OutCorner_01_C": {
+    "name": "Outer Corner Roof (1 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_OutCorner_02_C": {
+    "name": "Outer Corner Roof (2 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_Roof_Orange_OutCorner_03_C": {
+    "name": "Outer Corner Roof (4 m)",
+    "size": [800, 800],
+    "cost": {
+      "Desc_Cement_C": 3
+    }
+  },
+  "Build_ElevatorFloorStop_C": {
+    "name": "Elevator Floor Stop",
+    "size": null,
+    "cost": {
+      "Desc_ModularFrame_C": 2,
+      "Desc_Motor_C": 1,
+      "Desc_SteelPlate_C": 5
+    }
+  },
+  "Build_Elevator_C": {
+    "name": "Personnel Elevator",
+    "size": null,
+    "cost": {
+      "Desc_SteelPlate_C": 1,
+      "Desc_Silica_C": 1
+    }
+  },
+  "Build_LightsControlPanel_C": {
+    "name": "Light Control Panel",
+    "size": [200, 100],
+    "cost": {
+      "Desc_Cable_C": 10,
+      "Desc_IronPlateReinforced_C": 5,
+      "Desc_CircuitBoardHighSpeed_C": 3
+    }
+  },
+  "Build_StandaloneWidgetSign_Small_C": {
+    "name": "Label Sign (2 m)",
+    "size": [200, 18],
+    "cost": {
+      "Desc_IronPlate_C": 2,
+      "Desc_QuartzCrystal_C": 2
+    }
+  },
+  "Build_StandaloneWidgetSign_SmallVeryWide_C": {
+    "name": "Label Sign (4 m)",
+    "size": [400, 18],
+    "cost": {
+      "Desc_IronPlate_C": 4,
+      "Desc_QuartzCrystal_C": 4
+    }
+  },
+  "Build_StandaloneWidgetSign_SmallWide_C": {
+    "name": "Label Sign (3 m)",
+    "size": [300, 18],
+    "cost": {
+      "Desc_IronPlate_C": 3,
+      "Desc_QuartzCrystal_C": 3
+    }
+  },
+  "Build_StandaloneWidgetSign_Square_Tiny_C": {
+    "name": "Square Sign (0.5 m)",
+    "size": [50, 16],
+    "cost": {
+      "Desc_IronPlate_C": 1,
+      "Desc_QuartzCrystal_C": 1
+    }
+  },
+  "Build_StandaloneWidgetSign_Medium_C": {
+    "name": "Display Sign",
+    "size": [200, 18],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 2,
+      "Desc_QuartzCrystal_C": 5
+    }
+  },
+  "Build_StandaloneWidgetSign_Portrait_C": {
+    "name": "Portrait Sign",
+    "size": [200, 18],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 4,
+      "Desc_QuartzCrystal_C": 10
+    }
+  },
+  "Build_StandaloneWidgetSign_Square_C": {
+    "name": "Square Sign (2 m)",
+    "size": [200, 18],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 3,
+      "Desc_QuartzCrystal_C": 10
+    }
+  },
+  "Build_StandaloneWidgetSign_Square_Small_C": {
+    "name": "Square Sign (1 m)",
+    "size": [100, 16],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 1,
+      "Desc_QuartzCrystal_C": 5
+    }
+  },
+  "Build_StandaloneWidgetSign_Huge_C": {
+    "name": "Large Billboard",
+    "size": [1600, 40],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 12,
+      "Desc_CopperSheet_C": 20,
+      "Desc_CrystalOscillator_C": 5
+    }
+  },
+  "Build_StandaloneWidgetSign_Large_C": {
+    "name": "Small Billboard",
+    "size": [800, 20],
+    "cost": {
+      "Desc_SteelPlateReinforced_C": 3,
+      "Desc_CopperSheet_C": 4,
+      "Desc_CrystalOscillator_C": 1
+    }
+  },
+  "Build_FoundationPassthrough_Hypertube_C": {
+    "name": "Hypertube Floor Hole",
+    "size": null,
+    "cost": {
+      "Desc_IronRod_C": 2,
+      "Desc_IronPlate_C": 2,
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Barrier_Corner_C": {
+    "name": "Corner Road Barrier",
+    "size": [100, 100],
+    "cost": {
+      "Desc_Cement_C": 1
+    }
+  },
+  "Build_ConveyorMonitor_C": {
+    "name": "Conveyor Throughput Monitor",
+    "size": [200, 220],
+    "cost": {
+      "Desc_IronPlateReinforced_C": 4,
+      "Desc_QuartzCrystal_C": 10,
+      "Desc_CrystalOscillator_C": 1
+    }
+  },
+  "Build_Beam_Connector_C": {
+    "name": "Beam Connector",
+    "size": [111, 111],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Beam_Connector_Double_C": {
+    "name": "Double Beam Connector",
+    "size": [210, 111],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_Beam_Support_C": {
+    "name": "Beam Support",
+    "size": [200, 200],
+    "cost": {
+      "Desc_Cement_C": 2
+    }
+  },
+  "Build_SpaceElevator_C": {
+    "name": "Space Elevator",
+    "size": [3449, 4474],
+    "cost": {
+      "Desc_Cement_C": 500,
+      "Desc_IronPlate_C": 250,
+      "Desc_IronRod_C": 400,
+      "Desc_Wire_C": 1500
+    }
+  }
+}

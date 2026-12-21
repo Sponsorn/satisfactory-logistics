@@ -54,6 +54,7 @@ export function HeaderMobileDrawer({
           [
             'factories',
             'map',
+            'blueprints',
             'charts',
             'calculator',
             'tools',

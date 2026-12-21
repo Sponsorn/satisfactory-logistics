@@ -154,3 +154,6 @@ tmp/
 temp/
 playground/
 .claude/
+
+# Generated blueprints waiting to be exported to the game
+/blueprints/

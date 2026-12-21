@@ -40,6 +40,7 @@ import { useStore } from './core/zustand';
 import { GamesRoutes } from './games/page/GamesRoutes';
 import { AppLayout } from './layout/AppLayout';
 import { PWAUpdatePrompt } from './pwa/PWAUpdatePrompt';
+import { BlueprintsRoutes } from './routes/BlueprintsRoutes';
 import { FactoryRoutes } from './routes/FactoriesRoutes';
 import { MapRoutes } from './routes/MapRoutes';
 import { theme } from './theme';
@@ -104,6 +105,13 @@ const router = createBrowserRouter(
                 {
                   path: '/tools/*',
                   element: <ToolsRoutes />,
+                  ErrorBoundary: () => {
+                    throw useRouteError();
+                  },
+                },
+                {
+                  path: '/blueprints/*',
+                  element: <BlueprintsRoutes />,
                   ErrorBoundary: () => {
                     throw useRouteError();
                   },

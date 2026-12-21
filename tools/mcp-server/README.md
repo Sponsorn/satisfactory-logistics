@@ -67,6 +67,7 @@ Rebuild with `npm --prefix tools/mcp-server run build` after pulling changes to 
 | Variable | Default | Effect |
 |---|---|---|
 | `SL_SAVE_DIR` | `%LOCALAPPDATA%\FactoryGame\Saved\SaveGames` | Where to look for `.sav` files. Account subfolders are searched too. |
+| `SL_BLUEPRINT_DIR` | `blueprints/` in the repo | Where generated blueprints wait before export |
 | `SL_APP_URL` | `http://localhost:5173` | Dev server address |
 | `SL_AUTO_SYNC_SAVE` | off | Set to `1` to copy each new save's unlocked recipes into the selected game in the app (the same as importing the save in the Recipes drawer). Existing factories keep their own recipe lists. |
 
@@ -79,9 +80,17 @@ While `npm run dev` is running, the dev server watches the save folder itself, s
 - Unlocked recipes are left alone unless you turn them on in the settings.
 - Reloading the page clears the buildings until the next save, or until you drop a save on the map.
 
-If your saves live elsewhere, set `SL_SAVE_DIR` for the dev server too.
 The planner's **Settings → Game Saves** has a switch for the map and one for recipes, stored per game. It also shows the save folder and the newest save in it.
 
+If your saves live elsewhere, set `SL_SAVE_DIR` for the dev server too.
+
+## Blueprints
+
+Save a straight, level piece of track, road or wall as a blueprint in the game. Claude or the planner's **Blueprints** page can then bend, slope or lengthen it. Generated blueprints wait on the page until you press **Export to game**. Reload your save in the game to see them.
+
+- Foundations, frames, ramps, barriers and railway are supported. Belts, pipes, wires and machines are left out, with a warning.
+- Junctions and branches are not supported.
+- Piece sizes and costs come from `data/docs-en.json`. After a game update, run `npm run parse-blueprint-pieces`.
 
 ## Tools
 
@@ -91,6 +100,9 @@ The planner's **Settings → Game Saves** has a switch for the map and one for r
 | `list_saves` | Save files, newest first |
 | `read_save` | Session, play time, unlocked alternates, building counts, and production lines grouped by recipe |
 | `locate_buildings` | Where buildings stand, in world meters: grouped into areas with their recipes, or one entry per building. Filter by category: production, power, power network, storage, logistics, transport (trains, trucks, drones), foundations or decor |
+| `list_blueprints` | Your in-game blueprints, and the generated ones with whether they are in the game yet |
+| `generate_blueprint` | Build a curve, slope, S-bend or longer piece from one of your straight blueprints. It appears on the Blueprints page. |
+| `export_blueprint` | Copy a generated blueprint into the game folder |
 | `search_game_data` / `get_recipe` | Look up items and recipes with per-minute rates |
 | `solve_production` | Solve without touching the app |
 | `create_factory` | Solve, then add the factory to the open app. If the app can't be reached, it writes `tools/mcp-server/exports/<name>.factory.json` for Factories → Import. |

@@ -44,6 +44,7 @@ npm run dev        # starts Vite dev server at http://localhost:5173
 | `npm run parse-docs` | Parse Satisfactory game data files into JSON (see below) |
 | `npm run supabase:types` | Regenerate `src/core/database.types.ts` from Supabase schema |
 | `npm run rank-alternates` | Recompute alternate recipe metrics (`src/recipes/AlternateRecipeMetrics.json`) for the Codex ranking page |
+| `npm run parse-blueprint-pieces` | Regenerate piece sizes and costs for the Blueprints page (`src/blueprints/generator/pieces.json`) from the game docs |
 
 ---
 
@@ -112,6 +113,7 @@ React Router v6, defined in [src/routes/FactoriesRoutes.tsx](src/routes/Factorie
 | `/factories/charts` | Sankey / graph charts |
 | `/factories/calculator` | Standalone LP calculator |
 | `/factories/calculator/shared/:sharedId` | Shared solver import |
+| `/blueprints` | Generate blueprints from in-game designs and export them (dev server only) |
 | `/games/*` | Game management pages |
 | `*` | Redirect → `/factories` |
 

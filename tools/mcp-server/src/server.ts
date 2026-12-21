@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
+import { registerBlueprintTools } from './blueprintTools';
 import { appUrl, BridgeUnavailableError, callApp } from './bridge';
 import { describeRecipe, resolveRecipe, searchGameData } from './gameData';
 import { clusterMachines } from './locations';
@@ -462,6 +463,8 @@ server.registerTool(
     }
   },
 );
+
+registerBlueprintTools(server);
 
 // Pre-parse new saves; with SL_AUTO_SYNC_SAVE=1 also push their unlocks to the app.
 const autoSync = process.env.SL_AUTO_SYNC_SAVE === '1';
