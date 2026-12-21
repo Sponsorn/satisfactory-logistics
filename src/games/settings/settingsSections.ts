@@ -1,5 +1,6 @@
 import {
   IconBuildingFactory2,
+  IconDeviceFloppy,
   IconHighlight,
   IconPercentage,
   IconRoute,
@@ -14,7 +15,8 @@ export type SectionId =
   | 'highlighting'
   | 'transport'
   | 'graph'
-  | 'buildings';
+  | 'buildings'
+  | 'saves';
 
 export interface SectionComponentProps {
   ref?: Ref<HTMLDivElement>;
@@ -29,6 +31,14 @@ export interface Section {
   icon: typeof IconHighlight;
   color: string;
 }
+
+export const SAVE_UPDATES_SECTION: Section = {
+  id: 'saves',
+  label: 'Game Saves',
+  description: 'Updates from autosaves',
+  icon: IconDeviceFloppy,
+  color: 'green',
+};
 
 export const SETTINGS_SECTIONS: Section[] = [
   {
@@ -66,4 +76,6 @@ export const SETTINGS_SECTIONS: Section[] = [
     icon: IconBuildingFactory2,
     color: 'teal',
   },
+  // Only the dev server watches the save folder.
+  ...(import.meta.env.DEV ? [SAVE_UPDATES_SECTION] : []),
 ];

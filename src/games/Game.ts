@@ -58,6 +58,9 @@ export interface GameSettings {
   disableEdgeAnimation?: boolean;
   recipeMultiplier?: number;
   powerConsumptionMultiplier?: number;
+  /** On unless set to false. */
+  updateMapFromSaves?: boolean;
+  updateRecipesFromSaves?: boolean;
   /**
    * Controls whether the solver graph displays "Output to factory X" nodes
    * representing this factory's outputs flowing to downstream consumer

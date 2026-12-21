@@ -22,6 +22,7 @@ import { SettingSectionNavButton } from './SettingSectionNavButton';
 import { AvailableBuildingsSection } from './sections/AvailableBuildingsSection';
 import { GraphDisplaySection } from './sections/GraphDisplaySection';
 import { RecipeMultiplierSection } from './sections/RecipeMultiplierSection';
+import { SaveUpdatesSection } from './sections/SaveUpdatesSection';
 import { TransportLimitsSection } from './sections/TransportLimitsSection';
 import { UsageHighlightingSection } from './sections/UsageHighlightingSection';
 import { SETTINGS_SECTIONS, type SectionId } from './settingsSections';
@@ -51,6 +52,7 @@ export function GameSettingsModal() {
     transport: null,
     graph: null,
     buildings: null,
+    saves: null,
   });
 
   useEffect(() => {
@@ -151,6 +153,13 @@ export function GameSettingsModal() {
                 ref={setRef('buildings')}
                 allowedBuildings={allowedBuildings}
               />
+              {import.meta.env.DEV && (
+                <SaveUpdatesSection
+                  ref={setRef('saves')}
+                  settings={settings}
+                  onChange={onChange}
+                />
+              )}
             </Stack>
           </ScrollArea>
         </Group>

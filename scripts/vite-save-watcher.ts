@@ -10,6 +10,7 @@ import {
 // Tabs then download it and parse it themselves (src/dev/saveWatcher.ts).
 
 const LATEST_PATH = '/__saves/latest';
+const STATUS_PATH = '/__saves/status';
 const SAVE_EVENT = 'sl-save:new';
 const SETTLE_MS = 4000;
 
@@ -29,6 +30,32 @@ export function saveWatcherPlugin(): Plugin {
       // Vitest also runs this hook, without an HTTP server.
       if (!server.httpServer) return;
       const root = saveRoot();
+
+      server.middlewares.use(STATUS_PATH, (req, res) => {
+        if (!isLoopback(req.socket.remoteAddress)) {
+          res.statusCode = 403;
+          res.end();
+          return;
+        }
+        try {
+          const newest = listSaves()[0];
+          const body = {
+            folder: root,
+            found: fs.existsSync(root),
+            latest: newest
+              ? { name: newest.name, modified: newest.modified }
+              : null,
+          };
+          res.setHeader('content-type', 'application/json');
+          res.setHeader('cache-control', 'no-store');
+          res.end(JSON.stringify(body));
+        } catch (error) {
+          server.config.logger.warn(`[saves] ${String(error)}`);
+          res.statusCode = 500;
+          res.end();
+        }
+      });
+
       if (!fs.existsSync(root)) return;
 
       let latest: SaveFileInfo | undefined = listSaves()[0];

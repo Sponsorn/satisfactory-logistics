@@ -76,10 +76,12 @@ While `npm run dev` is running, the dev server watches the save folder itself, s
 
 - The newest save always goes to the selected game. Select the right game before you load a different world.
 - Used-node and collected marks you set by hand are replaced by what the save says.
-- Unlocked recipes are left alone. `SL_AUTO_SYNC_SAVE` controls those.
+- Unlocked recipes are left alone unless you turn them on in the settings.
 - Reloading the page clears the buildings until the next save, or until you drop a save on the map.
 
 If your saves live elsewhere, set `SL_SAVE_DIR` for the dev server too.
+The planner's **Settings → Game Saves** has a switch for the map and one for recipes, stored per game. It also shows the save folder and the newest save in it.
+
 
 ## Tools
 
