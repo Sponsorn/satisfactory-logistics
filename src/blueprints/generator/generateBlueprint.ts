@@ -8,6 +8,8 @@ import { LEVEL, layTrack } from './tracks';
 import type { BlueprintData, BlueprintObject, BlueprintSpec } from './types';
 
 const GRID_CM = 800;
+/** Sides of the Mk.1, Mk.2 and Mk.3 Blueprint Designers, meters. */
+const DESIGNER_SIZES = [32, 40, 48];
 const MAX_PIECES = 3000;
 const MAX_GRADE = Math.tan((25 * Math.PI) / 180);
 /** Wide pieces overlap in bends; thin ones may leave hairline gaps instead. */
@@ -50,8 +52,16 @@ export function generateBlueprint(
   const pivotZ =
     design.tracks[0]?.z ?? Math.max(...design.rows.map(row => row.z));
 
-  const place = (row: SourceRow, part: PathPart, u: number, lower: number) => {
-    const p = path.at(part, u, row.offset);
+  // Railings follow the bend, so they would come off a squared deck.
+  const squareEnds = design.rows.every(row => row.across > WIDE_CM);
+
+  const place = (
+    row: SourceRow,
+    part: PathPart,
+    u: number,
+    lower: number,
+    p = path.at(part, u, row.offset),
+  ) => {
     const tilt = multiply(yawQuat(p.heading), pitchQuat(p.pitch));
     const up = rotate(tilt, { x: 0, y: 0, z: row.z - pivotZ });
     const o = structuredClone(row.template);
@@ -68,7 +78,50 @@ export function generateBlueprint(
     objects.push(o);
   };
 
+  /**
+   * Fills a bend with the outermost pieces square to the joints, so the deck
+   * meets the neighbouring pieces with a straight edge.
+   */
+  const fillSquared = (row: SourceRow, part: PathPart): boolean => {
+    const atStart = part === path.parts[0];
+    const atEnd = part === path.parts[path.parts.length - 1];
+    const outer = offsetRadius(part, row.offset) + row.across / 2;
+    const covered = Math.asin(Math.min(1, row.along / outer));
+    const total = Math.abs(part.angle);
+    const from = atStart ? covered : 0;
+    const to = total - (atEnd ? covered : 0);
+    if ((!atStart && !atEnd) || to < from) return false;
+
+    const placeEnd = (u: 0 | 1) => {
+      const end = path.at(part, u, row.offset);
+      const inward = (u === 0 ? row.along : -row.along) / 2;
+      const middle = path.at(
+        part,
+        Math.abs(u - covered / 2 / total),
+        row.offset,
+      );
+      place(row, part, u, 0, {
+        ...middle,
+        x: end.x + inward * Math.cos(end.heading),
+        y: end.y + inward * Math.sin(end.heading),
+        heading: end.heading,
+      });
+    };
+
+    if (atStart) placeEnd(0);
+    const step = 2 * Math.atan(row.along / 2 / outer);
+    const stretch = Math.hypot(1, path.maxGrade);
+    const count = Math.ceil(((to - from) * stretch) / step - 0.001);
+    for (let i = 0; i < count; i++) {
+      const angle = from + ((i + 0.5) / count) * (to - from);
+      place(row, part, angle / total, 1 + (i % 2));
+    }
+    if (atEnd) placeEnd(1);
+    return true;
+  };
+
   const fillPart = (row: SourceRow, part: PathPart) => {
+    if (part.angle !== 0 && squareEnds && fillSquared(row, part)) return;
     const wide = row.across > WIDE_CM;
     const stretch = Math.hypot(1, path.maxGrade);
     const outer = offsetRadius(part, row.offset) + row.across / 2;
@@ -122,7 +175,20 @@ export function generateBlueprint(
     warnings.push(`The slope peaks at ${degrees}°, which may be too steep`);
   }
 
-  align(objects, design.origin, Math.min(0, path.rise));
+  const sourceDesigner = source.header.designerDimension;
+  const cells = spec.designer && (spec.designer * 100) / GRID_CM;
+  const designer = cells
+    ? { x: cells, y: cells, z: cells }
+    : { ...sourceDesigner };
+  // Keeps the start as far from the designer's edge as in the source.
+  const originX =
+    design.origin.x + ((sourceDesigner.x - designer.x) * GRID_CM) / 2;
+  align(
+    objects,
+    { x: originX, y: design.origin.y },
+    Math.min(0, path.rise),
+    designer,
+  );
 
   const blueprint: BlueprintData = {
     ...structuredClone({ ...source, objects: [] }),
@@ -130,9 +196,10 @@ export function generateBlueprint(
     objects: [...objects, ...connections],
   };
   blueprint.config.description = describe(spec, source.name);
+  blueprint.header.designerDimension = designer;
   blueprint.header.itemCosts = scaleCosts(source, objects);
 
-  const { x, y } = source.header.designerDimension;
+  const { x, y } = designer;
   const b = boundsOf(objects);
   if (b.maxX - b.minX > x * GRID_CM || b.maxY - b.minY > y * GRID_CM) {
     warnings.push(
@@ -158,21 +225,35 @@ function validate(spec: BlueprintSpec) {
       throw new Error('Length must be above 0');
     }
   }
+  if (spec.designer !== undefined && !DESIGNER_SIZES.includes(spec.designer)) {
+    throw new Error('Designer size must be 32, 40 or 48 m');
+  }
   if (!Number.isFinite(spec.rise ?? 0))
     throw new Error('Rise must be a number');
 }
 
-/** Centers the result without leaving the source's 8 m grid. */
+/**
+ * Starts where the source starts, or centers on its 8 m grid if that won't fit.
+ * The game seems to snap by the middle, so curves need a sideways nudge anyway.
+ */
 function align(
   objects: BlueprintObject[],
   origin: { x: number; y: number },
   lowest: number,
+  designer: { x: number; y: number },
 ) {
   const b = boundsOf(objects);
+  const limitX = (designer.x * GRID_CM) / 2 + 1;
+  const limitY = (designer.y * GRID_CM) / 2 + 1;
+  const fits =
+    b.minX + origin.x >= -limitX &&
+    b.maxX + origin.x <= limitX &&
+    b.minY + origin.y >= -limitY &&
+    b.maxY + origin.y <= limitY;
   const shift = (middle: number, base: number) =>
     base - Math.round((middle + base) / GRID_CM) * GRID_CM;
-  const dx = shift((b.minX + b.maxX) / 2, origin.x);
-  const dy = shift((b.minY + b.maxY) / 2, origin.y);
+  const dx = fits ? origin.x : shift((b.minX + b.maxX) / 2, origin.x);
+  const dy = fits ? origin.y : shift((b.minY + b.maxY) / 2, origin.y);
   for (const o of objects) {
     const t = o.transform!.translation;
     t.x += dx;

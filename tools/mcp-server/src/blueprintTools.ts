@@ -78,6 +78,12 @@ export function registerBlueprintTools(server: McpServer): void {
           .describe(
             'Meters gained over the whole path, negative for down. Eases in and out so both ends are level.',
           ),
+        designer: z
+          .union([z.literal(32), z.literal(40), z.literal(48)])
+          .optional()
+          .describe(
+            'Blueprint Designer side in meters: 32 for Mk.1, 40 for Mk.2, 48 for Mk.3. Defaults to the one the source was made in.',
+          ),
         session,
         overwrite: z
           .boolean()
@@ -85,11 +91,11 @@ export function registerBlueprintTools(server: McpServer): void {
           .describe('Replace a generated blueprint with the same name'),
       },
     },
-    async ({ segments, rise, ...options }) =>
+    async ({ segments, rise, designer, ...options }) =>
       respond(() => {
         const { warnings, summary, preview } = createBlueprint({
           ...options,
-          spec: { segments, rise },
+          spec: { segments, rise, designer },
           save: true,
         });
         return {

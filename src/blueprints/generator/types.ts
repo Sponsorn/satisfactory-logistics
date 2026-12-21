@@ -8,6 +8,8 @@ export interface BlueprintSpec {
   segments: PathSegment[];
   /** Height gained over the whole path. Negative goes down. */
   rise?: number;
+  /** Side of the Blueprint Designer to fit. Defaults to the source's. */
+  designer?: number;
 }
 
 export interface Vec3 {

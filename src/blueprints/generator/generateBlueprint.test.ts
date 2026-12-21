@@ -195,6 +195,67 @@ describe('generateBlueprint', () => {
     expect(result.objects.filter(o => classOf(o) === frame)).toHaveLength(3);
   });
 
+  test.each([
+    30, -30,
+  ])('starts a %i degree curve with the same platform as the source', angle => {
+    const source = fixture('narrow-track');
+    const start = deck(source).filter(p => p.includes(' -1600 0 '));
+
+    const { result } = build({ segments: [{ angle, radius: 72 }] }, source);
+
+    expect(start).toHaveLength(1);
+    expect(deck(result)).toContain(start[0]);
+    const first = result.objects[0].transform!.translation;
+    expect([first.x, first.y].map(Math.round)).toEqual([-1600, 0]);
+  });
+
+  test.each([
+    30, -30,
+  ])('ends a %i degree curve with a platform square to the joint', angle => {
+    const { result } = build(
+      { segments: [{ angle, radius: 72 }] },
+      fixture('narrow-track'),
+    );
+
+    const platforms = result.objects.filter(o => o.transform && !isTrack(o));
+    const last = platforms[platforms.length - 1].transform!;
+    // The source platforms face backwards.
+    const forward = rotate(last.rotation, { x: -1, y: 0, z: 0 });
+    const ends = trackEnds(result).map(e => e.end);
+    const joint = {
+      x: (ends[0].x + ends[1].x) / 2,
+      y: (ends[0].y + ends[1].y) / 2,
+    };
+    const turn = (angle * Math.PI) / 180;
+    expect(forward.x).toBeCloseTo(Math.cos(turn), 4);
+    expect(forward.y).toBeCloseTo(Math.sin(turn), 4);
+    expect(last.translation.x + 400 * forward.x).toBeCloseTo(joint.x, 0);
+    expect(last.translation.y + 400 * forward.y).toBeCloseTo(joint.y, 0);
+  });
+
+  test.each([
+    30, -30,
+  ])('fills a 48 m designer with a %i degree curve from a 40 m source', angle => {
+    const { result, warnings } = build(
+      { segments: [{ angle, radius: 92 }], designer: 48 },
+      fixture('narrow-track'),
+    );
+
+    expect(warnings).toEqual([]);
+    expect(result.header.designerDimension).toEqual({ x: 6, y: 6, z: 6 });
+    const xs = trackEnds(result).flatMap(e => [e.start.x, e.end.x]);
+    expect(Math.min(...xs)).toBeCloseTo(-2400, 0);
+    expect(Math.max(...xs)).toBeCloseTo(2400, 0);
+    const first = result.objects[0].transform!.translation;
+    expect([first.x, first.y].map(Math.round)).toEqual([-2000, 0]);
+  });
+
+  test('rejects a designer size the game does not have', () => {
+    expect(() => build({ segments: [{ length: 40 }], designer: 44 })).toThrow(
+      /32, 40 or 48/,
+    );
+  });
+
   test('rejects a source that already bends', () => {
     expect(() =>
       build({ segments: [{ length: 40 }] }, fixture('roundabout')),
