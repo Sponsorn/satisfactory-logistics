@@ -19,6 +19,19 @@ interface BridgeRequest {
   params: Record<string, unknown>;
 }
 
+// Kept per tab across reloads, so the bridge can send each request to the tab
+// the player used last.
+const LAST_ACTIVE_KEY = 'sl-mcp:last-active';
+
+function markActive() {
+  sessionStorage.setItem(LAST_ACTIVE_KEY, String(Date.now()));
+}
+
+function lastActiveAt(): number {
+  if (document.hasFocus()) markActive();
+  return Number(sessionStorage.getItem(LAST_ACTIVE_KEY)) || 0;
+}
+
 type Handler = (params: Record<string, unknown>) => unknown;
 
 function isStringArray(value: unknown): value is string[] {
@@ -53,6 +66,7 @@ const handlers: Record<string, Handler> = {
       factoryCount: game.factoriesIds.length,
       allowedRecipeCount: game.allowedRecipes?.length ?? null,
       url: window.location.href,
+      lastActiveAt: lastActiveAt(),
     };
   },
 
@@ -128,6 +142,8 @@ function errorMessage(error: unknown): string {
 
 if (import.meta.hot) {
   const hot = import.meta.hot;
+  for (const event of ['focus', 'pointerdown', 'keydown'])
+    window.addEventListener(event, markActive);
   hot.on(REQUEST_EVENT, (request: BridgeRequest) => {
     const handler = handlers[request.method];
     if (!handler) {

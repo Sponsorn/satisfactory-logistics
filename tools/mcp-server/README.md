@@ -166,4 +166,4 @@ The game measures how much of the time each machine produces, in windows of abou
 - Building counts and power assume default game settings and 100% clock speed. If you changed recipe or power multipliers in the planner's game settings, the app's numbers will differ from the server's.
 - Uptime is an average over about five minutes before the save. A machine that starts and stops on a longer cycle can look busier or idler than it is.
 - Machines on recipes from mods are not counted in the production lines.
-- Only one planner tab needs to be open. If several are open, the first to answer handles the request.
+- Only one planner tab needs to be open. If several are open, the one you used last handles the request.
