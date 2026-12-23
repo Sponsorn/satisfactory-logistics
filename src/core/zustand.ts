@@ -1,6 +1,7 @@
+import { notifications } from '@mantine/notifications';
 import { omit } from 'lodash';
 import { create } from 'zustand';
-import { createJSONStorage, devtools, persist } from 'zustand/middleware';
+import { devtools, persist } from 'zustand/middleware';
 import { useShallow } from 'zustand/shallow';
 import { authSlice } from '@/auth/authSlice';
 import { chartsSlice } from '@/factories/charts/store/chartsSlice';
@@ -32,9 +33,21 @@ import { removeMissingFactoriesInGames } from './migrations/removeMissingFactori
 import { storeMigrationV2 } from './migrations/v2';
 import { storeMigrationV4 } from './migrations/v4';
 import { storeMigrationV10 } from './migrations/v10';
+import { backUpReplacedData } from './persistence/localBackups';
+import {
+  createTabChannel,
+  createUnsavedJournal,
+  persistDatabase,
+  STORE_KEY,
+  STORE_VERSION,
+} from './persistence/persistDatabase';
+import { applySharedChanges, pickSharedState } from './persistence/sharedState';
+import {
+  createTabSafeStorage,
+  type PersistProblem,
+} from './persistence/tabSafeStorage';
 import { withActions } from './zustand-helpers/actions';
 import { forceMigrationOnInitialPersist } from './zustand-helpers/forceMigrationOnInitialPersist';
-import { indexedDbStorage } from './zustand-helpers/indexedDbStorage';
 import { withSlices } from './zustand-helpers/slices';
 
 const logger = loglev.getLogger('store:zustand');
@@ -65,19 +78,61 @@ const slicesWithActions = withActions(
   factoryViewSortActions,
 );
 
+type PersistedState = Omit<
+  RootState,
+  'gameSave' | 'peers' | 'mapSelection' | 'mapInfrastructure'
+>;
+
+const PROBLEM_MESSAGES: Record<PersistProblem, string> = {
+  load: 'Your saved data could not be read, so changes are not being saved. Reload the page before you continue.',
+  save: 'Your latest change could not be saved. The planner tries again with your next change.',
+  'newer-version':
+    'Another tab uses a newer version of the planner. Reload this tab, or its changes will not be saved.',
+};
+
+function reportPersistProblem(problem: PersistProblem, error?: unknown) {
+  logger.error('Persistence problem', problem, error);
+  if (typeof window === 'undefined') return;
+  notifications.show({
+    id: `persist-${problem}`,
+    color: 'red',
+    title: 'Changes not saved',
+    message: PROBLEM_MESSAGES[problem],
+    autoClose: false,
+  });
+}
+
+const tabSafeStorage = createTabSafeStorage<PersistedState>({
+  database: persistDatabase,
+  channel: createTabChannel(STORE_KEY),
+  journal: createUnsavedJournal(STORE_KEY),
+  applyChanges: (base, theirs) =>
+    useStore.setState(live => applySharedChanges(live, base, theirs)),
+  pickShared: pickSharedState,
+  onSaved: (previous, next) => {
+    backUpReplacedData(previous, next).catch(error =>
+      logger.error('Could not save a local backup', error),
+    );
+  },
+  onProblem: reportPersistProblem,
+});
+
 export const useStore = create(
   devtools(
     persist(slicesWithActions, {
-      name: 'zustand:persist',
+      name: STORE_KEY,
       partialize: state =>
         omit(state, ['gameSave', 'peers', 'mapSelection', 'mapInfrastructure']),
-      version: 10,
-      storage: forceMigrationOnInitialPersist(
-        createJSONStorage(() => indexedDbStorage),
-      ),
-      onRehydrateStorage: () => state => {
+      version: STORE_VERSION,
+      storage: forceMigrationOnInitialPersist(tabSafeStorage),
+      onRehydrateStorage: () => (state, error) => {
+        if (error) {
+          reportPersistProblem('load', error);
+          return;
+        }
         logger.info('Rehydrated storage');
         if (state) {
+          tabSafeStorage.markHydrated();
           // Backfill any missing map-slice fields. Earlier shapes of
           // this slice shipped without `resourceFilters` /
           // `hideUsedNodes` / `collectibleVisibility` /

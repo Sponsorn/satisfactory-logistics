@@ -32,6 +32,7 @@ import { useShallowStore, useStore } from '@/core/zustand';
 import { generateGameName } from '@/games/gameNameGenerator';
 import { ShareGameModal } from '@/games/page/share/ShareGameModal';
 import { BackupHistoryModal } from '@/games/save/BackupHistoryModal';
+import { LocalBackupsModal } from '@/games/save/LocalBackupsModal';
 import { loadRemoteGame } from '@/games/save/loadRemoteGame';
 import { loadRemoteGamesList } from '@/games/save/loadRemoteGamesList';
 import { saveRemoteGame } from '@/games/save/saveRemoteGame';
@@ -60,6 +61,10 @@ function useGameOptions() {
 }
 
 export function GameMenu(props: IGameMenuProps) {
+  const [
+    localBackupsOpened,
+    { open: openLocalBackups, close: closeLocalBackups },
+  ] = useDisclosure(false);
   const gameName = useStore(
     state => state.games.games[state.games.selected ?? '']?.name,
   );
@@ -274,6 +279,12 @@ export function GameMenu(props: IGameMenuProps) {
                 Backup history
               </Menu.Item>
             )}
+            <Menu.Item
+              leftSection={<IconHistory size={16} />}
+              onClick={openLocalBackups}
+            >
+              Local backups
+            </Menu.Item>
             <Menu.Divider />
             <Menu.Item
               data-tutorial-id="games-menu-list"
@@ -308,6 +319,10 @@ export function GameMenu(props: IGameMenuProps) {
           onClose={closeBackups}
         />
       )}
+      <LocalBackupsModal
+        opened={localBackupsOpened}
+        onClose={closeLocalBackups}
+      />
       <LoginModal
         opened={loginOpened}
         close={closeLogin}
