@@ -117,8 +117,10 @@ A locomotive's pantograph hit the track above with 12 m of climb per turn. The s
 |---|---|
 | `get_status` | Whether the app tab is reachable, the selected game, and the newest save |
 | `list_saves` | Save files, newest first |
-| `read_save` | Session, play time, unlocked alternates, building counts, and production lines grouped by recipe |
-| `locate_buildings` | Where buildings stand, in world meters: grouped into areas with their recipes, or one entry per building. Filter by category: production, power, power network, storage, logistics, transport (trains, trucks, drones), foundations or decor |
+| `read_save` | Session, play time, unlocked alternates, building counts, and production and extraction lines with nominal output, measured uptime, estimated output and machine states |
+| `read_power` | Generator capacity by type (modded generators and the Alien Power Augmenter included), load if everything ran, and average load weighted by uptime, in MW |
+| `find_resource_nodes` | Resource nodes near a point, nearest first, each marked free or in use. Filter by purity, distance, status and node type |
+| `locate_buildings` | Where buildings stand, in world meters: grouped into areas with their recipes, or one entry per building with its state and uptime. Filter by category: production, power, power network, storage, logistics, transport (trains, trucks, drones), foundations or decor |
 | `list_blueprints` | Your in-game blueprints, and the generated ones with whether they are in the game yet |
 | `generate_blueprint` | Build a curve, slope, S-bend or longer piece from one of your straight blueprints. It appears on the Blueprints page. |
 | `generate_spiral` | Build the bottom, middle and top of a stackable track spiral from a straight track. They appear on the Blueprints page. |
@@ -138,8 +140,30 @@ Items and recipes can be given by in-game name ("Reinforced Iron Plate", "Stitch
 - `default`: base recipes, no alternates
 - `all`: every recipe, including alternates you haven't unlocked
 
+## Reading real production from a save
+
+The game measures how much of the time each machine produces, in windows of about five minutes, and stores the result in the save. `read_save` and `locate_buildings` use the last full window, or the current one if none has finished.
+
+- **Nominal output** is every machine running nonstop at its clock speed and somersloop boost.
+- **Estimated output** is nominal output times uptime. Paused machines and machines without history count as zero.
+- **Line uptime** covers only machines that have history and aren't paused. Faster machines weigh more.
+
+| State | Meaning |
+|---|---|
+| `running` | Produced for at least 1% of the window |
+| `idle` | Has history, but produced for less than 1% of the window |
+| `paused` | Switched off with the machine's own standby button |
+| `noHistory` | Nothing measured yet, usually because the machine was never connected |
+
+`notOnPowerGrid` counts machines with no power connection. It often explains `noHistory`.
+
+`read_power` returns its assumptions with the numbers. Modded generators count at the output stored in the save. A generator with no known output is listed under `undetermined` and left out of the totals, which currently includes the HUB's two built-in biomass burners. Locomotives, vehicles, lights and batteries are not counted.
+
+`find_resource_nodes` takes the same world meters that `locate_buildings` returns. Distance is horizontal. Nodes from mods are not in the map data, so they don't show up.
+
 ## Limits
 
 - Building counts and power assume default game settings and 100% clock speed. If you changed recipe or power multipliers in the planner's game settings, the app's numbers will differ from the server's.
-- The production lines in `read_save` are nominal: each machine running nonstop at its clock speed, with no somersloops. They are an upper bound, not measured throughput.
+- Uptime is an average over about five minutes before the save. A machine that starts and stops on a longer cycle can look busier or idler than it is.
+- Machines on recipes from mods are not counted in the production lines.
 - Only one planner tab needs to be open. If several are open, the first to answer handles the request.

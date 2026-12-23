@@ -1,7 +1,9 @@
 import { categoryFor } from '@/map/infrastructure/infrastructureCategories';
 import { AllFactoryBuildingsMap } from '@/recipes/FactoryBuilding';
-import { AllFactoryRecipesMap } from '@/recipes/FactoryRecipe';
+import type { Purity } from '@/recipes/WorldResourceNodes';
 import { buildingName, itemName } from './gameData';
+import { createSaveContext, type MachineState, readMachine, type SaveContext } from './machineStats';
+import { finiteNumber, roundTo, type SaveObjectLike } from './saveObjects';
 
 /** power is generators and batteries; power_network is poles, wall outlets and towers. */
 export type MachineCategory =
@@ -28,7 +30,7 @@ function locationCategory(typePath: string): MachineCategory {
 }
 
 /** Catalog name, else the class id made readable: Build_Foundation_8x4_01_C becomes "Foundation 8x4 01". */
-function displayName(classId: string): string {
+export function displayName(classId: string): string {
   if (AllFactoryBuildingsMap[classId]) return buildingName(classId);
   return classId
     .replace(/^Build_/, '')
@@ -43,7 +45,17 @@ export interface MachineLocation {
   category: MachineCategory;
   recipe?: string;
   product?: string;
+  /** Purity of the resource node under an extractor. */
+  purity?: Purity;
   clockPercent?: number;
+  state?: MachineState;
+  /** Omitted without measurement history. */
+  uptimePercent?: number;
+  nominalOutputPerMin?: number;
+  /** Omitted when the uptime or the rate is unknown. */
+  estimatedOutputPerMin?: number;
+  /** Set only when the machine is on no power circuit. */
+  onPowerGrid?: false;
   x: number;
   y: number;
   z: number;
@@ -58,25 +70,33 @@ export interface MachineArea {
   recipes: { recipe: string; building: string; machines: number }[];
 }
 
-interface SaveObjectLike {
-  typePath?: unknown;
-  transform?: { translation?: { x?: unknown; y?: unknown; z?: unknown } };
-  properties?: Record<string, { value?: unknown } | undefined>;
-}
-
-const round1 = (value: number): number => Math.round(value * 10) / 10;
+const round1 = (value: number): number => roundTo(value, 1);
 const cmToM = (cm: number): number => round1(cm / 100);
 
-function finiteNumber(value: unknown): number | undefined {
-  return typeof value === 'number' && Number.isFinite(value) ? value : undefined;
+let staticContext: SaveContext | undefined;
+
+function readMachineDetails(obj: SaveObjectLike, context: SaveContext) {
+  const machine = readMachine(obj, context);
+  if (!machine) return {};
+  const { recipe, productId, purity, uptime, nominalPerMin, estimatedPerMin } = machine;
+  return {
+    ...(recipe && { recipe: recipe.name }),
+    ...(productId && { product: itemName(productId) }),
+    ...(purity && { purity }),
+    clockPercent: Math.round(machine.clock * 100),
+    state: machine.state,
+    ...(uptime !== null && { uptimePercent: round1(uptime * 100) }),
+    ...(nominalPerMin !== null && { nominalOutputPerMin: roundTo(nominalPerMin, 2) }),
+    ...(estimatedPerMin !== null && { estimatedOutputPerMin: roundTo(estimatedPerMin, 2) }),
+    ...(machine.onPowerGrid === false && { onPowerGrid: false as const }),
+  };
 }
 
-export function readMachineLocation(raw: unknown): MachineLocation | null {
+export function readMachineLocation(raw: unknown, context?: SaveContext): MachineLocation | null {
   const obj = raw as SaveObjectLike;
   if (typeof obj?.typePath !== 'string') return null;
   if (!obj.typePath.includes('/Buildable/')) return null;
   const classId = obj.typePath.split('.').pop() ?? '';
-  const category = locationCategory(obj.typePath);
 
   const t = obj.transform?.translation;
   const x = finiteNumber(t?.x);
@@ -84,26 +104,11 @@ export function readMachineLocation(raw: unknown): MachineLocation | null {
   const z = finiteNumber(t?.z);
   if (x === undefined || y === undefined || z === undefined) return null;
 
-  const recipeRef = obj.properties?.mCurrentRecipe?.value as
-    | { pathName?: unknown }
-    | undefined;
-  const recipeId =
-    typeof recipeRef?.pathName === 'string'
-      ? recipeRef.pathName.split('.').pop()
-      : undefined;
-  const recipe = recipeId ? AllFactoryRecipesMap[recipeId] : undefined;
-  const product = recipe?.products[0]?.resource;
-  // mCurrentPotential is absent at the default 100% clock.
-  const clock = finiteNumber(obj.properties?.mCurrentPotential?.value) ?? 1;
-
+  staticContext ??= createSaveContext([]);
   return {
     building: displayName(classId),
-    category,
-    ...(recipe && {
-      recipe: recipe.name,
-      ...(product && { product: itemName(product) }),
-      clockPercent: Math.round(clock * 100),
-    }),
+    category: locationCategory(obj.typePath),
+    ...readMachineDetails(obj, context ?? staticContext),
     x: cmToM(x),
     y: cmToM(y),
     z: cmToM(z),

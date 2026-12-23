@@ -3,19 +3,26 @@ import path from 'node:path';
 import { Parser, type SatisfactorySave } from '@etothepii/satisfactory-file-parser';
 import { AllFactoryBuildingsMap } from '@/recipes/FactoryBuilding';
 import {
-  AllFactoryRecipesMap,
-  getRecipeProductPerBuilding,
-} from '@/recipes/FactoryRecipe';
-import {
   type InspectSummary,
   inspectSavegame,
 } from '@/recipes/savegame/inspectSavegame';
-import { buildingName, itemName } from './gameData';
+import { buildingName } from './gameData';
 import {
   type MachineLocation,
   readLightweightLocations,
   readMachineLocation,
 } from './locations';
+import {
+  createSaveContext,
+  type ExtractionLine,
+  type ProductionLine,
+  readMachine,
+  type SaveContext,
+  summarizeProduction,
+} from './machineStats';
+import { type PowerSummary, summarizePower } from './power';
+import { type NodeOccupant, readNodeOccupants } from './resourceNodes';
+import { type SaveObjectLike, tail } from './saveObjects';
 import { listSaves, type SaveFileInfo, saveRoot } from './saveFiles';
 
 export { listSaves, type SaveFileInfo, saveRoot };
@@ -40,17 +47,6 @@ export function findSave(nameOrPath?: string): SaveFileInfo | undefined {
   return exact ?? listSaves(nameOrPath)[0];
 }
 
-export interface ProductionLine {
-  recipe: string;
-  recipeId: string;
-  building: string;
-  machines: number;
-  averageClockPercent: number;
-  /** Main product per minute if every machine ran nonstop at its clock. */
-  nominalOutputPerMin: number;
-  product: string;
-}
-
 export interface ParsedSave {
   file: SaveFileInfo;
   sessionName: string;
@@ -61,75 +57,37 @@ export interface ParsedSave {
   inspect: InspectSummary;
   buildingCounts: Record<string, number>;
   production: ProductionLine[];
+  extraction: ExtractionLine[];
   machines: MachineLocation[];
+  power: PowerSummary;
+  context: SaveContext;
+  nodeOccupants: Map<string, NodeOccupant>;
 }
 
-interface PropertyLike {
-  value?: unknown;
-}
-
-function objectRefTail(prop: PropertyLike | undefined): string | undefined {
-  const value = prop?.value as { pathName?: unknown } | undefined;
-  if (typeof value?.pathName !== 'string') return undefined;
-  return value.pathName.split('.').pop();
-}
-
-function numberValue(prop: PropertyLike | undefined): number | undefined {
-  return typeof prop?.value === 'number' ? prop.value : undefined;
-}
-
-// Clock speed comes from mCurrentPotential (absent means 100%). Somersloops and
-// real uptime are ignored, so rates are an upper bound, not measured production.
 function summarizeBuildings(save: SatisfactorySave) {
+  const objects = Object.values(save.levels).flatMap(level => level.objects) as SaveObjectLike[];
+  const context = createSaveContext(objects);
   const buildingCounts: Record<string, number> = {};
-  const lines = new Map<string, { machines: number; clockSum: number }>();
   const machines: MachineLocation[] = [];
-  for (const level of Object.values(save.levels)) {
-    for (const raw of level.objects) {
-      const obj = raw as {
-        typePath?: unknown;
-        properties?: Record<string, PropertyLike>;
-      };
-      if (typeof obj.typePath !== 'string') continue;
-      const location = readMachineLocation(raw);
-      if (location) machines.push(location);
-      else machines.push(...readLightweightLocations(raw));
-      const classId = obj.typePath.split('.').pop() ?? '';
-      if (!AllFactoryBuildingsMap[classId]) continue;
-      const label = buildingName(classId);
-      buildingCounts[label] = (buildingCounts[label] ?? 0) + 1;
-
-      const recipeId = objectRefTail(obj.properties?.mCurrentRecipe);
-      if (!recipeId || !AllFactoryRecipesMap[recipeId]) continue;
-      const clock = numberValue(obj.properties?.mCurrentPotential) ?? 1;
-      const line = lines.get(recipeId) ?? { machines: 0, clockSum: 0 };
-      line.machines += 1;
-      line.clockSum += clock;
-      lines.set(recipeId, line);
-    }
+  for (const obj of objects) {
+    if (typeof obj.typePath !== 'string') continue;
+    const location = readMachineLocation(obj, context);
+    if (location) machines.push(location);
+    else machines.push(...readLightweightLocations(obj));
+    const classId = tail(obj.typePath);
+    if (!AllFactoryBuildingsMap[classId]) continue;
+    const label = buildingName(classId);
+    buildingCounts[label] = (buildingCounts[label] ?? 0) + 1;
   }
-
-  const production: ProductionLine[] = [...lines.entries()].map(
-    ([recipeId, line]) => {
-      const recipe = AllFactoryRecipesMap[recipeId];
-      const product = recipe.products[0]?.resource ?? '';
-      const perBuilding = product
-        ? getRecipeProductPerBuilding(recipe, product)
-        : 0;
-      return {
-        recipe: recipe.name,
-        recipeId,
-        building: buildingName(recipe.producedIn),
-        machines: line.machines,
-        averageClockPercent: Math.round((line.clockSum / line.machines) * 100),
-        nominalOutputPerMin:
-          Math.round(perBuilding * line.clockSum * 100) / 100,
-        product: itemName(product),
-      };
-    },
-  );
-  production.sort((a, b) => a.product.localeCompare(b.product));
-  return { buildingCounts, production, machines };
+  const readings = objects.map(obj => readMachine(obj, context)).filter(m => m !== null);
+  return {
+    buildingCounts,
+    machines,
+    ...summarizeProduction(readings),
+    power: summarizePower(objects, context),
+    context,
+    nodeOccupants: readNodeOccupants(objects, context),
+  };
 }
 
 const cache = new Map<string, ParsedSave>();
@@ -143,7 +101,6 @@ function parseFile(file: SaveFileInfo): ParsedSave {
     buf.byteOffset + buf.byteLength,
   ) as ArrayBuffer;
   const save = Parser.ParseSave(file.name, bytes);
-  const { buildingCounts, production, machines } = summarizeBuildings(save);
   return {
     file,
     sessionName: save.header.sessionName,
@@ -152,9 +109,7 @@ function parseFile(file: SaveFileInfo): ParsedSave {
     parsedAt: new Date().toISOString(),
     parseMs: Date.now() - started,
     inspect: inspectSavegame(save),
-    buildingCounts,
-    production,
-    machines,
+    ...summarizeBuildings(save),
   };
 }
 

@@ -1,10 +1,12 @@
 import { describe, expect, test } from 'vitest';
+import { createSaveContext } from './machineStats';
 import {
   clusterMachines,
   type MachineLocation,
   readLightweightLocations,
   readMachineLocation,
 } from './locations';
+import { num, ref, saveObject, uptime } from './testObjects';
 
 function machine(
   x: number,
@@ -49,10 +51,53 @@ describe('readMachineLocation', () => {
       recipe: 'Iron Ingot',
       product: 'Iron Ingot',
       clockPercent: 150,
+      state: 'noHistory',
+      nominalOutputPerMin: 45,
       x: 123.5,
       y: -67.9,
       z: 2.5,
     });
+  });
+
+  test('adds uptime and estimated output to a machine with history', () => {
+    // Arrange
+    const smelter = saveObject('Build_SmelterMk1_C', {
+      mCurrentRecipe: ref('Recipe_IngotIron_C'),
+      ...uptime(0.5),
+    });
+
+    // Act
+    const result = readMachineLocation(smelter);
+
+    // Assert
+    expect(result).toMatchObject({
+      state: 'running',
+      uptimePercent: 50,
+      nominalOutputPerMin: 30,
+      estimatedOutputPerMin: 15,
+    });
+  });
+
+  test('describes a miner by its resource, purity and clock', () => {
+    // Arrange
+    const miner = saveObject('Build_MinerMk1_C', {
+      mExtractableResource: ref('BP_ResourceNode624'),
+      mCurrentPotential: num(2),
+      ...uptime(0),
+    });
+
+    // Act
+    const result = readMachineLocation(miner, createSaveContext([]));
+
+    // Assert
+    expect(result).toMatchObject({
+      product: 'Sulfur',
+      purity: 'pure',
+      clockPercent: 200,
+      state: 'idle',
+      estimatedOutputPerMin: 0,
+    });
+    expect(result?.recipe).toBeUndefined();
   });
 
   test('reports conveyor belts as logistics', () => {
