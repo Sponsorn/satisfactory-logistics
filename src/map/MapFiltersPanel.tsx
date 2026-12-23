@@ -62,6 +62,7 @@ import {
 } from './infrastructure/infrastructureCategories';
 import classes from './MapFiltersPanel.module.css';
 import { getPurityColor, getPurityLabel } from './markerIcons';
+import { RadarFilters } from './radar/RadarFilters';
 
 const PURITY_SHORT: Record<Purity, string> = {
   impure: 'I',
@@ -886,6 +887,8 @@ export function MapFiltersPanel({ gameId }: MapFiltersPanelProps) {
           </>
         )}
       </Stack>
+
+      <RadarFilters />
     </Stack>
   );
 }

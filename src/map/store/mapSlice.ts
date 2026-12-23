@@ -12,6 +12,10 @@ import {
 import { PURITIES, type Purity } from '@/recipes/WorldResourceNodes';
 import { WorldResourcesList } from '@/recipes/WorldResources';
 
+export const DEFAULT_RADAR_SUGGESTION_COUNT = 14;
+/** 20 suggestions already cover every piece of land on the map. */
+export const MAX_RADAR_SUGGESTION_COUNT = 20;
+
 export interface MapSlice {
   /**
    * Per-resource purity filter. The set of visible nodes is the union
@@ -60,6 +64,11 @@ export interface MapSlice {
    * infrastructure layer (belts / pipes / hyper / rail / power).
    */
   infrastructureSplineVisibility: Record<SplineKind, boolean>;
+  /** Show the range of the radar towers in the loaded save. */
+  radarRangesVisible: boolean;
+  /** Show suggested spots for new radar towers. */
+  radarSuggestionsVisible: boolean;
+  radarSuggestionCount: number;
 }
 
 function defaultResourceFilters(): Record<string, Purity[]> {
@@ -111,6 +120,9 @@ export const initialMapSliceState = (): MapSlice => ({
   infrastructureMaster: true,
   infrastructureCategoryVisibility: defaultInfrastructureCategoryVisibility(),
   infrastructureSplineVisibility: defaultInfrastructureSplineVisibility(),
+  radarRangesVisible: true,
+  radarSuggestionsVisible: true,
+  radarSuggestionCount: DEFAULT_RADAR_SUGGESTION_COUNT,
 });
 
 /**
@@ -161,6 +173,15 @@ function ensureMapSliceShape(state: MapSlice): void {
         state.infrastructureSplineVisibility[kind] = true;
       }
     }
+  }
+  if (typeof state.radarRangesVisible !== 'boolean') {
+    state.radarRangesVisible = true;
+  }
+  if (typeof state.radarSuggestionsVisible !== 'boolean') {
+    state.radarSuggestionsVisible = true;
+  }
+  if (typeof state.radarSuggestionCount !== 'number') {
+    state.radarSuggestionCount = DEFAULT_RADAR_SUGGESTION_COUNT;
   }
 }
 
@@ -322,6 +343,21 @@ export const mapSlice = createSlice({
         ensureMapSliceShape(state);
         state.infrastructureSplineVisibility[kind] = visible;
       },
+    setRadarRangesVisible: (visible: boolean) => state => {
+      ensureMapSliceShape(state);
+      state.radarRangesVisible = visible;
+    },
+    setRadarSuggestionsVisible: (visible: boolean) => state => {
+      ensureMapSliceShape(state);
+      state.radarSuggestionsVisible = visible;
+    },
+    setRadarSuggestionCount: (count: number) => state => {
+      ensureMapSliceShape(state);
+      state.radarSuggestionCount = Math.min(
+        MAX_RADAR_SUGGESTION_COUNT,
+        Math.max(1, Math.round(count)),
+      );
+    },
     /**
      * Resets only the visibility filters back to "show everything".
      * Used-node marks and collected collectibles live on each
@@ -340,6 +376,9 @@ export const mapSlice = createSlice({
         reset.infrastructureCategoryVisibility;
       state.infrastructureSplineVisibility =
         reset.infrastructureSplineVisibility;
+      state.radarRangesVisible = reset.radarRangesVisible;
+      state.radarSuggestionsVisible = reset.radarSuggestionsVisible;
+      state.radarSuggestionCount = reset.radarSuggestionCount;
     },
   },
 });

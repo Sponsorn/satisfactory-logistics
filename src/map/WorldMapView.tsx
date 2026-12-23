@@ -33,6 +33,7 @@ import { InfrastructureCanvasLayer } from './infrastructure/InfrastructureCanvas
 import { MapSelectionSummary } from './MapSelectionSummary';
 import { PlayerMarkerLayer } from './PlayerMarkerLayer';
 import { ResourceMarkersLayer } from './ResourceMarkersLayer';
+import { RadarCoverageLayer } from './radar/RadarCoverageLayer';
 import { ShareUrlSync } from './ShareUrlSync';
 import classes from './WorldMapView.module.css';
 
@@ -338,6 +339,7 @@ export function WorldMapView({ gameId }: WorldMapViewProps) {
           />
           <MarkerZoomScaleController />
           <InfrastructureCanvasLayer />
+          <RadarCoverageLayer />
           <ResourceMarkersLayer
             nodes={filteredNodes}
             usedNodes={usedNodes}

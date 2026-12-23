@@ -325,6 +325,17 @@
   }
 }
 
+:global(.map-radar-suggestion) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid var(--mantine-color-dark-8);
+  background-color: var(--mantine-color-yellow-4);
+  color: var(--mantine-color-dark-9);
+  font: 700 12px / 1 var(--mantine-font-family);
+}
+
 /* Popup styling */
 
 :global(.map-marker-popup) {
