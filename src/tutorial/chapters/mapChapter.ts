@@ -73,6 +73,15 @@ export const mapChapter: TutorialChapter = {
             side: 'right',
           },
         },
+        {
+          element: '[data-tutorial-id="map-area-names"]',
+          popover: {
+            title: 'Area names',
+            description:
+              'Shows the names of biomes on the map, and of smaller places when you zoom in. Handy when you name the locations of your factories.',
+            side: 'right',
+          },
+        },
       ],
     },
   ],

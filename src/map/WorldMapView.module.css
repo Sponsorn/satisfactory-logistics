@@ -336,6 +336,24 @@
   font: 700 12px / 1 var(--mantine-font-family);
 }
 
+/* Zero-size icon: the transform centers text of any width on its position. */
+:global(.map-area-name) span {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  color: var(--mantine-color-white);
+  font: 500 12px / 1 var(--mantine-font-family);
+  text-shadow:
+    0 0 3px #000,
+    0 0 3px #000,
+    0 0 6px #000;
+}
+
+:global(.map-area-name--biome) span {
+  font-size: 15px;
+  font-weight: 700;
+}
+
 /* Popup styling */
 
 :global(.map-marker-popup) {

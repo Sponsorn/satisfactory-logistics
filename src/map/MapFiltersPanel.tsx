@@ -54,6 +54,7 @@ import {
   type Purity,
 } from '@/recipes/WorldResourceNodes';
 import { WorldResourcesList } from '@/recipes/WorldResources';
+import { AreaNamesFilter } from './areas/AreaNamesFilter';
 import {
   CategoryColor,
   CategoryLabel,
@@ -889,6 +890,7 @@ export function MapFiltersPanel({ gameId }: MapFiltersPanelProps) {
       </Stack>
 
       <RadarFilters />
+      <AreaNamesFilter />
     </Stack>
   );
 }

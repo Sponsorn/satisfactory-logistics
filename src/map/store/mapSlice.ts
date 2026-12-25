@@ -69,6 +69,8 @@ export interface MapSlice {
   /** Show suggested spots for new radar towers. */
   radarSuggestionsVisible: boolean;
   radarSuggestionCount: number;
+  /** Show the names of biomes and places. */
+  areaNamesVisible: boolean;
 }
 
 function defaultResourceFilters(): Record<string, Purity[]> {
@@ -123,6 +125,7 @@ export const initialMapSliceState = (): MapSlice => ({
   radarRangesVisible: true,
   radarSuggestionsVisible: true,
   radarSuggestionCount: DEFAULT_RADAR_SUGGESTION_COUNT,
+  areaNamesVisible: true,
 });
 
 /**
@@ -182,6 +185,9 @@ function ensureMapSliceShape(state: MapSlice): void {
   }
   if (typeof state.radarSuggestionCount !== 'number') {
     state.radarSuggestionCount = DEFAULT_RADAR_SUGGESTION_COUNT;
+  }
+  if (typeof state.areaNamesVisible !== 'boolean') {
+    state.areaNamesVisible = true;
   }
 }
 
@@ -358,6 +364,10 @@ export const mapSlice = createSlice({
         Math.max(1, Math.round(count)),
       );
     },
+    setAreaNamesVisible: (visible: boolean) => state => {
+      ensureMapSliceShape(state);
+      state.areaNamesVisible = visible;
+    },
     /**
      * Resets only the visibility filters back to "show everything".
      * Used-node marks and collected collectibles live on each
@@ -379,6 +389,7 @@ export const mapSlice = createSlice({
       state.radarRangesVisible = reset.radarRangesVisible;
       state.radarSuggestionsVisible = reset.radarSuggestionsVisible;
       state.radarSuggestionCount = reset.radarSuggestionCount;
+      state.areaNamesVisible = reset.areaNamesVisible;
     },
   },
 });

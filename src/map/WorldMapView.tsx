@@ -20,6 +20,7 @@ import {
   type Purity,
 } from '@/recipes/WorldResourceNodes';
 import { AssignNodesToInputModal } from './AssignNodesToInputModal';
+import { AreaNamesLayer } from './areas/AreaNamesLayer';
 import { CollectibleMarkersLayer } from './CollectibleMarkersLayer';
 import { CursorCoordinates } from './CursorCoordinates';
 import {
@@ -338,6 +339,7 @@ export function WorldMapView({ gameId }: WorldMapViewProps) {
             detectRetina
           />
           <MarkerZoomScaleController />
+          <AreaNamesLayer />
           <InfrastructureCanvasLayer />
           <RadarCoverageLayer />
           <ResourceMarkersLayer
