@@ -206,6 +206,7 @@ export function toSerializedFactory(
   resolved: Readonly<ResolvedPlan>,
   name: string,
   description?: string,
+  location?: string,
 ): SerializedFactory {
   // The importer assigns a fresh id; this one only has to be present.
   const placeholderId = 'imported-by-mcp';
@@ -213,6 +214,7 @@ export function toSerializedFactory(
     id: placeholderId,
     name,
     description: description ?? null,
+    location: location ?? null,
     inputs: resolved.inputs,
     outputs: resolved.outputs,
     progress: 'draft',

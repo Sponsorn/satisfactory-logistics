@@ -137,6 +137,7 @@ export const useFactorySimpleAttributes = (id: string | null | undefined) => {
       id: factory?.id,
       name: factory?.name,
       description: factory?.description,
+      location: factory?.location,
       progress: factory?.progress,
       boardIndex: factory?.boardIndex,
     };

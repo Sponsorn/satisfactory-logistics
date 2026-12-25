@@ -23,6 +23,7 @@ import type { Factory } from '@/factories/Factory';
 import { FactoryInputRow } from '@/factories/inputs/input-row/FactoryInputRow';
 import { FactoryOutputRow } from '@/factories/inputs/output-row/FactoryOutputRow';
 import { FactoryActionsMenu } from '@/factories/list/FactoryActionsMenu';
+import { LocationPicker } from '@/factories/locations/LocationPicker';
 import { useIsFactoryVisible } from '@/factories/useIsFactoryVisible';
 import { useGameFactoryIsCollapsed } from '@/games/gamesSlice';
 import { FactoryPeers } from '@/games/sync/ui/FactoryPeers';
@@ -70,16 +71,22 @@ export function FactoryRow(props: IFactoryRowProps) {
     >
       <Group gap="sm" align="flex-start" justify="space-between">
         <Group gap="sm" align="flex-start">
-          <Group gap={2}>
+          <Group gap={2} align="flex-start">
             <FactoryExpandActionIcon isCollapsed={isCollapsed} factoryId={id} />
-            <TextInput
-              variant="unstyled"
-              placeholder="Factory..."
-              fw={'bold'}
-              w={150}
-              defaultValue={factory.name ?? ''}
-              onChange={onChangeHandler('name')}
-            />
+            <Stack gap={0} align="flex-start">
+              <TextInput
+                variant="unstyled"
+                placeholder="Factory..."
+                fw={'bold'}
+                w={150}
+                defaultValue={factory.name ?? ''}
+                onChange={onChangeHandler('name')}
+              />
+              <LocationPicker
+                factoryId={id}
+                buttonProps={{ maw: 150, ml: -7 }}
+              />
+            </Stack>
             <FactoryPeers factoryId={id} />
           </Group>
 

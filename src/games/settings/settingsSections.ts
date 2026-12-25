@@ -2,6 +2,7 @@ import {
   IconBuildingFactory2,
   IconDeviceFloppy,
   IconHighlight,
+  IconMapPin,
   IconPercentage,
   IconRoute,
   IconVectorBezier2,
@@ -16,6 +17,7 @@ export type SectionId =
   | 'transport'
   | 'graph'
   | 'buildings'
+  | 'locations'
   | 'saves';
 
 export interface SectionComponentProps {
@@ -38,6 +40,14 @@ export const SAVE_UPDATES_SECTION: Section = {
   description: 'Updates from autosaves',
   icon: IconDeviceFloppy,
   color: 'green',
+};
+
+export const LOCATIONS_SECTION: Section = {
+  id: 'locations',
+  label: 'Locations',
+  description: 'Rename or merge',
+  icon: IconMapPin,
+  color: 'red',
 };
 
 export const SETTINGS_SECTIONS: Section[] = [
@@ -76,6 +86,7 @@ export const SETTINGS_SECTIONS: Section[] = [
     icon: IconBuildingFactory2,
     color: 'teal',
   },
+  LOCATIONS_SECTION,
   // Only the dev server watches the save folder.
   ...(import.meta.env.DEV ? [SAVE_UPDATES_SECTION] : []),
 ];

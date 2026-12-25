@@ -6,6 +6,7 @@ import { useStore } from '@/core/zustand';
 import { ProgressChip } from '@/factories/components/ProgressChip';
 import type { Factory } from '@/factories/Factory';
 import { FactoryActionsMenu } from '@/factories/list/FactoryActionsMenu';
+import { LocationPicker } from '@/factories/locations/LocationPicker';
 import { useIsFactoryVisible } from '@/factories/useIsFactoryVisible';
 import { FactoryPeers } from '@/games/sync/ui/FactoryPeers';
 import { FactoryItemImage } from '@/recipes/ui/FactoryItemImage';
@@ -72,6 +73,7 @@ export function FactoryGridCard(props: IFactoryGridCard) {
               </Group>
             ))}
           </Flex>
+          <LocationPicker factoryId={id} buttonProps={{ ml: -7 }} />
         </Stack>
         <Group gap={4} wrap="nowrap" className={classes.progressChip}>
           {showProgressStatus && (

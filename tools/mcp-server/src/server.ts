@@ -461,6 +461,10 @@ server.registerTool(
     inputSchema: {
       name: z.string().min(1).describe('Factory name shown in the planner'),
       description: z.string().optional(),
+      location: z
+        .string()
+        .optional()
+        .describe('Where the factory stands, e.g. "Northwest". The planner filters and groups by it.'),
       open_in_app: z
         .boolean()
         .optional()
@@ -468,7 +472,7 @@ server.registerTool(
       ...planShape,
     },
   },
-  async ({ name, description, open_in_app, ...plan }) => {
+  async ({ name, description, location, open_in_app, ...plan }) => {
     try {
       const { spec, recipeSourceUsed } = await buildSpec(plan);
       const { summary, resolved } = await solvePlan(spec);
@@ -478,7 +482,7 @@ server.registerTool(
           isError: true,
         };
       }
-      const payload = toSerializedFactory(resolved, name, description);
+      const payload = toSerializedFactory(resolved, name, description, location);
       try {
         const created = await callApp('importFactory', {
           payload,

@@ -9,6 +9,10 @@ import {
 import { IconHandStop, IconWorld } from '@tabler/icons-react';
 import { type ReactNode, useCallback, useMemo } from 'react';
 import { MANUAL_SOURCE_ID, WORLD_SOURCE_ID } from '@/factories/Factory';
+import {
+  groupFactoriesByLocation,
+  NO_LOCATION_LABEL,
+} from '@/factories/locations/factoryLocations';
 import { useGameFactories } from '@/games/store/gameFactoriesSelectors';
 
 interface VirtualSourceEntry {
@@ -56,20 +60,34 @@ export function FactorySelectInput(props: IFactorySelectInputProps) {
 
   const factories = useGameFactories();
 
-  const data = useMemo(
-    () => [
-      ...VIRTUAL_SOURCES.map(s => ({ value: s.value, label: s.label })),
-      ...factories
-        .filter(
+  const groups = useMemo(
+    () =>
+      groupFactoriesByLocation(
+        factories.filter(
           f =>
             f.name &&
             f.id !== exceptId &&
             (!showOnlyIds || showOnlyIds.includes(f.id)),
-        )
-        .map(f => ({ value: f.id, label: f.name! })),
-    ],
+        ),
+      ).map(({ location, factories }) => ({
+        location,
+        items: factories.map(f => ({ value: f.id, label: f.name! })),
+      })),
     [factories, exceptId, showOnlyIds],
   );
+
+  const options = useMemo(() => {
+    const hasLocations = groups.some(it => it.location);
+    return [
+      ...VIRTUAL_SOURCES.map(s => ({ value: s.value, label: s.label })),
+      ...(hasLocations
+        ? groups.map(({ location, items }) => ({
+            group: location ?? NO_LOCATION_LABEL,
+            items,
+          }))
+        : groups.flatMap(({ items }) => items)),
+    ];
+  }, [groups]);
 
   const renderOption = useCallback(
     (value: ComboboxLikeRenderOptionInput<ComboboxItem>) => {
@@ -100,13 +118,13 @@ export function FactorySelectInput(props: IFactorySelectInputProps) {
 
   return (
     <Tooltip
-      disabled={data.length > VIRTUAL_SOURCES.length}
+      disabled={groups.length > 0}
       label={'Add a second factory and set its name to use it as an input.'}
       position="left"
       withArrow
     >
       <Select
-        data={data}
+        data={options}
         renderOption={renderOption}
         // Not accessible, but it's faster
         comboboxProps={{

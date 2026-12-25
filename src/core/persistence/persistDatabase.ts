@@ -7,7 +7,7 @@ import type {
 } from './tabSafeStorage';
 
 export const STORE_KEY = 'zustand:persist';
-export const STORE_VERSION = 10;
+export const STORE_VERSION = 11;
 
 class Unchanged extends Error {}
 

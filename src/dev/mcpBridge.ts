@@ -79,6 +79,7 @@ const handlers: Record<string, Handler> = {
       .map(factory => ({
         id: factory.id,
         name: factory.name ?? null,
+        location: factory.location ?? null,
         progress: factory.progress ?? null,
         inputs: factory.inputs,
         outputs: factory.outputs,

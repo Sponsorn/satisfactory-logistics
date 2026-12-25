@@ -6,6 +6,7 @@ import {
   Container,
   Divider,
   Group,
+  Input,
   Select,
   Stack,
   Text,
@@ -29,6 +30,7 @@ import { progressProperties } from '@/factories/components/progressProperties';
 import type { Factory, FactoryProgressStatus } from '@/factories/Factory';
 import { FactoryInputRow } from '@/factories/inputs/input-row/FactoryInputRow';
 import { FactoryOutputRow } from '@/factories/inputs/output-row/FactoryOutputRow';
+import { LocationPicker } from '@/factories/locations/LocationPicker';
 import {
   useFactoryInputsOutputs,
   useFactorySimpleAttributes,
@@ -231,6 +233,19 @@ export const ProductionView = ({ id }: { id: string }) => {
             label="Name"
             onChange={onChangeHandler('name')}
           />
+          <Input.Wrapper label="Location" labelElement="div">
+            <div data-tutorial-id="factory-location">
+              <LocationPicker
+                factoryId={id}
+                buttonProps={{
+                  size: 'sm',
+                  variant: 'default',
+                  fullWidth: true,
+                  justify: 'flex-start',
+                }}
+              />
+            </div>
+          </Input.Wrapper>
           <Select
             data-tutorial-id="factory-progress"
             variant="filled"

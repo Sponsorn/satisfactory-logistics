@@ -5,6 +5,7 @@ import { devtools, persist } from 'zustand/middleware';
 import { useShallow } from 'zustand/shallow';
 import { authSlice } from '@/auth/authSlice';
 import { chartsSlice } from '@/factories/charts/store/chartsSlice';
+import { locationActions } from '@/factories/locations/locationActions';
 import { factoriesSlice } from '@/factories/store/factoriesSlice';
 import { factoryViewSlice } from '@/factories/store/factoryViewSlice';
 import { factoryViewSortActions } from '@/factories/store/factoryViewSortActions';
@@ -33,6 +34,7 @@ import { removeMissingFactoriesInGames } from './migrations/removeMissingFactori
 import { storeMigrationV2 } from './migrations/v2';
 import { storeMigrationV4 } from './migrations/v4';
 import { storeMigrationV10 } from './migrations/v10';
+import { storeMigrationV11 } from './migrations/v11';
 import { backUpReplacedData } from './persistence/localBackups';
 import {
   createTabChannel,
@@ -76,6 +78,7 @@ const slicesWithActions = withActions(
   gameRemoteActions,
   gameRealtimeActions,
   factoryViewSortActions,
+  locationActions,
 );
 
 type PersistedState = Omit<
@@ -328,7 +331,12 @@ export const useStore = create(
 
         if (version === 9) {
           logger.log('Migrating from version 9 to 10 [map infra flags]');
-          return storeMigrationV10(state) as typeof state;
+          return storeMigrationV11(storeMigrationV10(state)) as typeof state;
+        }
+
+        if (version === 10) {
+          logger.log('Migrating from version 10 to 11 [factory locations]');
+          return storeMigrationV11(state) as typeof state;
         }
 
         return state;

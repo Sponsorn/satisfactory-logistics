@@ -1,13 +1,27 @@
-import { Container, Divider, SimpleGrid, Space, Stack } from '@mantine/core';
-import { useState } from 'react';
+import {
+  Container,
+  Divider,
+  Group,
+  SimpleGrid,
+  Space,
+  Stack,
+  Text,
+  Title,
+} from '@mantine/core';
+import { type ReactNode, useState } from 'react';
 // import { loadFromRemote } from '../auth/sync/loadFromRemote';
 import { useNavigate } from 'react-router-dom';
 import { useSession } from '@/auth/authSelectors';
 import { useStore } from '@/core/zustand';
+import type { Factory } from '@/factories/Factory';
 import { FactoriesEmptyState } from '@/factories/list/FactoriesEmptyState';
 import { FactoriesKanban } from '@/factories/list/FactoriesKanban';
 import { FactoryRow } from '@/factories/list/FactoryRow';
-import { useGameFactoriesIds } from '@/games/gamesSlice';
+import {
+  groupFactoriesByLocation,
+  NO_LOCATION_LABEL,
+} from '@/factories/locations/factoryLocations';
+import { isFactoryVisible } from '@/factories/locations/isFactoryVisible';
 import { useGameFactories } from '@/games/store/gameFactoriesSelectors';
 import { FactoriesFiltersMenu } from './filters/FactoriesFiltersMenu';
 import { FactoryGridCard } from './list/FactoryGridCard';
@@ -36,8 +50,32 @@ export function FactoriesTab(_props: IFactoriesTabProps) {
       state.games.selected &&
       state.games.games[state.games.selected]?.factoriesIds.length > 0,
   );
-  const factoriesIds = useGameFactoriesIds(gameId);
   const factories = useGameFactories(gameId);
+  const factoryView = useStore(state => state.factoryView);
+  const visibleFactories = factories.filter(factory =>
+    isFactoryVisible(factory, factoryView),
+  );
+
+  const renderGroups = (renderFactories: (items: Factory[]) => ReactNode) => {
+    // Headings only help once locations are in use.
+    if (!factories.some(factory => factory.location))
+      return renderFactories(visibleFactories);
+    return (
+      <Stack gap="xl">
+        {groupFactoriesByLocation(visibleFactories).map(group => (
+          <section key={group.location ?? ''}>
+            <Group gap="xs" mb="sm" align="baseline">
+              <Title order={4}>{group.location ?? NO_LOCATION_LABEL}</Title>
+              <Text size="sm" c="dimmed">
+                {group.factories.length}
+              </Text>
+            </Group>
+            {renderFactories(group.factories)}
+          </section>
+        ))}
+      </Stack>
+    );
+  };
 
   return (
     <div>
@@ -45,24 +83,26 @@ export function FactoriesTab(_props: IFactoriesTabProps) {
 
       <Container size="lg" mt="lg">
         {!hasFactories && <FactoriesEmptyState />}
-        {viewMode === 'spreadsheet' && (
-          <Stack gap="md">
-            {factoriesIds.map((factoryId, index) => (
-              <FactoryRow
-                key={`${factoryId}:${remoteSyncEpoch}`}
-                id={factoryId}
-                index={index}
-              />
-            ))}
-          </Stack>
-        )}
-        {viewMode === 'grid' && (
-          <SimpleGrid spacing="lg" cols={3}>
-            {factoriesIds.map((factoryId, index) => (
-              <FactoryGridCard key={factoryId} id={factoryId} />
-            ))}
-          </SimpleGrid>
-        )}
+        {viewMode === 'spreadsheet' &&
+          renderGroups(items => (
+            <Stack gap="md">
+              {items.map(({ id }, index) => (
+                <FactoryRow
+                  key={`${id}:${remoteSyncEpoch}`}
+                  id={id}
+                  index={index}
+                />
+              ))}
+            </Stack>
+          ))}
+        {viewMode === 'grid' &&
+          renderGroups(items => (
+            <SimpleGrid spacing="lg" cols={3}>
+              {items.map(({ id }) => (
+                <FactoryGridCard key={id} id={id} />
+              ))}
+            </SimpleGrid>
+          ))}
         {!hasFactories && <Divider mb="lg" />}
       </Container>
 

@@ -1,37 +1,19 @@
-import { useShallowStore, useStore } from '@/core/zustand';
+import { useStore } from '@/core/zustand';
+import { isFactoryVisible } from '@/factories/locations/isFactoryVisible';
 
 export function useIsFactoryVisible(
   factoryId: string,
   isRoot: boolean,
   resource?: string | null | undefined,
-) {
-  const { filterName, filterResource, viewMode } = useStore(
-    state => state.factoryView,
-  );
-  const factoryName = useStore(
-    state => state.factories.factories[factoryId]?.name,
-  );
-  const factoryResources = useShallowStore(state => [
-    ...(state.factories.factories[factoryId]?.outputs?.map(o => o.resource) ??
-      []),
-    ...(state.factories.factories[factoryId]?.inputs?.map(i => i.resource) ??
-      []),
-  ]);
-
-  if (
-    filterName &&
-    !factoryName?.toLowerCase().includes(filterName?.toLowerCase() ?? '')
-  ) {
-    return false;
-  }
-
-  if (filterResource && !isRoot && resource !== filterResource) {
-    return false;
-  }
-
-  if (filterResource && isRoot && !factoryResources.includes(filterResource)) {
-    return false;
-  }
-
-  return true;
+): boolean {
+  return useStore(({ factoryView, factories }) => {
+    const factory = factories.factories[factoryId];
+    if (!factory) return true;
+    if (isRoot) return isFactoryVisible(factory, factoryView);
+    // Rows also show on the factory's own page, where its location is no
+    // reason to hide them.
+    const { filterName, filterResource } = factoryView;
+    if (filterResource && resource !== filterResource) return false;
+    return isFactoryVisible(factory, { filterName, filterResource: null });
+  });
 }

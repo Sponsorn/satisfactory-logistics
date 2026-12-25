@@ -21,6 +21,7 @@ import { useGameAllowedBuildings, useGameSettings } from '@/games/gamesSlice';
 import { SettingSectionNavButton } from './SettingSectionNavButton';
 import { AvailableBuildingsSection } from './sections/AvailableBuildingsSection';
 import { GraphDisplaySection } from './sections/GraphDisplaySection';
+import { LocationsSection } from './sections/LocationsSection';
 import { RecipeMultiplierSection } from './sections/RecipeMultiplierSection';
 import { SaveUpdatesSection } from './sections/SaveUpdatesSection';
 import { TransportLimitsSection } from './sections/TransportLimitsSection';
@@ -52,6 +53,7 @@ export function GameSettingsModal() {
     transport: null,
     graph: null,
     buildings: null,
+    locations: null,
     saves: null,
   });
 
@@ -153,6 +155,7 @@ export function GameSettingsModal() {
                 ref={setRef('buildings')}
                 allowedBuildings={allowedBuildings}
               />
+              <LocationsSection ref={setRef('locations')} />
               {import.meta.env.DEV && (
                 <SaveUpdatesSection
                   ref={setRef('saves')}
@@ -166,7 +169,7 @@ export function GameSettingsModal() {
       </Modal>
       <Tooltip
         position="bottom"
-        label="Game settings: highlights, transport limits & buildings"
+        label="Game settings: highlights, transport limits, buildings & locations"
       >
         <Button
           onClick={open}

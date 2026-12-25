@@ -159,6 +159,15 @@ export const factoryBasicsChapter: TutorialChapter = {
             side: 'bottom',
           },
         },
+        {
+          element: '[data-tutorial-id="location-filter"]',
+          popover: {
+            title: 'Factories by location',
+            description:
+              'Set where a factory stands, such as "Northwest", with the pin button on its card. Grid and Spreadsheet then group factories by location, and this filter shows one location at a time. Rename locations in Settings.',
+            side: 'bottom',
+          },
+        },
       ],
     },
   ],

@@ -16,6 +16,8 @@ export interface Factory {
   id: string;
   name?: string | null;
   description?: string | null;
+  /** Where the factory stands, such as "Northwest". Used to filter and group. */
+  location?: string | null;
   notes?: JSONContent | null;
   inputs: FactoryInput[];
   outputs: FactoryOutput[];

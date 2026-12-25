@@ -5,6 +5,7 @@ import { useStore } from '@/core/zustand';
 import { createActions } from '@/core/zustand-helpers/actions';
 import type { Factory } from '@/factories/Factory';
 import { generateFactoryName } from '@/factories/factoryNameGenerator';
+import { locationFromName } from '@/factories/locations/factoryLocations';
 import type { Game } from '@/games/Game';
 import { allowedToBlockedBuildings } from '@/solver/store/allowedToBlockedBuildings';
 import type { SolverInstance } from '@/solver/store/Solver';
@@ -147,6 +148,8 @@ export const gameFactoriesActions = createActions({
         ...cloneDeep(payload.factory),
         id: newFactoryId,
         name: disambiguateFactoryName(payload.factory.name, existingNames),
+        location:
+          payload.factory.location ?? locationFromName(payload.factory.name),
         // Cross-factory references don't exist in the target game, so drop
         // them to avoid orphan links pointing at unrelated factories.
         // `nodeIds` are also game-specific (resource node ids belong to the

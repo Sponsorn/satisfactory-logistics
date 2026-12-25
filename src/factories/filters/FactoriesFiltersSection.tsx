@@ -23,6 +23,8 @@ import { v4 } from 'uuid';
 import { useStore } from '@/core/zustand';
 import { useImportFactory } from '@/factories/import/useImportFactory';
 import { FactoryItemInput } from '@/factories/inputs/FactoryItemInput';
+import { NO_LOCATION } from '@/factories/locations/factoryLocations';
+import { LocationFilterSelect } from '@/factories/locations/LocationFilterSelect';
 import type { FactoryViewSlice } from '@/factories/store/factoryViewSlice';
 
 export interface IFactoriesFiltersSectionProps {}
@@ -77,6 +79,7 @@ export function FactoriesFiltersSection(_props: IFactoriesFiltersSectionProps) {
         />
 
         <TextInput
+          w={150}
           placeholder="Filter by name"
           rightSection={<IconSearch size={16} />}
           value={factoryView.filterName ?? ''}
@@ -88,8 +91,8 @@ export function FactoriesFiltersSection(_props: IFactoriesFiltersSectionProps) {
         />
         <FactoryItemInput
           size="sm"
-          width={220}
-          placeholder="Filter by resource..."
+          width={165}
+          placeholder="Filter by resource"
           value={factoryView?.filterResource ?? ''}
           clearable
           onChange={resource =>
@@ -98,6 +101,7 @@ export function FactoriesFiltersSection(_props: IFactoriesFiltersSectionProps) {
             })
           }
         />
+        <LocationFilterSelect />
         <Menu shadow="md" width={120}>
           <Menu.Target>
             <Button
@@ -129,7 +133,11 @@ export function FactoriesFiltersSection(_props: IFactoriesFiltersSectionProps) {
             onClick={e => {
               const factoryId = v4();
 
-              useStore.getState().addGameFactory(factoryId);
+              // Otherwise the new factory would be hidden by the filter.
+              const { filterLocation } = factoryView;
+              const location =
+                filterLocation === NO_LOCATION ? null : filterLocation;
+              useStore.getState().addGameFactory(factoryId, null, { location });
 
               navigate(factoryId);
             }}

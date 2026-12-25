@@ -4,6 +4,8 @@ import { createSlice } from '@/core/zustand-helpers/slices';
 export interface FactoryViewSlice {
   filterName: string | null;
   filterResource: string | null;
+  /** A location, or NO_LOCATION. Missing in data saved before locations. */
+  filterLocation?: string | null;
   sortBy: 'name';
   viewMode: 'spreadsheet' | 'kanban' | 'grid';
   readyToPlanHintDismissed?: boolean;
@@ -22,6 +24,7 @@ export const factoryViewSlice = createSlice({
   value: {
     filterName: null,
     filterResource: null,
+    filterLocation: null,
     sortBy: 'name',
     viewMode: 'spreadsheet',
     readyToPlanHintDismissed: false,
