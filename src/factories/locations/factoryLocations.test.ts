@@ -6,6 +6,7 @@ import {
   locationFromName,
   NO_LOCATION,
   normalizeLocation,
+  setFactoryLocation,
 } from './factoryLocations';
 import { type FactoryFilters, isFactoryVisible } from './isFactoryVisible';
 
@@ -29,6 +30,25 @@ describe('locationFromName', () => {
     [null, null],
   ])('reads %j as %j', (name, expected) => {
     expect(locationFromName(name)).toBe(expected);
+  });
+});
+
+describe('setFactoryLocation', () => {
+  test.each([
+    ['West; Cable', 'Coast', 'Coast; Cable'],
+    ['west ;Cable', 'Coast', 'Coast; Cable'],
+    ['West; Cable; spare', 'Coast', 'Coast; Cable; spare'],
+    ['West; Cable', null, 'Cable'],
+    ['Cable', 'Coast', 'Cable'],
+    ['Old mine; Cable', 'Coast', 'Old mine; Cable'],
+    [null, 'Coast', null],
+  ])('moves %j from West to %j as %j', (name, location, expected) => {
+    const moved = factory('a', { name, location: 'West' });
+
+    setFactoryLocation(moved, location);
+
+    expect(moved.name).toBe(expected);
+    expect(moved.location).toBe(location);
   });
 });
 

@@ -18,6 +18,26 @@ export function locationFromName(
   return name?.match(/^\s*([^;]*[^;\s])\s*;\s*\S/)?.[1] ?? null;
 }
 
+/**
+ * Moves a factory (an Immer draft). If its name starts with the old location,
+ * as in "Northwest; Computers", that part follows.
+ */
+export function setFactoryLocation(
+  factory: Pick<Factory, 'location' | 'name'>,
+  location: string | null,
+): void {
+  const prefix = locationFromName(factory.name);
+  if (
+    factory.name &&
+    prefix &&
+    prefix.toLowerCase() === factory.location?.toLowerCase()
+  ) {
+    const rest = factory.name.slice(factory.name.indexOf(';') + 1).trim();
+    factory.name = location ? `${location}; ${rest}` : rest;
+  }
+  factory.location = location;
+}
+
 /** Trims typed text and reuses the spelling of a matching location. */
 export function normalizeLocation(
   text: string,

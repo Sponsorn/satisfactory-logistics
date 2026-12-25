@@ -87,7 +87,8 @@ export function LocationsSection({ ref }: { ref?: Ref<HTMLDivElement> }) {
       )}
       {locations.length > 0 && (
         <Text size="xs" c="dimmed">
-          Renaming a location doesn't change the names of its factories.
+          Factory names that start with the location, such as &quot;Northwest;
+          Computers&quot;, change with it.
         </Text>
       )}
     </SettingSectionCard>

@@ -27,13 +27,18 @@ function locations(state: RootState) {
   return Object.values(state.factories.factories).map(f => f.location);
 }
 
-test('renames the location only in the selected game and keeps names', () => {
+test('renames the location and matching name prefixes in the selected game', () => {
   const state = makeState();
 
   renameLocationInState(state, 'West', ' Coast ');
 
   expect(locations(state)).toEqual(['Coast', 'North', undefined, 'West']);
-  expect(state.factories.factories.a.name).toBe('West; Cable');
+  expect(Object.values(state.factories.factories).map(f => f.name)).toEqual([
+    'Coast; Cable',
+    'Wire',
+    'Screws',
+    'Plates',
+  ]);
 });
 
 test('merges into a location that already exists, whatever the casing', () => {

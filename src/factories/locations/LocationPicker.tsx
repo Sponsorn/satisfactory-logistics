@@ -9,7 +9,11 @@ import {
 import { IconCheck, IconMapPin, IconPlus } from '@tabler/icons-react';
 import { useState } from 'react';
 import { useStore } from '@/core/zustand';
-import { NO_LOCATION_LABEL, normalizeLocation } from './factoryLocations';
+import {
+  NO_LOCATION_LABEL,
+  normalizeLocation,
+  setFactoryLocation,
+} from './factoryLocations';
 import { useGameLocations } from './useGameLocations';
 
 export interface LocationPickerProps {
@@ -37,7 +41,7 @@ export function LocationPicker({
   const choose = (next: string | null) => {
     changeOpened(false);
     useStore.getState().updateFactory(factoryId, factory => {
-      factory.location = next;
+      setFactoryLocation(factory, next);
     });
   };
 

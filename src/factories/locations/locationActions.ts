@@ -1,6 +1,10 @@
 import type { RootState } from '@/core/zustand';
 import { createActions } from '@/core/zustand-helpers/actions';
-import { listLocations, normalizeLocation } from './factoryLocations';
+import {
+  listLocations,
+  normalizeLocation,
+  setFactoryLocation,
+} from './factoryLocations';
 
 /** Renames in the selected game. An existing name merges the two locations. */
 export function renameLocationInState(
@@ -17,7 +21,7 @@ export function renameLocationInState(
   if (!next) return;
 
   for (const factory of factories)
-    if (factory.location === from) factory.location = next;
+    if (factory.location === from) setFactoryLocation(factory, next);
   if (state.factoryView.filterLocation === from)
     state.factoryView.filterLocation = next;
 }

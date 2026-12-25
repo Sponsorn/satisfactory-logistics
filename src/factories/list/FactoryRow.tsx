@@ -79,7 +79,7 @@ export function FactoryRow(props: IFactoryRowProps) {
                 placeholder="Factory..."
                 fw={'bold'}
                 w={150}
-                defaultValue={factory.name ?? ''}
+                value={factory.name ?? ''}
                 onChange={onChangeHandler('name')}
               />
               <LocationPicker
